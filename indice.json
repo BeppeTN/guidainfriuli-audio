@@ -1,0 +1,238 @@
+{
+ "versione": 1,
+ "cartella": "audio/",
+ "formato": "Opus in contenitore Ogg, mono",
+ "racconti": [
+  {
+   "chiave": 27482,
+   "titolo": "Aquileia",
+   "latitudine": 45.766667,
+   "longitudine": 13.366667,
+   "categoria": "STORIA",
+   "puntata": 1,
+   "file": "27482_1.ogg",
+   "secondi": 86,
+   "fonte": "https://it.wikipedia.org/?curid=27482"
+  },
+  {
+   "chiave": 35433,
+   "titolo": "Cervignano del Friuli",
+   "latitudine": 45.823056,
+   "longitudine": 13.335,
+   "categoria": "STORIA",
+   "puntata": 1,
+   "file": "35433_1.ogg",
+   "secondi": 91,
+   "fonte": "https://it.wikipedia.org/?curid=35433"
+  },
+  {
+   "chiave": 36997,
+   "titolo": "Villa Vicentina",
+   "latitudine": 45.816667,
+   "longitudine": 13.4,
+   "categoria": "STORIA",
+   "puntata": 1,
+   "file": "36997_1.ogg",
+   "secondi": 94,
+   "fonte": "https://it.wikipedia.org/?curid=36997"
+  },
+  {
+   "chiave": 109466,
+   "titolo": "Scodovacca",
+   "latitudine": 45.82166666666667,
+   "longitudine": 13.365277777777777,
+   "categoria": "STORIA",
+   "puntata": 1,
+   "file": "109466_1.ogg",
+   "secondi": 88,
+   "fonte": "https://it.wikipedia.org/?curid=109466"
+  },
+  {
+   "chiave": 275994,
+   "titolo": "Palmanova",
+   "latitudine": 45.9,
+   "longitudine": 13.316944444444443,
+   "categoria": "STORIA",
+   "puntata": 1,
+   "file": "275994_1.ogg",
+   "secondi": 94,
+   "fonte": "https://it.wikipedia.org/?curid=275994"
+  },
+  {
+   "chiave": 602714,
+   "titolo": "Villa De Obizzi Lanzone",
+   "latitudine": 45.807242,
+   "longitudine": 13.348206,
+   "categoria": "STORIA",
+   "puntata": 1,
+   "file": "602714_1.ogg",
+   "secondi": 88,
+   "fonte": "https://it.wikipedia.org/?curid=602714"
+  },
+  {
+   "chiave": 963421,
+   "titolo": "Torre (torrente)",
+   "latitudine": 45.8104911,
+   "longitudine": 13.4287543,
+   "categoria": "STORIA",
+   "puntata": 1,
+   "file": "963421_1.ogg",
+   "secondi": 85,
+   "fonte": "https://it.wikipedia.org/?curid=963421"
+  },
+  {
+   "chiave": 1247468,
+   "titolo": "Basilica di Santa Maria Assunta (Aquileia)",
+   "latitudine": 45.769722,
+   "longitudine": 13.370833,
+   "categoria": "STORIA",
+   "puntata": 1,
+   "file": "1247468_1.ogg",
+   "secondi": 89,
+   "fonte": "https://it.wikipedia.org/?curid=1247468"
+  },
+  {
+   "chiave": 1879844,
+   "titolo": "Stazione di Cervignano-Aquileia-Grado",
+   "latitudine": 45.8238,
+   "longitudine": 13.3428,
+   "categoria": "STORIA",
+   "puntata": 1,
+   "file": "1879844_1.ogg",
+   "secondi": 80,
+   "fonte": "https://it.wikipedia.org/?curid=1879844"
+  },
+  {
+   "chiave": 2055473,
+   "titolo": "Pieris (San Canzian d'Isonzo)",
+   "latitudine": 45.808913,
+   "longitudine": 13.444319,
+   "categoria": "STORIA",
+   "puntata": 1,
+   "file": "2055473_1.ogg",
+   "secondi": 88,
+   "fonte": "https://it.wikipedia.org/?curid=2055473"
+  },
+  {
+   "chiave": 2435029,
+   "titolo": "Terzo di Aquileia",
+   "latitudine": 45.8,
+   "longitudine": 13.333333,
+   "categoria": "STORIA",
+   "puntata": 1,
+   "file": "2435029_1.ogg",
+   "secondi": 84,
+   "fonte": "https://it.wikipedia.org/?curid=2435029"
+  },
+  {
+   "chiave": 3191010,
+   "titolo": "Circo romano di Aquileia",
+   "latitudine": 45.775007,
+   "longitudine": 13.361778,
+   "categoria": "STORIA",
+   "puntata": 1,
+   "file": "3191010_1.ogg",
+   "secondi": 87,
+   "fonte": "https://it.wikipedia.org/?curid=3191010"
+  },
+  {
+   "chiave": 3559592,
+   "titolo": "Aquileia (città antica)",
+   "latitudine": 45.773291,
+   "longitudine": 13.366509,
+   "categoria": "STORIA",
+   "puntata": 1,
+   "file": "3559592_1.ogg",
+   "secondi": 91,
+   "fonte": "https://it.wikipedia.org/?curid=3559592"
+  },
+  {
+   "chiave": 3615654,
+   "titolo": "Foro romano di Aquileia",
+   "latitudine": 45.77352,
+   "longitudine": 13.36631,
+   "categoria": "STORIA",
+   "puntata": 1,
+   "file": "3615654_1.ogg",
+   "secondi": 91,
+   "fonte": "https://it.wikipedia.org/?curid=3615654"
+  },
+  {
+   "chiave": 7621862,
+   "titolo": "Duomo di Cervignano del Friuli",
+   "latitudine": 45.821944,
+   "longitudine": 13.336917,
+   "categoria": "STORIA",
+   "puntata": 1,
+   "file": "7621862_1.ogg",
+   "secondi": 88,
+   "fonte": "https://it.wikipedia.org/?curid=7621862"
+  },
+  {
+   "chiave": 7687003,
+   "titolo": "Chiesa di San Marco Evangelista (Scodovacca, Cervignano del Friuli)",
+   "latitudine": 45.821658,
+   "longitudine": 13.36497,
+   "categoria": "STORIA",
+   "puntata": 1,
+   "file": "7687003_1.ogg",
+   "secondi": 82,
+   "fonte": "https://it.wikipedia.org/?curid=7687003"
+  },
+  {
+   "chiave": 8271069,
+   "titolo": "Unione Territoriale Intercomunale Agro Aquileiese",
+   "latitudine": 45.823056,
+   "longitudine": 13.335,
+   "categoria": "STORIA",
+   "puntata": 1,
+   "file": "8271069_1.ogg",
+   "secondi": 79,
+   "fonte": "https://it.wikipedia.org/?curid=8271069"
+  },
+  {
+   "chiave": 8519201,
+   "titolo": "Chiesa di San Biagio (Terzo di Aquileia)",
+   "latitudine": 45.800309,
+   "longitudine": 13.347024,
+   "categoria": "STORIA",
+   "puntata": 1,
+   "file": "8519201_1.ogg",
+   "secondi": 88,
+   "fonte": "https://it.wikipedia.org/?curid=8519201"
+  },
+  {
+   "chiave": 8677404,
+   "titolo": "Palazzo Vianelli (Terzo di Aquileia)",
+   "latitudine": 45.800272,
+   "longitudine": 13.346342,
+   "categoria": "STORIA",
+   "puntata": 1,
+   "file": "8677404_1.ogg",
+   "secondi": 81,
+   "fonte": "https://it.wikipedia.org/?curid=8677404"
+  },
+  {
+   "chiave": 8922569,
+   "titolo": "Villa Settimini",
+   "latitudine": 45.80954547118186,
+   "longitudine": 13.443858222979834,
+   "categoria": "STORIA",
+   "puntata": 1,
+   "file": "8922569_1.ogg",
+   "secondi": 88,
+   "fonte": "https://it.wikipedia.org/?curid=8922569"
+  },
+  {
+   "chiave": 9254313,
+   "titolo": "Chiesa di Maria Santissima Regina",
+   "latitudine": 45.804975,
+   "longitudine": 13.417033,
+   "categoria": "STORIA",
+   "puntata": 1,
+   "file": "9254313_1.ogg",
+   "secondi": 80,
+   "fonte": "https://it.wikipedia.org/?curid=9254313"
+  }
+ ]
+}
