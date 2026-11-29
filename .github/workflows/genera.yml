@@ -1,0 +1,35 @@
+# Ogni giorno prepara qualche nuovo racconto, finché la quota gratuita lo permette.
+# Si può anche avviare a mano dalla scheda "Actions" del deposito.
+name: Nuovi racconti
+
+on:
+  schedule:
+    - cron: "17 3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: nuovi-racconti
+  cancel-in-progress: false
+
+jobs:
+  genera:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - name: Installa il programma che comprime l'audio
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - name: Prepara i racconti
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python3 strumenti/genera.py
+      - name: Pubblica i nuovi racconti
+        run: |
+          git config user.name "Guida in Friuli (automatico)"
+          git config user.email "actions@users.noreply.github.com"
+          git add indice.json audio testi coda
+          git diff --cached --quiet || git commit -m "Nuovi racconti del $(date +%F)"
+          git push
