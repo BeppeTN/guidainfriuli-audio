@@ -33,6 +33,13 @@ VOCE = os.environ.get("VOCE", "Sulafat")
 SERVIZIO_VOCE = os.environ.get("SERVIZIO_VOCE", "gemini")
 MASSIMO_PER_VOLTA = int(os.environ.get("MASSIMO", "40"))
 MINUTI_MASSIMI = int(os.environ.get("MINUTI", "40"))
+# Tetto di spesa, per quando la chiave è a pagamento: 0 vuol dire "nessun conto" (chiave gratuita).
+# Il programma tiene il conto di quanto ha speso in tutto (coda/spesa.json) e si ferma prima del tetto.
+# Il prezzo è in dollari per milione di gettoni audio (25 gettoni al secondo): tenuto alto apposta,
+# così il conto del programma è sempre un po' più pessimista di quello vero.
+TETTO_DOLLARI = float(os.environ.get("TETTO_DOLLARI", "0") or 0)
+PREZZO_VOCE = float(os.environ.get("PREZZO_VOCE", "20") or 20)
+COSTO_TESTO = 0.003  # stima larga, in dollari, del testo di un racconto
 
 GEMINI = "https://generativelanguage.googleapis.com/v1beta/models/"
 MODELLI_TESTO = ["gemini-3.1-flash-lite", "gemini-3.5-flash-lite", "gemini-3.5-flash"]
@@ -280,6 +287,8 @@ def gemini(modello, corpo):
         return json.loads(risposta)
     except urllib.error.HTTPError as errore:
         dettaglio = errore.read().decode("utf-8", "replace")[:300]
+        if errore.code == 402:
+            raise QuotaFinita("il credito prepagato è finito")
         if errore.code in (400, 401, 403):
             raise SystemExit("Gemini rifiuta la chiave o la richiesta (errore %d): %s" % (errore.code, dettaglio))
         raise RuntimeError("errore %d: %s" % (errore.code, dettaglio))
@@ -422,6 +431,10 @@ def registra(chiave, puntata, testo):
     return nome, secondi
 
 
+def costo(secondi):
+    return secondi * 25 / 1_000_000 * PREZZO_VOCE + COSTO_TESTO
+
+
 def main():
     solo_testi = "--solo-testi" in sys.argv
     for cartella in ("audio", "testi", "coda"):
@@ -435,6 +448,10 @@ def main():
                                         "formato": "Opus in contenitore Ogg, mono", "racconti": []})
     presenti = {(r["chiave"], r["puntata"]) for r in indice["racconti"]}
     senza = leggi_json("coda/senza.json", {})
+    spesa = leggi_json("coda/spesa.json", {"dollari": 0.0, "secondi": 0, "racconti": 0})
+    if TETTO_DOLLARI > 0:
+        print("Tetto di spesa: %.2f dollari. Spesi finora, secondo il mio conto: %.2f."
+              % (TETTO_DOLLARI, spesa["dollari"]))
 
     inizio = time.time()
     fatti = 0
@@ -451,6 +468,10 @@ def main():
                 if puntata > 1 and (chiave, puntata - 1) not in presenti:
                     continue
                 if fatti >= MASSIMO_PER_VOLTA or time.time() - inizio > MINUTI_MASSIMI * 60:
+                    raise StopIteration
+                # Con un tetto di spesa: mi fermo quando non c'è più margine per un racconto lungo.
+                if TETTO_DOLLARI > 0 and not solo_testi and spesa["dollari"] + costo(150) > TETTO_DOLLARI:
+                    print("Tetto di spesa raggiunto: mi fermo qui.")
                     raise StopIteration
                 try:
                     testo = prepara_testo(luogo, puntata, senza)
@@ -481,6 +502,11 @@ def main():
                 })
                 presenti.add((chiave, puntata))
                 fatti += 1
+                if TETTO_DOLLARI > 0:
+                    spesa["dollari"] = round(spesa["dollari"] + costo(secondi), 4)
+                    spesa["secondi"] += secondi
+                    spesa["racconti"] += 1
+                    scrivi_json("coda/spesa.json", spesa)
                 print("  fatto: %s, puntata %d (%d secondi)" % (luogo["titolo"], puntata, secondi))
                 indice["racconti"].sort(key=lambda r: (r["chiave"], r["puntata"]))
                 scrivi_json("indice.json", indice)
@@ -488,7 +514,7 @@ def main():
     except StopIteration:
         pass
     except QuotaFinita as fine:
-        print("La quota gratuita di oggi è finita (%s): riprendo domani." % fine)
+        print("Mi fermo: quota o credito finiti (%s)." % fine)
     indice["racconti"].sort(key=lambda r: (r["chiave"], r["puntata"]))
     scrivi_json("indice.json", indice)
     scrivi_json("coda/senza.json", senza)
