@@ -37,6 +37,28 @@
    "fonte": "https://it.wikipedia.org/?curid=36997"
   },
   {
+   "chiave": 48711,
+   "titolo": "Disastro del Vajont",
+   "latitudine": 46.267222,
+   "longitudine": 12.328889,
+   "categoria": "STORIA",
+   "puntata": 1,
+   "file": "48711_1.ogg",
+   "secondi": 92,
+   "fonte": "https://it.wikipedia.org/?curid=48711"
+  },
+  {
+   "chiave": 66849,
+   "titolo": "Terremoto del Friuli del 1976",
+   "latitudine": 46.262,
+   "longitudine": 13.299,
+   "categoria": "STORIA",
+   "puntata": 1,
+   "file": "66849_1.ogg",
+   "secondi": 104,
+   "fonte": "https://it.wikipedia.org/?curid=66849"
+  },
+  {
    "chiave": 109466,
    "titolo": "Scodovacca",
    "latitudine": 45.82166666666667,
@@ -57,6 +79,39 @@
    "file": "275994_1.ogg",
    "secondi": 94,
    "fonte": "https://it.wikipedia.org/?curid=275994"
+  },
+  {
+   "chiave": 303445,
+   "titolo": "Gorizia",
+   "latitudine": 45.9352,
+   "longitudine": 13.6193,
+   "categoria": "STORIA",
+   "puntata": 1,
+   "file": "303445_1.ogg",
+   "secondi": 90,
+   "fonte": "https://it.wikipedia.org/?curid=303445"
+  },
+  {
+   "chiave": 339068,
+   "titolo": "Sacrario militare di Redipuglia",
+   "latitudine": 45.851667,
+   "longitudine": 13.489722,
+   "categoria": "STORIA",
+   "puntata": 1,
+   "file": "339068_1.ogg",
+   "secondi": 91,
+   "fonte": "https://it.wikipedia.org/?curid=339068"
+  },
+  {
+   "chiave": 564657,
+   "titolo": "Diga del Vajont",
+   "latitudine": 46.267319,
+   "longitudine": 12.329261,
+   "categoria": "STORIA",
+   "puntata": 1,
+   "file": "564657_1.ogg",
+   "secondi": 109,
+   "fonte": "https://it.wikipedia.org/?curid=564657"
   },
   {
    "chiave": 602714,
@@ -92,6 +147,17 @@
    "fonte": "https://it.wikipedia.org/?curid=1247468"
   },
   {
+   "chiave": 1753275,
+   "titolo": "Pordenone",
+   "latitudine": 45.9626,
+   "longitudine": 12.6563,
+   "categoria": "STORIA",
+   "puntata": 1,
+   "file": "1753275_1.ogg",
+   "secondi": 97,
+   "fonte": "https://it.wikipedia.org/?curid=1753275"
+  },
+  {
    "chiave": 1879844,
    "titolo": "Stazione di Cervignano-Aquileia-Grado",
    "latitudine": 45.8238,
@@ -123,6 +189,39 @@
    "file": "2435029_1.ogg",
    "secondi": 84,
    "fonte": "https://it.wikipedia.org/?curid=2435029"
+  },
+  {
+   "chiave": 2499758,
+   "titolo": "Trieste",
+   "latitudine": 45.650278,
+   "longitudine": 13.770278,
+   "categoria": "STORIA",
+   "puntata": 1,
+   "file": "2499758_1.ogg",
+   "secondi": 90,
+   "fonte": "https://it.wikipedia.org/?curid=2499758"
+  },
+  {
+   "chiave": 2621525,
+   "titolo": "Udine",
+   "latitudine": 46.066667,
+   "longitudine": 13.233333,
+   "categoria": "STORIA",
+   "puntata": 1,
+   "file": "2621525_1.ogg",
+   "secondi": 93,
+   "fonte": "https://it.wikipedia.org/?curid=2621525"
+  },
+  {
+   "chiave": 2840276,
+   "titolo": "Friuli-Venezia Giulia",
+   "latitudine": 45.636111,
+   "longitudine": 13.804167,
+   "categoria": "STORIA",
+   "puntata": 1,
+   "file": "2840276_1.ogg",
+   "secondi": 87,
+   "fonte": "https://it.wikipedia.org/?curid=2840276"
   },
   {
    "chiave": 3191010,
