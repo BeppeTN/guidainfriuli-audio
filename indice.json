@@ -15,6 +15,39 @@
    "fonte": "https://it.wikipedia.org/?curid=27482"
   },
   {
+   "chiave": 34632,
+   "titolo": "Aiello del Friuli",
+   "latitudine": 45.866667,
+   "longitudine": 13.366667,
+   "categoria": "STORIA",
+   "puntata": 1,
+   "file": "34632_1.ogg",
+   "secondi": 87,
+   "fonte": "https://it.wikipedia.org/?curid=34632"
+  },
+  {
+   "chiave": 35408,
+   "titolo": "Buttrio",
+   "latitudine": 46.016667,
+   "longitudine": 13.333333,
+   "categoria": "STORIA",
+   "puntata": 1,
+   "file": "35408_1.ogg",
+   "secondi": 83,
+   "fonte": "https://it.wikipedia.org/?curid=35408"
+  },
+  {
+   "chiave": 35414,
+   "titolo": "Campoformido",
+   "latitudine": 46.016667,
+   "longitudine": 13.166667,
+   "categoria": "STORIA",
+   "puntata": 1,
+   "file": "35414_1.ogg",
+   "secondi": 90,
+   "fonte": "https://it.wikipedia.org/?curid=35414"
+  },
+  {
    "chiave": 35433,
    "titolo": "Cervignano del Friuli",
    "latitudine": 45.823056,
@@ -26,6 +59,182 @@
    "fonte": "https://it.wikipedia.org/?curid=35433"
   },
   {
+   "chiave": 35581,
+   "titolo": "Martignacco",
+   "latitudine": 46.1,
+   "longitudine": 13.133333,
+   "categoria": "STORIA",
+   "puntata": 1,
+   "file": "35581_1.ogg",
+   "secondi": 95,
+   "fonte": "https://it.wikipedia.org/?curid=35581"
+  },
+  {
+   "chiave": 35604,
+   "titolo": "Pagnacco",
+   "latitudine": 46.116667,
+   "longitudine": 13.183333,
+   "categoria": "STORIA",
+   "puntata": 1,
+   "file": "35604_1.ogg",
+   "secondi": 89,
+   "fonte": "https://it.wikipedia.org/?curid=35604"
+  },
+  {
+   "chiave": 35616,
+   "titolo": "Pasian di Prato",
+   "latitudine": 46.05,
+   "longitudine": 13.2,
+   "categoria": "STORIA",
+   "puntata": 1,
+   "file": "35616_1.ogg",
+   "secondi": 88,
+   "fonte": "https://it.wikipedia.org/?curid=35616"
+  },
+  {
+   "chiave": 35621,
+   "titolo": "Pavia di Udine",
+   "latitudine": 46,
+   "longitudine": 13.3,
+   "categoria": "STORIA",
+   "puntata": 1,
+   "file": "35621_1.ogg",
+   "secondi": 85,
+   "fonte": "https://it.wikipedia.org/?curid=35621"
+  },
+  {
+   "chiave": 35626,
+   "titolo": "Porpetto",
+   "latitudine": 45.85,
+   "longitudine": 13.216667,
+   "categoria": "STORIA",
+   "puntata": 1,
+   "file": "35626_1.ogg",
+   "secondi": 96,
+   "fonte": "https://it.wikipedia.org/?curid=35626"
+  },
+  {
+   "chiave": 36062,
+   "titolo": "Medea (Italia)",
+   "latitudine": 45.916667,
+   "longitudine": 13.416667,
+   "categoria": "STORIA",
+   "puntata": 1,
+   "file": "36062_1.ogg",
+   "secondi": 84,
+   "fonte": "https://it.wikipedia.org/?curid=36062"
+  },
+  {
+   "chiave": 36074,
+   "titolo": "Romans d'Isonzo",
+   "latitudine": 45.883333,
+   "longitudine": 13.433333,
+   "categoria": "STORIA",
+   "puntata": 1,
+   "file": "36074_1.ogg",
+   "secondi": 92,
+   "fonte": "https://it.wikipedia.org/?curid=36074"
+  },
+  {
+   "chiave": 36090,
+   "titolo": "Turriaco",
+   "latitudine": 45.821463,
+   "longitudine": 13.444422,
+   "categoria": "STORIA",
+   "puntata": 1,
+   "file": "36090_1.ogg",
+   "secondi": 92,
+   "fonte": "https://it.wikipedia.org/?curid=36090"
+  },
+  {
+   "chiave": 36091,
+   "titolo": "Villesse",
+   "latitudine": 45.866667,
+   "longitudine": 13.433333,
+   "categoria": "STORIA",
+   "puntata": 1,
+   "file": "36091_1.ogg",
+   "secondi": 93,
+   "fonte": "https://it.wikipedia.org/?curid=36091"
+  },
+  {
+   "chiave": 36932,
+   "titolo": "Povoletto",
+   "latitudine": 46.116667,
+   "longitudine": 13.283333,
+   "categoria": "STORIA",
+   "puntata": 1,
+   "file": "36932_1.ogg",
+   "secondi": 91,
+   "fonte": "https://it.wikipedia.org/?curid=36932"
+  },
+  {
+   "chiave": 36935,
+   "titolo": "Pradamano",
+   "latitudine": 46.033333,
+   "longitudine": 13.3,
+   "categoria": "STORIA",
+   "puntata": 1,
+   "file": "36935_1.ogg",
+   "secondi": 80,
+   "fonte": "https://it.wikipedia.org/?curid=36935"
+  },
+  {
+   "chiave": 36944,
+   "titolo": "Reana del Rojale",
+   "latitudine": 46.15,
+   "longitudine": 13.233333,
+   "categoria": "STORIA",
+   "puntata": 1,
+   "file": "36944_1.ogg",
+   "secondi": 90,
+   "fonte": "https://it.wikipedia.org/?curid=36944"
+  },
+  {
+   "chiave": 36945,
+   "titolo": "Remanzacco",
+   "latitudine": 46.083333,
+   "longitudine": 13.316667,
+   "categoria": "STORIA",
+   "puntata": 1,
+   "file": "36945_1.ogg",
+   "secondi": 91,
+   "fonte": "https://it.wikipedia.org/?curid=36945"
+  },
+  {
+   "chiave": 36956,
+   "titolo": "San Vito al Torre",
+   "latitudine": 45.9,
+   "longitudine": 13.366667,
+   "categoria": "STORIA",
+   "puntata": 1,
+   "file": "36956_1.ogg",
+   "secondi": 96,
+   "fonte": "https://it.wikipedia.org/?curid=36956"
+  },
+  {
+   "chiave": 36958,
+   "titolo": "Santa Maria la Longa",
+   "latitudine": 45.933611,
+   "longitudine": 13.29,
+   "categoria": "STORIA",
+   "puntata": 1,
+   "file": "36958_1.ogg",
+   "secondi": 87,
+   "fonte": "https://it.wikipedia.org/?curid=36958"
+  },
+  {
+   "chiave": 36972,
+   "titolo": "Tavagnacco",
+   "latitudine": 46.133333,
+   "longitudine": 13.216667,
+   "categoria": "STORIA",
+   "puntata": 1,
+   "file": "36972_1.ogg",
+   "secondi": 85,
+   "fonte": "https://it.wikipedia.org/?curid=36972"
+  },
+  {
    "chiave": 36997,
    "titolo": "Villa Vicentina",
    "latitudine": 45.816667,
@@ -35,6 +244,17 @@
    "file": "36997_1.ogg",
    "secondi": 94,
    "fonte": "https://it.wikipedia.org/?curid=36997"
+  },
+  {
+   "chiave": 36998,
+   "titolo": "Visco",
+   "latitudine": 45.9,
+   "longitudine": 13.35,
+   "categoria": "STORIA",
+   "puntata": 1,
+   "file": "36998_1.ogg",
+   "secondi": 94,
+   "fonte": "https://it.wikipedia.org/?curid=36998"
   },
   {
    "chiave": 48711,
@@ -59,6 +279,17 @@
    "fonte": "https://it.wikipedia.org/?curid=66849"
   },
   {
+   "chiave": 73417,
+   "titolo": "Fortezza di Palmanova",
+   "latitudine": 45.905344,
+   "longitudine": 13.309933,
+   "categoria": "STORIA",
+   "puntata": 1,
+   "file": "73417_1.ogg",
+   "secondi": 93,
+   "fonte": "https://it.wikipedia.org/?curid=73417"
+  },
+  {
    "chiave": 109466,
    "titolo": "Scodovacca",
    "latitudine": 45.82166666666667,
@@ -68,6 +299,17 @@
    "file": "109466_1.ogg",
    "secondi": 88,
    "fonte": "https://it.wikipedia.org/?curid=109466"
+  },
+  {
+   "chiave": 274945,
+   "titolo": "Fiumicello",
+   "latitudine": 45.79202,
+   "longitudine": 13.40964,
+   "categoria": "STORIA",
+   "puntata": 1,
+   "file": "274945_1.ogg",
+   "secondi": 95,
+   "fonte": "https://it.wikipedia.org/?curid=274945"
   },
   {
    "chiave": 275994,
@@ -103,6 +345,17 @@
    "fonte": "https://it.wikipedia.org/?curid=339068"
   },
   {
+   "chiave": 365499,
+   "titolo": "Torviscosa",
+   "latitudine": 45.816667,
+   "longitudine": 13.283333,
+   "categoria": "STORIA",
+   "puntata": 1,
+   "file": "365499_1.ogg",
+   "secondi": 84,
+   "fonte": "https://it.wikipedia.org/?curid=365499"
+  },
+  {
    "chiave": 564657,
    "titolo": "Diga del Vajont",
    "latitudine": 46.267319,
@@ -125,6 +378,28 @@
    "fonte": "https://it.wikipedia.org/?curid=602714"
   },
   {
+   "chiave": 653245,
+   "titolo": "Natisone",
+   "latitudine": 45.945,
+   "longitudine": 13.365417,
+   "categoria": "STORIA",
+   "puntata": 1,
+   "file": "653245_1.ogg",
+   "secondi": 87,
+   "fonte": "https://it.wikipedia.org/?curid=653245"
+  },
+  {
+   "chiave": 839059,
+   "titolo": "Strassoldo",
+   "latitudine": 45.86013,
+   "longitudine": 13.32234,
+   "categoria": "STORIA",
+   "puntata": 1,
+   "file": "839059_1.ogg",
+   "secondi": 81,
+   "fonte": "https://it.wikipedia.org/?curid=839059"
+  },
+  {
    "chiave": 963421,
    "titolo": "Torre (torrente)",
    "latitudine": 45.8104911,
@@ -136,6 +411,17 @@
    "fonte": "https://it.wikipedia.org/?curid=963421"
   },
   {
+   "chiave": 1194767,
+   "titolo": "Ruda (Italia)",
+   "latitudine": 45.833333,
+   "longitudine": 13.4,
+   "categoria": "STORIA",
+   "puntata": 1,
+   "file": "1194767_1.ogg",
+   "secondi": 74,
+   "fonte": "https://it.wikipedia.org/?curid=1194767"
+  },
+  {
    "chiave": 1247468,
    "titolo": "Basilica di Santa Maria Assunta (Aquileia)",
    "latitudine": 45.769722,
@@ -145,6 +431,50 @@
    "file": "1247468_1.ogg",
    "secondi": 89,
    "fonte": "https://it.wikipedia.org/?curid=1247468"
+  },
+  {
+   "chiave": 1255686,
+   "titolo": "Bagnaria Arsa",
+   "latitudine": 45.883333,
+   "longitudine": 13.283333,
+   "categoria": "STORIA",
+   "puntata": 1,
+   "file": "1255686_1.ogg",
+   "secondi": 92,
+   "fonte": "https://it.wikipedia.org/?curid=1255686"
+  },
+  {
+   "chiave": 1323334,
+   "titolo": "Castello di Udine",
+   "latitudine": 46.064747,
+   "longitudine": 13.23568,
+   "categoria": "STORIA",
+   "puntata": 1,
+   "file": "1323334_1.ogg",
+   "secondi": 90,
+   "fonte": "https://it.wikipedia.org/?curid=1323334"
+  },
+  {
+   "chiave": 1351510,
+   "titolo": "Cattedrale di Udine",
+   "latitudine": 46.062512,
+   "longitudine": 13.237261,
+   "categoria": "STORIA",
+   "puntata": 1,
+   "file": "1351510_1.ogg",
+   "secondi": 89,
+   "fonte": "https://it.wikipedia.org/?curid=1351510"
+  },
+  {
+   "chiave": 1595099,
+   "titolo": "PalaCarnera",
+   "latitudine": 46.082095,
+   "longitudine": 13.201919,
+   "categoria": "STORIA",
+   "puntata": 1,
+   "file": "1595099_1.ogg",
+   "secondi": 87,
+   "fonte": "https://it.wikipedia.org/?curid=1595099"
   },
   {
    "chiave": 1753275,
@@ -180,6 +510,28 @@
    "fonte": "https://it.wikipedia.org/?curid=2055473"
   },
   {
+   "chiave": 2157046,
+   "titolo": "Campolongo Tapogliano",
+   "latitudine": 45.866667,
+   "longitudine": 13.383333,
+   "categoria": "STORIA",
+   "puntata": 1,
+   "file": "2157046_1.ogg",
+   "secondi": 81,
+   "fonte": "https://it.wikipedia.org/?curid=2157046"
+  },
+  {
+   "chiave": 2206783,
+   "titolo": "Friuli",
+   "latitudine": 46,
+   "longitudine": 13.2,
+   "categoria": "STORIA",
+   "puntata": 1,
+   "file": "2206783_1.ogg",
+   "secondi": 97,
+   "fonte": "https://it.wikipedia.org/?curid=2206783"
+  },
+  {
    "chiave": 2435029,
    "titolo": "Terzo di Aquileia",
    "latitudine": 45.8,
@@ -202,6 +554,28 @@
    "fonte": "https://it.wikipedia.org/?curid=2499758"
   },
   {
+   "chiave": 2536333,
+   "titolo": "Trivignano Udinese",
+   "latitudine": 45.95,
+   "longitudine": 13.333333,
+   "categoria": "STORIA",
+   "puntata": 1,
+   "file": "2536333_1.ogg",
+   "secondi": 85,
+   "fonte": "https://it.wikipedia.org/?curid=2536333"
+  },
+  {
+   "chiave": 2564639,
+   "titolo": "Piazza Libertà (Udine)",
+   "latitudine": 46.063366,
+   "longitudine": 13.23578,
+   "categoria": "STORIA",
+   "puntata": 1,
+   "file": "2564639_1.ogg",
+   "secondi": 88,
+   "fonte": "https://it.wikipedia.org/?curid=2564639"
+  },
+  {
    "chiave": 2621525,
    "titolo": "Udine",
    "latitudine": 46.066667,
@@ -211,6 +585,28 @@
    "file": "2621525_1.ogg",
    "secondi": 93,
    "fonte": "https://it.wikipedia.org/?curid=2621525"
+  },
+  {
+   "chiave": 2649200,
+   "titolo": "Gonars",
+   "latitudine": 45.9,
+   "longitudine": 13.233333,
+   "categoria": "STORIA",
+   "puntata": 1,
+   "file": "2649200_1.ogg",
+   "secondi": 91,
+   "fonte": "https://it.wikipedia.org/?curid=2649200"
+  },
+  {
+   "chiave": 2834190,
+   "titolo": "Castions di Strada",
+   "latitudine": 45.9,
+   "longitudine": 13.183333,
+   "categoria": "STORIA",
+   "puntata": 1,
+   "file": "2834190_1.ogg",
+   "secondi": 92,
+   "fonte": "https://it.wikipedia.org/?curid=2834190"
   },
   {
    "chiave": 2840276,
@@ -257,6 +653,39 @@
    "fonte": "https://it.wikipedia.org/?curid=3615654"
   },
   {
+   "chiave": 6094144,
+   "titolo": "Villa Veritti",
+   "latitudine": 46.05827,
+   "longitudine": 13.22785,
+   "categoria": "STORIA",
+   "puntata": 1,
+   "file": "6094144_1.ogg",
+   "secondi": 93,
+   "fonte": "https://it.wikipedia.org/?curid=6094144"
+  },
+  {
+   "chiave": 6177917,
+   "titolo": "Loggia del Lionello",
+   "latitudine": 46.063319,
+   "longitudine": 13.235436,
+   "categoria": "STORIA",
+   "puntata": 1,
+   "file": "6177917_1.ogg",
+   "secondi": 88,
+   "fonte": "https://it.wikipedia.org/?curid=6177917"
+  },
+  {
+   "chiave": 6699725,
+   "titolo": "Fiumicello Villa Vicentina",
+   "latitudine": 45.783333,
+   "longitudine": 13.416667,
+   "categoria": "STORIA",
+   "puntata": 1,
+   "file": "6699725_1.ogg",
+   "secondi": 88,
+   "fonte": "https://it.wikipedia.org/?curid=6699725"
+  },
+  {
    "chiave": 7621862,
    "titolo": "Duomo di Cervignano del Friuli",
    "latitudine": 45.821944,
@@ -277,6 +706,17 @@
    "file": "7687003_1.ogg",
    "secondi": 82,
    "fonte": "https://it.wikipedia.org/?curid=7687003"
+  },
+  {
+   "chiave": 7784976,
+   "titolo": "Joannis",
+   "latitudine": 45.875916,
+   "longitudine": 13.34402,
+   "categoria": "STORIA",
+   "puntata": 1,
+   "file": "7784976_1.ogg",
+   "secondi": 89,
+   "fonte": "https://it.wikipedia.org/?curid=7784976"
   },
   {
    "chiave": 8271069,
