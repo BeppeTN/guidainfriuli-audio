@@ -26,6 +26,17 @@
    "fonte": "https://it.wikipedia.org/?curid=34632"
   },
   {
+   "chiave": 35399,
+   "titolo": "Bicinicco",
+   "latitudine": 45.933333,
+   "longitudine": 13.25,
+   "categoria": "STORIA",
+   "puntata": 1,
+   "file": "35399_1.ogg",
+   "secondi": 82,
+   "fonte": "https://it.wikipedia.org/?curid=35399"
+  },
+  {
    "chiave": 35408,
    "titolo": "Buttrio",
    "latitudine": 46.016667,
@@ -57,6 +68,17 @@
    "file": "35433_1.ogg",
    "secondi": 91,
    "fonte": "https://it.wikipedia.org/?curid=35433"
+  },
+  {
+   "chiave": 35436,
+   "titolo": "Chiopris-Viscone",
+   "latitudine": 45.92667,
+   "longitudine": 13.40417,
+   "categoria": "STORIA",
+   "puntata": 1,
+   "file": "35436_1.ogg",
+   "secondi": 93,
+   "fonte": "https://it.wikipedia.org/?curid=35436"
   },
   {
    "chiave": 35581,
@@ -224,6 +246,17 @@
    "fonte": "https://it.wikipedia.org/?curid=36958"
   },
   {
+   "chiave": 36969,
+   "titolo": "Tapogliano",
+   "latitudine": 45.87601,
+   "longitudine": 13.39965,
+   "categoria": "STORIA",
+   "puntata": 1,
+   "file": "36969_1.ogg",
+   "secondi": 70,
+   "fonte": "https://it.wikipedia.org/?curid=36969"
+  },
+  {
    "chiave": 36972,
    "titolo": "Tavagnacco",
    "latitudine": 46.133333,
@@ -301,6 +334,17 @@
    "fonte": "https://it.wikipedia.org/?curid=109466"
   },
   {
+   "chiave": 225071,
+   "titolo": "Cargnacco",
+   "latitudine": 46.004,
+   "longitudine": 13.235,
+   "categoria": "STORIA",
+   "puntata": 1,
+   "file": "225071_1.ogg",
+   "secondi": 82,
+   "fonte": "https://it.wikipedia.org/?curid=225071"
+  },
+  {
    "chiave": 274945,
    "titolo": "Fiumicello",
    "latitudine": 45.79202,
@@ -321,6 +365,17 @@
    "file": "275994_1.ogg",
    "secondi": 94,
    "fonte": "https://it.wikipedia.org/?curid=275994"
+  },
+  {
+   "chiave": 289584,
+   "titolo": "Educandato Uccellis",
+   "latitudine": 46.068611,
+   "longitudine": 13.234722,
+   "categoria": "STORIA",
+   "puntata": 1,
+   "file": "289584_1.ogg",
+   "secondi": 88,
+   "fonte": "https://it.wikipedia.org/?curid=289584"
   },
   {
    "chiave": 303445,
@@ -356,6 +411,17 @@
    "fonte": "https://it.wikipedia.org/?curid=365499"
   },
   {
+   "chiave": 448140,
+   "titolo": "Malisana",
+   "latitudine": 45.816667,
+   "longitudine": 13.283333,
+   "categoria": "STORIA",
+   "puntata": 1,
+   "file": "448140_1.ogg",
+   "secondi": 89,
+   "fonte": "https://it.wikipedia.org/?curid=448140"
+  },
+  {
    "chiave": 564657,
    "titolo": "Diga del Vajont",
    "latitudine": 46.267319,
@@ -389,6 +455,17 @@
    "fonte": "https://it.wikipedia.org/?curid=653245"
   },
   {
+   "chiave": 793150,
+   "titolo": "Teatro Nuovo Giovanni da Udine",
+   "latitudine": 46.0655,
+   "longitudine": 13.24467,
+   "categoria": "STORIA",
+   "puntata": 1,
+   "file": "793150_1.ogg",
+   "secondi": 89,
+   "fonte": "https://it.wikipedia.org/?curid=793150"
+  },
+  {
    "chiave": 839059,
    "titolo": "Strassoldo",
    "latitudine": 45.86013,
@@ -398,6 +475,28 @@
    "file": "839059_1.ogg",
    "secondi": 81,
    "fonte": "https://it.wikipedia.org/?curid=839059"
+  },
+  {
+   "chiave": 845368,
+   "titolo": "Judrio",
+   "latitudine": 45.8739,
+   "longitudine": 13.4172,
+   "categoria": "STORIA",
+   "puntata": 1,
+   "file": "845368_1.ogg",
+   "secondi": 84,
+   "fonte": "https://it.wikipedia.org/?curid=845368"
+  },
+  {
+   "chiave": 859015,
+   "titolo": "Clauiano",
+   "latitudine": 45.93087,
+   "longitudine": 13.334,
+   "categoria": "STORIA",
+   "puntata": 1,
+   "file": "859015_1.ogg",
+   "secondi": 86,
+   "fonte": "https://it.wikipedia.org/?curid=859015"
   },
   {
    "chiave": 963421,
@@ -477,6 +576,28 @@
    "fonte": "https://it.wikipedia.org/?curid=1595099"
   },
   {
+   "chiave": 1676072,
+   "titolo": "Arco Bollani",
+   "latitudine": 46.063817,
+   "longitudine": 13.235653,
+   "categoria": "STORIA",
+   "puntata": 1,
+   "file": "1676072_1.ogg",
+   "secondi": 85,
+   "fonte": "https://it.wikipedia.org/?curid=1676072"
+  },
+  {
+   "chiave": 1713655,
+   "titolo": "Palazzo Antonini",
+   "latitudine": 46.066389,
+   "longitudine": 13.233611,
+   "categoria": "STORIA",
+   "puntata": 1,
+   "file": "1713655_1.ogg",
+   "secondi": 97,
+   "fonte": "https://it.wikipedia.org/?curid=1713655"
+  },
+  {
    "chiave": 1753275,
    "titolo": "Pordenone",
    "latitudine": 45.9626,
@@ -486,6 +607,28 @@
    "file": "1753275_1.ogg",
    "secondi": 97,
    "fonte": "https://it.wikipedia.org/?curid=1753275"
+  },
+  {
+   "chiave": 1830834,
+   "titolo": "Natissa",
+   "latitudine": 45.736964,
+   "longitudine": 13.345407,
+   "categoria": "STORIA",
+   "puntata": 1,
+   "file": "1830834_1.ogg",
+   "secondi": 83,
+   "fonte": "https://it.wikipedia.org/?curid=1830834"
+  },
+  {
+   "chiave": 1873863,
+   "titolo": "Bressa",
+   "latitudine": 46.036389,
+   "longitudine": 13.144167,
+   "categoria": "STORIA",
+   "puntata": 1,
+   "file": "1873863_1.ogg",
+   "secondi": 78,
+   "fonte": "https://it.wikipedia.org/?curid=1873863"
   },
   {
    "chiave": 1879844,
@@ -510,6 +653,17 @@
    "fonte": "https://it.wikipedia.org/?curid=2055473"
   },
   {
+   "chiave": 2059816,
+   "titolo": "Chiesa del Santissimo Redentore (Palmanova)",
+   "latitudine": 45.906248,
+   "longitudine": 13.309666,
+   "categoria": "STORIA",
+   "puntata": 1,
+   "file": "2059816_1.ogg",
+   "secondi": 88,
+   "fonte": "https://it.wikipedia.org/?curid=2059816"
+  },
+  {
    "chiave": 2157046,
    "titolo": "Campolongo Tapogliano",
    "latitudine": 45.866667,
@@ -519,6 +673,17 @@
    "file": "2157046_1.ogg",
    "secondi": 81,
    "fonte": "https://it.wikipedia.org/?curid=2157046"
+  },
+  {
+   "chiave": 2189928,
+   "titolo": "Tempio di Cargnacco",
+   "latitudine": 46.002827,
+   "longitudine": 13.237152,
+   "categoria": "STORIA",
+   "puntata": 1,
+   "file": "2189928_1.ogg",
+   "secondi": 87,
+   "fonte": "https://it.wikipedia.org/?curid=2189928"
   },
   {
    "chiave": 2206783,
@@ -565,6 +730,61 @@
    "fonte": "https://it.wikipedia.org/?curid=2536333"
   },
   {
+   "chiave": 2555880,
+   "titolo": "Museo archeologico nazionale di Aquileia",
+   "latitudine": 45.767617,
+   "longitudine": 13.368847,
+   "categoria": "STORIA",
+   "puntata": 1,
+   "file": "2555880_1.ogg",
+   "secondi": 94,
+   "fonte": "https://it.wikipedia.org/?curid=2555880"
+  },
+  {
+   "chiave": 2562385,
+   "titolo": "Palazzo Patriarcale (Udine)",
+   "latitudine": 46.06369,
+   "longitudine": 13.23998,
+   "categoria": "STORIA",
+   "puntata": 1,
+   "file": "2562385_1.ogg",
+   "secondi": 86,
+   "fonte": "https://it.wikipedia.org/?curid=2562385"
+  },
+  {
+   "chiave": 2562394,
+   "titolo": "Museo diocesano e gallerie del Tiepolo",
+   "latitudine": 46.063561,
+   "longitudine": 13.240056,
+   "categoria": "STORIA",
+   "puntata": 1,
+   "file": "2562394_1.ogg",
+   "secondi": 89,
+   "fonte": "https://it.wikipedia.org/?curid=2562394"
+  },
+  {
+   "chiave": 2562429,
+   "titolo": "Santuario della Beata Vergine delle Grazie (Udine)",
+   "latitudine": 46.06722,
+   "longitudine": 13.23906,
+   "categoria": "STORIA",
+   "puntata": 1,
+   "file": "2562429_1.ogg",
+   "secondi": 88,
+   "fonte": "https://it.wikipedia.org/?curid=2562429"
+  },
+  {
+   "chiave": 2562445,
+   "titolo": "Chiesa di Santa Maria di Castello (Udine)",
+   "latitudine": 46.06468,
+   "longitudine": 13.23667,
+   "categoria": "STORIA",
+   "puntata": 1,
+   "file": "2562445_1.ogg",
+   "secondi": 89,
+   "fonte": "https://it.wikipedia.org/?curid=2562445"
+  },
+  {
    "chiave": 2564639,
    "titolo": "Piazza Libertà (Udine)",
    "latitudine": 46.063366,
@@ -574,6 +794,17 @@
    "file": "2564639_1.ogg",
    "secondi": 88,
    "fonte": "https://it.wikipedia.org/?curid=2564639"
+  },
+  {
+   "chiave": 2575970,
+   "titolo": "Civici musei e gallerie di storia e arte",
+   "latitudine": 46.064367,
+   "longitudine": 13.236072,
+   "categoria": "STORIA",
+   "puntata": 1,
+   "file": "2575970_1.ogg",
+   "secondi": 82,
+   "fonte": "https://it.wikipedia.org/?curid=2575970"
   },
   {
    "chiave": 2621525,
@@ -596,6 +827,17 @@
    "file": "2649200_1.ogg",
    "secondi": 91,
    "fonte": "https://it.wikipedia.org/?curid=2649200"
+  },
+  {
+   "chiave": 2664728,
+   "titolo": "Castello di Saciletto",
+   "latitudine": 45.84702,
+   "longitudine": 13.36602,
+   "categoria": "STORIA",
+   "puntata": 1,
+   "file": "2664728_1.ogg",
+   "secondi": 90,
+   "fonte": "https://it.wikipedia.org/?curid=2664728"
   },
   {
    "chiave": 2834190,
@@ -653,6 +895,116 @@
    "fonte": "https://it.wikipedia.org/?curid=3615654"
   },
   {
+   "chiave": 3857345,
+   "titolo": "Campo di concentramento di Gonars",
+   "latitudine": 45.896556,
+   "longitudine": 13.237528,
+   "categoria": "STORIA",
+   "puntata": 1,
+   "file": "3857345_1.ogg",
+   "secondi": 91,
+   "fonte": "https://it.wikipedia.org/?curid=3857345"
+  },
+  {
+   "chiave": 3893590,
+   "titolo": "Porto Nogaro",
+   "latitudine": 45.7967,
+   "longitudine": 13.2294,
+   "categoria": "STORIA",
+   "puntata": 1,
+   "file": "3893590_1.ogg",
+   "secondi": 88,
+   "fonte": "https://it.wikipedia.org/?curid=3893590"
+  },
+  {
+   "chiave": 4044142,
+   "titolo": "Oratorio della Purità",
+   "latitudine": 46.06213,
+   "longitudine": 13.2377,
+   "categoria": "STORIA",
+   "puntata": 1,
+   "file": "4044142_1.ogg",
+   "secondi": 89,
+   "fonte": "https://it.wikipedia.org/?curid=4044142"
+  },
+  {
+   "chiave": 4209673,
+   "titolo": "Museo di arte moderna e contemporanea (Udine)",
+   "latitudine": 46.062425,
+   "longitudine": 13.235119,
+   "categoria": "STORIA",
+   "puntata": 1,
+   "file": "4209673_1.ogg",
+   "secondi": 91,
+   "fonte": "https://it.wikipedia.org/?curid=4209673"
+  },
+  {
+   "chiave": 4257364,
+   "titolo": "Canale Ledra",
+   "latitudine": 46.1007,
+   "longitudine": 13.1256,
+   "categoria": "STORIA",
+   "puntata": 1,
+   "file": "4257364_1.ogg",
+   "secondi": 79,
+   "fonte": "https://it.wikipedia.org/?curid=4257364"
+  },
+  {
+   "chiave": 4518421,
+   "titolo": "Chiesa di San Giacomo Apostolo (Udine, capoluogo)",
+   "latitudine": 46.063,
+   "longitudine": 13.23282,
+   "categoria": "STORIA",
+   "puntata": 1,
+   "file": "4518421_1.ogg",
+   "secondi": 89,
+   "fonte": "https://it.wikipedia.org/?curid=4518421"
+  },
+  {
+   "chiave": 4527180,
+   "titolo": "Chiesa di San Francesco (Udine)",
+   "latitudine": 46.06082,
+   "longitudine": 13.23573,
+   "categoria": "STORIA",
+   "puntata": 1,
+   "file": "4527180_1.ogg",
+   "secondi": 91,
+   "fonte": "https://it.wikipedia.org/?curid=4527180"
+  },
+  {
+   "chiave": 4542461,
+   "titolo": "Tempio ossario dei Caduti d'Italia",
+   "latitudine": 46.06098,
+   "longitudine": 13.22781,
+   "categoria": "STORIA",
+   "puntata": 1,
+   "file": "4542461_1.ogg",
+   "secondi": 89,
+   "fonte": "https://it.wikipedia.org/?curid=4542461"
+  },
+  {
+   "chiave": 5284543,
+   "titolo": "Versa (Romans d'Isonzo)",
+   "latitudine": 45.89997,
+   "longitudine": 13.41815,
+   "categoria": "STORIA",
+   "puntata": 1,
+   "file": "5284543_1.ogg",
+   "secondi": 84,
+   "fonte": "https://it.wikipedia.org/?curid=5284543"
+  },
+  {
+   "chiave": 5579436,
+   "titolo": "Canale Anfora",
+   "latitudine": 45.76962,
+   "longitudine": 13.3532,
+   "categoria": "STORIA",
+   "puntata": 1,
+   "file": "5579436_1.ogg",
+   "secondi": 86,
+   "fonte": "https://it.wikipedia.org/?curid=5579436"
+  },
+  {
    "chiave": 6094144,
    "titolo": "Villa Veritti",
    "latitudine": 46.05827,
@@ -697,6 +1049,17 @@
    "fonte": "https://it.wikipedia.org/?curid=7621862"
   },
   {
+   "chiave": 7645697,
+   "titolo": "Ialmicco",
+   "latitudine": 45.91333,
+   "longitudine": 13.34611,
+   "categoria": "STORIA",
+   "puntata": 1,
+   "file": "7645697_1.ogg",
+   "secondi": 88,
+   "fonte": "https://it.wikipedia.org/?curid=7645697"
+  },
+  {
    "chiave": 7687003,
    "titolo": "Chiesa di San Marco Evangelista (Scodovacca, Cervignano del Friuli)",
    "latitudine": 45.821658,
@@ -708,6 +1071,28 @@
    "fonte": "https://it.wikipedia.org/?curid=7687003"
   },
   {
+   "chiave": 7694004,
+   "titolo": "Percoto",
+   "latitudine": 45.97471,
+   "longitudine": 13.32304,
+   "categoria": "STORIA",
+   "puntata": 1,
+   "file": "7694004_1.ogg",
+   "secondi": 81,
+   "fonte": "https://it.wikipedia.org/?curid=7694004"
+  },
+  {
+   "chiave": 7694048,
+   "titolo": "Lavariano",
+   "latitudine": 45.95604,
+   "longitudine": 13.22825,
+   "categoria": "STORIA",
+   "puntata": 1,
+   "file": "7694048_1.ogg",
+   "secondi": 75,
+   "fonte": "https://it.wikipedia.org/?curid=7694048"
+  },
+  {
    "chiave": 7784976,
    "titolo": "Joannis",
    "latitudine": 45.875916,
@@ -717,6 +1102,17 @@
    "file": "7784976_1.ogg",
    "secondi": 89,
    "fonte": "https://it.wikipedia.org/?curid=7784976"
+  },
+  {
+   "chiave": 8055893,
+   "titolo": "Chiesa della Beata Vergine del Carmine (Udine)",
+   "latitudine": 46.058719,
+   "longitudine": 13.243306,
+   "categoria": "STORIA",
+   "puntata": 1,
+   "file": "8055893_1.ogg",
+   "secondi": 88,
+   "fonte": "https://it.wikipedia.org/?curid=8055893"
   },
   {
    "chiave": 8271069,
@@ -741,6 +1137,17 @@
    "fonte": "https://it.wikipedia.org/?curid=8519201"
   },
   {
+   "chiave": 8625267,
+   "titolo": "Stabilimento di Torviscosa",
+   "latitudine": 45.824578,
+   "longitudine": 13.281775,
+   "categoria": "STORIA",
+   "puntata": 1,
+   "file": "8625267_1.ogg",
+   "secondi": 94,
+   "fonte": "https://it.wikipedia.org/?curid=8625267"
+  },
+  {
    "chiave": 8677404,
    "titolo": "Palazzo Vianelli (Terzo di Aquileia)",
    "latitudine": 45.800272,
@@ -750,6 +1157,17 @@
    "file": "8677404_1.ogg",
    "secondi": 81,
    "fonte": "https://it.wikipedia.org/?curid=8677404"
+  },
+  {
+   "chiave": 8887664,
+   "titolo": "Piazza Grande (Palmanova)",
+   "latitudine": 45.9054,
+   "longitudine": 13.30998,
+   "categoria": "STORIA",
+   "puntata": 1,
+   "file": "8887664_1.ogg",
+   "secondi": 84,
+   "fonte": "https://it.wikipedia.org/?curid=8887664"
   },
   {
    "chiave": 8922569,
@@ -772,6 +1190,28 @@
    "file": "9254313_1.ogg",
    "secondi": 80,
    "fonte": "https://it.wikipedia.org/?curid=9254313"
+  },
+  {
+   "chiave": 9775759,
+   "titolo": "Centro sportivo Dino Bruseschi",
+   "latitudine": 46.0823,
+   "longitudine": 13.19444,
+   "categoria": "STORIA",
+   "puntata": 1,
+   "file": "9775759_1.ogg",
+   "secondi": 69,
+   "fonte": "https://it.wikipedia.org/?curid=9775759"
+  },
+  {
+   "chiave": 10577579,
+   "titolo": "Villaggio neolitico di Sammardenchia",
+   "latitudine": 45.998417,
+   "longitudine": 13.224861,
+   "categoria": "STORIA",
+   "puntata": 1,
+   "file": "10577579_1.ogg",
+   "secondi": 87,
+   "fonte": "https://it.wikipedia.org/?curid=10577579"
   }
  ]
 }
