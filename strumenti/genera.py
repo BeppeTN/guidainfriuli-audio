@@ -43,6 +43,10 @@ PREZZO_VOCE = float(os.environ.get("PREZZO_VOCE", "20") or 20)
 # e il raggio in chilometri attorno a ciascuno. Lì si fanno tutte e tre le puntate prima di passare al resto.
 PRIMA_QUI = [tuple(float(n) for n in c.split(",")) for c in os.environ.get("PRIMA_QUI", "").split(";") if c.strip()]
 RAGGIO_KM = float(os.environ.get("RAGGIO_KM", "10") or 10)
+# Quali puntate dei luoghi di storia registrare: "1,2,3" per tutte, "1,2" per fermarsi alle seconde.
+PUNTATE = [int(n) for n in os.environ.get("PUNTATE", "1,2,3").split(",") if n.strip()]
+# Con "1" si lavora solo nella zona scelta: il resto della regione aspetta.
+SOLO_ZONA = os.environ.get("SOLO_ZONA", "") == "1"
 COSTO_TESTO = 0.003  # stima larga, in dollari, del testo di un racconto
 
 GEMINI = "https://generativelanguage.googleapis.com/v1beta/models/"
@@ -127,6 +131,40 @@ Come scrivere:
 Rispondi soltanto con il racconto, oppure con la parola NIENTE."""
 
 # Sotto queste lunghezze la voce di Wikipedia non basta per quella puntata.
+ISTRUZIONI_ESCURSIONE = """Sei la voce di un'audioguida per chi viaggia in auto in Friuli Venezia Giulia: un compagno di viaggio che suggerisce dove fermarsi a camminare.
+Ricevi il nome di una passeggiata o di un sentiero e un testo con ciò che se ne sa.
+Scrivi un suggerimento da ascoltare, in italiano, che faccia venire voglia di scendere dall'auto e percorrerlo.
+
+Che cosa dire:
+- Descrivi la passeggiata: da dove si parte, quanto è lunga o quanto tempo richiede, com'è il terreno e che cosa si vede camminando (acqua, boschi, campagna, panorami, animali).
+- Aggiungi, se il testo la riporta, una curiosità sul luogo.
+- Si parla di camminare all'aperto: non proporre visite a chiese, musei o monumenti.
+- Usa soltanto ciò che è scritto nel testo ricevuto. Non aggiungere luoghi, orari, distanze, difficoltà o giudizi che lì non compaiono, nemmeno se li conosci.
+
+Lunghezza:
+- Tra 90 e 160 parole quando il testo offre abbastanza materiale.
+- Se il testo è povero, scrivi un suggerimento più corto: mai allungare con frasi vuote o generiche.
+
+Come scrivere:
+- Per l'orecchio: frasi brevi, tono caldo e invitante, come un amico del posto che dà un consiglio.
+- Comincia nominando la passeggiata.
+- Niente elenchi, parentesi, sigle, simboli o formattazione. Scrivi i numeri come si pronunciano con naturalezza.
+- Non salutare, non fare domande all'ascoltatore, non citare la fonte e non dire che stai leggendo un testo.
+
+Rispondi soltanto con il suggerimento."""
+
+# Le frasi di annuncio che l'app dice prima di un racconto: le stesse, con gli stessi codici,
+# scritte nell'app (file Regole.kt, funzione annuncioRegistrabile). Se cambiano lì, vanno cambiate qui.
+_QUANTO = ["a pochi passi", "a poche centinaia di metri", "a circa mezzo chilometro", "a circa un chilometro",
+           "a un chilometro e mezzo", "a circa due chilometri", "a qualche chilometro"]
+ANNUNCI = []
+for _i, _q in enumerate(_QUANTO):
+    ANNUNCI.append(("fermo_%d" % _i, _q[0].upper() + _q[1:] + " da qui."))
+    ANNUNCI.append(("davanti_%d" % _i, "Davanti a te, %s." % _q))
+    ANNUNCI.append(("destra_%d" % _i, "Sulla destra, %s." % _q))
+    ANNUNCI.append(("sinistra_%d" % _i, "Sulla sinistra, %s." % _q))
+    ANNUNCI.append(("dietro_%d" % _i, "Alle tue spalle, %s." % _q))
+
 MINIMO_FONTE = {1: 250, 2: 1500, 3: 5000}
 MASSIMO_FONTE = {1: 9000, 2: 12000, 3: 12000}
 MASSIMO_RACCONTO = {1: 1900, 2: 2400, 3: 2400}
@@ -428,17 +466,17 @@ def prepara_testo(luogo, puntata, senza):
     return testo
 
 
-def registra(chiave, puntata, testo):
+def registra(chiave, puntata, testo, nome=None, cartella="audio"):
     """Fa leggere il testo, comprime l'audio e restituisce (nome del file, durata in secondi)."""
     for scritta, detta in PRONUNCE:
         testo = testo.replace(scritta, detta)
     audio = SERVIZI_VOCE[SERVIZIO_VOCE](testo)
-    nome = "%d_%d.ogg" % (chiave, puntata)
+    nome = nome or "%d_%d.ogg" % (chiave, puntata)
     with tempfile.NamedTemporaryFile(suffix=".wav", delete=False) as provvisorio:
         provvisorio.write(audio)
     try:
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", provvisorio.name, "-c:a", "libopus",
-                        "-b:a", "28k", "-application", "voip", percorso("audio", nome)], check=True)
+                        "-b:a", "28k", "-application", "voip", percorso(cartella, nome)], check=True)
     finally:
         os.unlink(provvisorio.name)
     secondi = max(1, (len(audio) - 44) // 48000)
@@ -458,9 +496,105 @@ def costo(secondi):
     return secondi * 25 / 1_000_000 * PREZZO_VOCE + COSTO_TESTO
 
 
+def distanza_km(a_lat, a_lon, b_lat, b_lon):
+    return math.hypot((a_lat - b_lat) * 111.2, (a_lon - b_lon) * 111.2 * math.cos(math.radians(a_lat)))
+
+
+def lavori(coda, indice, senza):
+    """L'elenco ordinato delle cose da registrare. Ogni voce è un dizionario con:
+    nome (per il registro), testo (una funzione che lo prepara, o None se non c'è materiale),
+    file e cartella dell'audio, fatto (una funzione che annota il risultato nell'indice)."""
+    presenti = {(r["chiave"], r["puntata"]) for r in indice["racconti"]}
+
+    # 1. Le frasi di annuncio ("Sulla destra, a circa un chilometro"): poche, brevi, usate sempre.
+    annunci = indice.setdefault("annunci", {"cartella": "annunci/", "voce": VOCE, "file": {}})
+    for codice, frase in ANNUNCI:
+        if codice in annunci["file"]:
+            continue
+
+        def fatto(nome, secondi, codice=codice):
+            annunci["file"][codice] = nome
+        yield {"nome": "annuncio «%s»" % frase, "testo": (lambda frase=frase: frase),
+               "file": codice + ".ogg", "cartella": "annunci", "fatto": fatto}
+
+    # 2. Le escursioni: i testi sono quelli scritti nell'app (coda/passeggiate.json), riscritti
+    #    per l'ascolto. L'impronta cambia quando un testo viene corretto: allora si registra di nuovo.
+    passeggiate = leggi_json("coda/passeggiate.json", {}).get("passeggiate", [])
+    if PRIMA_QUI:
+        passeggiate.sort(key=lambda p: distanza_km(PRIMA_QUI[0][0], PRIMA_QUI[0][1], p["latitudine"], p["longitudine"]))
+    attuali = {p["chiave"]: p["impronta"] for p in passeggiate}
+    indice["racconti"] = [r for r in indice["racconti"]
+                          if r.get("categoria") != "ESCURSIONE" or attuali.get(r["chiave"]) == r.get("impronta")]
+    registrate = {r["chiave"] for r in indice["racconti"] if r.get("categoria") == "ESCURSIONE"}
+    for p in passeggiate:
+        if p["chiave"] in registrate:
+            continue
+        base = "%d%s_1" % (p["chiave"], p["impronta"])
+
+        def testo(p=p, base=base):
+            gia = None
+            try:
+                with open(percorso("testi", base + ".txt"), encoding="utf-8") as f:
+                    gia = f.read().strip()
+            except OSError:
+                pass
+            if gia:
+                return gia
+            richiesta = "Località: %s\n\nTesto della guida di viaggio:\n%s" % (p["titolo"], p["testo"])
+            scritto = accorcia(pulisci(scrivi_testo(ISTRUZIONI_ESCURSIONE, richiesta)), MASSIMO_RACCONTO[1])
+            if len(scritto) < 80:
+                raise RuntimeError("testo troppo corto")
+            with open(percorso("testi", base + ".txt"), "w", encoding="utf-8") as f:
+                f.write(scritto + "\n")
+            return scritto
+
+        def fatto(nome, secondi, p=p):
+            indice["racconti"].append({
+                "chiave": p["chiave"], "titolo": p["titolo"], "latitudine": p["latitudine"],
+                "longitudine": p["longitudine"], "categoria": "ESCURSIONE", "puntata": 1,
+                "file": nome, "secondi": secondi, "impronta": p["impronta"], "fonte": p.get("fonte", ""),
+            })
+        yield {"nome": "escursione: " + p["titolo"], "testo": testo, "file": base + ".ogg",
+               "cartella": "audio", "fatto": fatto}
+
+    # 3. I luoghi di storia: prima la zona scelta (se c'è), poi il resto; prima tutte le prime
+    #    puntate di un gruppo, poi le seconde, poi le terze.
+    zona = [l for l in coda if nella_zona(l)]
+    resto = [] if SOLO_ZONA else [l for l in coda if not nella_zona(l)]
+    if zona:
+        print("Zona da fare per prima: %d luoghi." % len(zona))
+    for gruppo in (zona, resto):
+        for puntata in PUNTATE:
+            for luogo in gruppo:
+                chiave = luogo["chiave"]
+                if (chiave, puntata) in presenti or "%d_%d" % (chiave, puntata) in senza:
+                    continue
+                # Una puntata si fa solo se esiste già la precedente.
+                if puntata > 1 and (chiave, puntata - 1) not in presenti:
+                    continue
+
+                def fatto(nome, secondi, luogo=luogo, puntata=puntata):
+                    indice["racconti"].append({
+                        "chiave": luogo["chiave"], "titolo": luogo["titolo"], "latitudine": luogo["latitudine"],
+                        "longitudine": luogo["longitudine"], "categoria": "STORIA", "puntata": puntata,
+                        "file": nome, "secondi": secondi,
+                        "fonte": "https://it.wikipedia.org/?curid=%d" % luogo["chiave"],
+                    })
+                    presenti.add((luogo["chiave"], puntata))
+                yield {"nome": "%s, puntata %d" % (luogo["titolo"], puntata),
+                       "testo": (lambda luogo=luogo, puntata=puntata: prepara_testo(luogo, puntata, senza)),
+                       "file": "%d_%d.ogg" % (chiave, puntata), "cartella": "audio", "fatto": fatto}
+
+
+def salva(indice, senza):
+    indice["racconti"].sort(key=lambda r: (r["chiave"], r["puntata"]))
+    scrivi_json("indice.json", indice)
+    scrivi_json("coda/senza.json", senza)
+
+
 def main():
     solo_testi = "--solo-testi" in sys.argv
-    for cartella in ("audio", "testi", "coda"):
+    for cartella in ("audio", "annunci", "testi", "coda"):
         os.makedirs(percorso(cartella), exist_ok=True)
 
     coda = leggi_json("coda/luoghi.json", {}).get("luoghi")
@@ -469,86 +603,62 @@ def main():
         coda = costruisci_coda()
     indice = leggi_json("indice.json", {"versione": 1, "cartella": "audio/",
                                         "formato": "Opus in contenitore Ogg, mono", "racconti": []})
-    presenti = {(r["chiave"], r["puntata"]) for r in indice["racconti"]}
     senza = leggi_json("coda/senza.json", {})
     spesa = leggi_json("coda/spesa.json", {"dollari": 0.0, "secondi": 0, "racconti": 0})
     if TETTO_DOLLARI > 0:
         print("Tetto di spesa: %.2f dollari. Spesi finora, secondo il mio conto: %.2f."
               % (TETTO_DOLLARI, spesa["dollari"]))
 
-    # L'ordine del lavoro: prima la zona scelta (se c'è), con tutte le sue puntate; poi il resto.
-    zona = [l for l in coda if nella_zona(l)]
-    resto = [l for l in coda if not nella_zona(l)]
-    if zona:
-        print("Zona da fare per prima: %d luoghi." % len(zona))
-    giro = [(p, l) for gruppo in (zona, resto) for p in (1, 2, 3) for l in gruppo]
-
     inizio = time.time()
     fatti = 0
     ultima_voce = 0.0
     errori_di_fila = 0
     try:
-        # Prima il racconto di tutti i luoghi, dal più letto; poi le seconde e le terze puntate.
-        for puntata, luogo in giro:
-            if True:
-                chiave = luogo["chiave"]
-                if (chiave, puntata) in presenti or "%d_%d" % (chiave, puntata) in senza:
+        for lavoro in lavori(coda, indice, senza):
+            if fatti >= MASSIMO_PER_VOLTA or time.time() - inizio > MINUTI_MASSIMI * 60:
+                break
+            # Con un tetto di spesa: mi fermo quando non c'è più margine per un racconto lungo.
+            if TETTO_DOLLARI > 0 and not solo_testi and spesa["dollari"] + costo(150) > TETTO_DOLLARI:
+                print("Tetto di spesa raggiunto: mi fermo qui.")
+                break
+            if solo_testi and lavoro["cartella"] == "annunci":
+                continue
+            try:
+                testo = lavoro["testo"]()
+                if testo is None or solo_testi:
+                    if testo is not None:
+                        fatti += 1
                     continue
-                # Una puntata si fa solo se esiste già la precedente.
-                if puntata > 1 and (chiave, puntata - 1) not in presenti:
-                    continue
-                if fatti >= MASSIMO_PER_VOLTA or time.time() - inizio > MINUTI_MASSIMI * 60:
-                    raise StopIteration
-                # Con un tetto di spesa: mi fermo quando non c'è più margine per un racconto lungo.
-                if TETTO_DOLLARI > 0 and not solo_testi and spesa["dollari"] + costo(150) > TETTO_DOLLARI:
-                    print("Tetto di spesa raggiunto: mi fermo qui.")
-                    raise StopIteration
-                try:
-                    testo = prepara_testo(luogo, puntata, senza)
-                    if testo is None or solo_testi:
-                        if testo is not None:
-                            fatti += 1
-                        continue
-                    attesa = SECONDI_TRA_VOCI - (time.time() - ultima_voce)
-                    if attesa > 0 and SERVIZIO_VOCE == "gemini":
-                        time.sleep(attesa)
-                    ultima_voce = time.time()
-                    nome, secondi = registra(chiave, puntata, testo)
-                except QuotaFinita:
-                    raise
-                except (RuntimeError, urllib.error.URLError, TimeoutError, subprocess.CalledProcessError,
-                        ValueError, KeyError) as errore:
-                    print("  %s (puntata %d): non riuscito, %s" % (luogo["titolo"], puntata, errore))
-                    errori_di_fila += 1
-                    if errori_di_fila >= 5:
-                        print("Troppi errori di fila: mi fermo qui.")
-                        raise StopIteration
-                    continue
-                errori_di_fila = 0
-                indice["racconti"].append({
-                    "chiave": chiave, "titolo": luogo["titolo"], "latitudine": luogo["latitudine"],
-                    "longitudine": luogo["longitudine"], "categoria": "STORIA", "puntata": puntata,
-                    "file": nome, "secondi": secondi, "fonte": "https://it.wikipedia.org/?curid=%d" % chiave,
-                })
-                presenti.add((chiave, puntata))
-                fatti += 1
-                if TETTO_DOLLARI > 0:
-                    spesa["dollari"] = round(spesa["dollari"] + costo(secondi), 4)
-                    spesa["secondi"] += secondi
-                    spesa["racconti"] += 1
-                    scrivi_json("coda/spesa.json", spesa)
-                print("  fatto: %s, puntata %d (%d secondi)" % (luogo["titolo"], puntata, secondi))
-                indice["racconti"].sort(key=lambda r: (r["chiave"], r["puntata"]))
-                scrivi_json("indice.json", indice)
-                scrivi_json("coda/senza.json", senza)
-    except StopIteration:
-        pass
+                attesa = SECONDI_TRA_VOCI - (time.time() - ultima_voce)
+                if attesa > 0 and SERVIZIO_VOCE == "gemini":
+                    time.sleep(attesa)
+                ultima_voce = time.time()
+                nome, secondi = registra(0, 0, testo, nome=lavoro["file"], cartella=lavoro["cartella"])
+            except QuotaFinita:
+                raise
+            except (RuntimeError, urllib.error.URLError, TimeoutError, subprocess.CalledProcessError,
+                    ValueError, KeyError) as errore:
+                print("  %s: non riuscito, %s" % (lavoro["nome"], errore))
+                errori_di_fila += 1
+                if errori_di_fila >= 5:
+                    print("Troppi errori di fila: mi fermo qui.")
+                    break
+                continue
+            errori_di_fila = 0
+            lavoro["fatto"](nome, secondi)
+            fatti += 1
+            if TETTO_DOLLARI > 0:
+                spesa["dollari"] = round(spesa["dollari"] + costo(secondi), 4)
+                spesa["secondi"] += secondi
+                spesa["racconti"] += 1
+                scrivi_json("coda/spesa.json", spesa)
+            print("  fatto: %s (%d secondi)" % (lavoro["nome"], secondi))
+            salva(indice, senza)
     except QuotaFinita as fine:
         print("Mi fermo: quota o credito finiti (%s)." % fine)
-    indice["racconti"].sort(key=lambda r: (r["chiave"], r["puntata"]))
-    scrivi_json("indice.json", indice)
-    scrivi_json("coda/senza.json", senza)
-    print("Oggi: %d nuovi. Nella raccolta: %d racconti." % (fatti, len(indice["racconti"])))
+    salva(indice, senza)
+    print("Oggi: %d nuovi. Nella raccolta: %d racconti e %d frasi di annuncio."
+          % (fatti, len(indice["racconti"]), len(indice.get("annunci", {}).get("file", {}))))
 
 
 if __name__ == "__main__":

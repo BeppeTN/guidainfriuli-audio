@@ -1,0 +1,877 @@
+{
+ "passeggiate": [
+  {
+   "chiave": 1000009000001,
+   "titolo": "Sentiero Rilke",
+   "latitudine": 45.772395,
+   "longitudine": 13.627581,
+   "impronta": "_48daa822",
+   "testo": "Il sentiero Rilke è un percorso costiero che collega Sistiana a Duino, sulle falesie a picco sul golfo di Trieste. Si può partire da una qualunque delle due località: si parcheggia vicino all'Infopoint di Sistiana oppure al castello di Duino. Il sentiero è lungo poco più di due chilometri, quasi in piano, e si percorre in un'ora; andata e ritorno sono poco più di quattro chilometri. È classificato facile, ma alcuni tratti sono esposti e conviene restare sul tracciato; d'estate c'è poca ombra. Porta il nome del poeta Rainer Maria Rilke, che soggiornò al castello di Duino tra il 1911 e il 1912. Lungo il percorso si incontrano postazioni e osservatori militari delle guerre mondiali, oggi trasformati in punti panoramici sul golfo. Arrivando a Duino si vede il castello sul promontorio.",
+   "fonte": "turismofvg.it/it/outdoor/sentiero-rilke; gulliver.it"
+  },
+  {
+   "chiave": 1000009000002,
+   "titolo": "Parco dell'Isonzo a Turriaco e Pieris",
+   "latitudine": 45.8168,
+   "longitudine": 13.4372,
+   "impronta": "_5687fd52",
+   "testo": "Il Parco comunale dell'Isonzo è stato istituito dal Comune di Turriaco nel 2000 ed è un'oasi verde lungo il fiume. Si cammina su larghi sentieri, strade di campagna e sul greto, sempre in piano: è adatto a tutti. Lungo il fiume ci sono aree attrezzate con panchine, giochi per bambini, un'area per il barbecue e piccole spiagge. Nel parco passa anche un tratto di pista ciclabile. Il primo parcheggio del parco si trova alla fine del rettilineo di via Roma a Turriaco; un altro punto di accesso al fiume è il ponte di Pieris. Il parco è attraversato dal lungo percorso che segue l'Isonzo da San Pier fino al mare, sugli argini e sui sentieri della golena.",
+   "fonte": ""
+  },
+  {
+   "chiave": 1000009000003,
+   "titolo": "Dal borgo di San Martino al Salmastro",
+   "latitudine": 45.7872,
+   "longitudine": 13.3268,
+   "impronta": "_91ddd0d0",
+   "testo": "Dal borgo di San Martino, frazione di Terzo di Aquileia, si attraversa la campagna della bonifica fino al margine della laguna di Grado, nei pressi dell'idrovora e della Marina di Salmastro. Il percorso è tutto in piano, tra il verde, le acque dei canali e i suoni della natura, in mezzo a vigneti e terre strappate alla palude. La bonifica di queste terre cominciò nel Settecento; lungo il tragitto si incontrano l'argine e il canale Anfora.",
+   "fonte": ""
+  },
+  {
+   "chiave": 1000009000004,
+   "titolo": "Lungo il fiume Ausa a Cervignano",
+   "latitudine": 45.820639,
+   "longitudine": 13.327049,
+   "impronta": "_8980b371",
+   "testo": "A Cervignano del Friuli una passeggiata segue il fiume Ausa, che attraversa la città con le sue anse. Si parte dal Parco dei Donatori di sangue: sono poco più di due chilometri, circa mezz'ora, tutti in piano. Si cammina verso est sullo sterrato lungo la sponda, poi su un tratto lastricato, passando accanto ai resti di due rifugi antiaerei della Prima guerra mondiale e a un vecchio lavatoio. Superata la grande ansa si arriva al ponte di ferro austro-ungarico e alla banchina dell'antico porto fluviale. Dal ponte si può allungare verso est: attraversata via XXIV Maggio si costeggia il fiume, si passa da via Trento, con le piccole case dei pescatori, e dal vecchio ponte ferroviario, e si torna al ponte di ferro. L'Ausa nasce dalle risorgive vicino ad Aiello del Friuli ed è lungo circa ventidue chilometri; più a valle si unisce al Corno e sfocia nella laguna di Marano. Fa parte dei percorsi \"10 mila passi di salute\".",
+   "fonte": "turismofvg.it/it/outdoor/10-mila-passi-di-salute-fvg-cervignano-del-friuli"
+  },
+  {
+   "chiave": 1000009000005,
+   "titolo": "Borgo Fornasir",
+   "latitudine": 45.7968,
+   "longitudine": 13.3165,
+   "impronta": "_2144ea07",
+   "testo": "Borgo Fornasir è un borgo rurale nella campagna di Cervignano del Friuli, nato dalla bonifica. Il primo tentativo di rendere coltivabile la zona risale alla seconda metà del Settecento, sotto Maria Teresa d'Austria; ma fu solo con le tecniche moderne dell'ingegner Dante Fornasir, tra il 1933 e il 1940, che l'area divenne coltivabile e nacque il borgo: un luogo per abitare, produrre e ritrovarsi. Ci si arriva per strade di campagna pianeggianti, frequentate da chi cammina e da chi va in bicicletta.",
+   "fonte": ""
+  },
+  {
+   "chiave": 1000009000006,
+   "titolo": "Lago di Doberdò",
+   "latitudine": 45.841592,
+   "longitudine": 13.548159,
+   "impronta": "_d51e305",
+   "testo": "La riserva naturale dei laghi di Doberdò e Pietrarossa, sul Carso, custodisce un lago carsico: nel lago di Doberdò le sorgenti sono a ovest, mentre a est gli inghiottitoi fanno sparire l'acqua sottoterra. Il punto di partenza migliore è il Centro visite Gradina, appena fuori Doberdò del Lago. Da lì un anello breve sale al Colle Nero, a 155 metri, attraversa l'antico castelliere e torna seguendo il segnavia 72: richiede circa un'ora e mezza. L'anello completo della riserva è più impegnativo: poco più di undici chilometri e circa quattro ore, con tratti esposti e gradini sulla roccia. Passa da Casa Cadorna, da cui si apre una bella vista sull'acqua, scende a costeggiare il lago fino a un pontile panoramico, raggiunge il lago di Pietrarossa e rientra lungo la dorsale del Colle Nero, tra le postazioni della Grande Guerra. L'autunno, con i colori del bosco, è la stagione più bella.",
+   "fonte": "turismofvg.it/it/active/anello-della-riserva-naturale-del-lago-di-doberdo-e-di-pietrarossa"
+  },
+  {
+   "chiave": 1000009000007,
+   "titolo": "Val Rosandra",
+   "latitudine": 45.619481,
+   "longitudine": 13.866151,
+   "impronta": "_a5aee216",
+   "testo": "La Val Rosandra è un solco che incide l'altopiano del Carso triestino, al confine con la Slovenia: vi scorre l'unico corso d'acqua di superficie del Carso triestino. È una riserva naturale. I sentieri partono da Bagnoli della Rosandra: si parcheggia al rifugio Premuda, e in paese c'è il Centro visite. L'anello classico ha circa trecento metri di dislivello e si percorre in meno di tre ore; si può fare tutto l'anno, d'estate evitando le ore più calde. Lungo il percorso si vede la cascata, alta trentacinque metri, e si arriva alle rovine del castello di Moccò, punto panoramico sulla valle. Lungo il torrente si vedono i resti dell'acquedotto romano del primo secolo, che riforniva Trieste. Sul fianco della valle corre la ciclopedonale della vecchia ferrovia. Chi vuole salire al Cippo Comici, altro punto molto panoramico, deve sapere che quel sentiero è ripido ed esposto, adatto a camminatori esperti.",
+   "fonte": "turismofvg.it/it/active/val-rosandra-dal-rifugio-premuda-al-cippo-comici"
+  },
+  {
+   "chiave": 1000009000008,
+   "titolo": "Strada Napoleonica",
+   "latitudine": 45.679725,
+   "longitudine": 13.780832,
+   "impronta": "_12ed6d70",
+   "testo": "La Strada Napoleonica, detta anche Vicentina, è la passeggiata panoramica sul ciglione del Carso sopra Trieste. Si parte dal parcheggio davanti all'Obelisco di Opicina e si cammina verso Prosecco: quasi quattro chilometri, poco più di un'ora, praticamente in piano, a circa trecentocinquanta metri sul mare. È molto semplice e adatta a tutti, anche con passeggini e carrozzine. Lungo il percorso si vedono il golfo di Trieste, il Faro della Vittoria e il castello di Miramare, in mezzo alla vegetazione del Carso. Il nome Napoleonica viene dalla credenza che l'avessero aperta le truppe di Napoleone; Vicentina ricorda invece l'ingegner Vicentini, che ne progettò il tracciato. Verso Prosecco si incontrano le falesie dove si arrampica. Ci sono fontanelle d'acqua potabile alla partenza e all'arrivo.",
+   "fonte": "turismofvg.it/it/active/strada-napoleonica-o-vicentina"
+  },
+  {
+   "chiave": 1000009000009,
+   "titolo": "Isola della Cona",
+   "latitudine": 45.75902,
+   "longitudine": 13.499594,
+   "impronta": "_e65a389a",
+   "testo": "L'Isola della Cona è il cuore della riserva naturale della foce dell'Isonzo, a Staranzano: paludi d'acqua dolce, zone umide salate, canneti, boschi e praterie. Sull'isola si cammina soltanto a piedi: c'è un anello di due chilometri, oppure il sentiero del Mondo Unito, che arriva a Punta Spigolo ed è lungo dieci chilometri tra andata e ritorno. Per entrare serve il biglietto. È un luogo per osservare gli uccelli, stanziali e migratori: ci sono molti punti schermati e due grandi osservatori; quello della Marinetta è una struttura di legno coperta di canne, simile ai casoni della laguna. Nella riserva vivono liberi i cavalli bianchi della Camargue, che aiutano a tenere sotto controllo la vegetazione. C'è anche un centro visite.",
+   "fonte": "turismofvg.it/it/mare/riserva-naturale-della-foce-dell-isonzo"
+  },
+  {
+   "chiave": 1000009000010,
+   "titolo": "Bosco Baredi",
+   "latitudine": 45.7895,
+   "longitudine": 13.1292,
+   "impronta": "_3f7f764d",
+   "testo": "Il Bosco Baredi, detto anche Selva di Arvonchi, a Muzzana del Turgnano, è un resto dell'antica foresta della pianura friulana e uno scrigno di biodiversità. Un percorso tra boschi e canali, lungo il torrente Cormor, lo collega a Marano Lagunare e a Carlino. Poco lontano c'è il Bosco Sacile, a Carlino: lì un sentiero naturalistico di circa cinque chilometri si percorre soltanto in gruppo, accompagnati dalle guide.",
+   "fonte": ""
+  },
+  {
+   "chiave": 1000009000011,
+   "titolo": "Valle Cavanata",
+   "latitudine": 45.720376,
+   "longitudine": 13.473931,
+   "impronta": "_8bbf7738",
+   "testo": "La Valle Cavanata è una riserva naturale nella parte orientale della laguna di Grado, in località Fossalon: 341 ettari, di cui 67 a mare, protetti dal 1996 nell'area di una ex valle da pesca. Il centro visite, con il parcheggio, si trova lungo la strada che da Grado porta a Fossalon. L'accesso è gratuito e i percorsi lungo il perimetro sono sempre aperti, anche quando il centro visite è chiuso. Lungo la pista ciclabile che la circonda e sui sentieri interni ci sono pannelli che spiegano la riserva, la bonifica e gli animali, soprattutto gli uccelli: se ne sono osservate più di duecentotrenta specie. Dal centro visite si raggiungono le schermature per osservarli, l'Osservatorio della Sabbia e un lembo di spiaggia naturale; il percorso guidato fino all'osservatorio dura un'ora e mezza.",
+   "fonte": "vallecavanata.it; turismofvg.it/it/mare/riserva-naturale-della-valle-cavanata"
+  },
+  {
+   "chiave": 1000009000012,
+   "titolo": "Caneo e Punta Sdobba",
+   "latitudine": 45.7292,
+   "longitudine": 13.5368,
+   "impronta": "_c0b2befc",
+   "testo": "Il Caneo è l'oasi sulla sponda destra della foce dell'Isonzo, a Punta Sdobba di Fossalon: un grande canneto fatto di isolotti, velme e zone semisommerse, rifugio sicuro per moltissime specie di uccelli. Fa parte della riserva naturale della foce dell'Isonzo, insieme all'Isola della Cona che sta sulla sponda opposta. A Punta Sdobba, poco prima della foce, c'è un caratteristico villaggio di pescatori, costruito al tempo della bonifica di Fossalon, con un piccolo porto. Il sentiero è ampio e facile; la torretta di osservazione non è più accessibile.",
+   "fonte": ""
+  },
+  {
+   "chiave": 1000009000013,
+   "titolo": "Anello delle mura di Palmanova",
+   "latitudine": 45.9017,
+   "longitudine": 13.3113,
+   "impronta": "_178ba97c",
+   "testo": "Attorno a Palmanova, la città fortezza a forma di stella a nove punte, corre il Parco storico dei Bastioni: un anello verde che abbraccia la città, tra fossati, prati e filari di alberi. Il perimetro delle mura principali è di sette chilometri. Essendo un anello, si può partire da quasi qualunque punto, appena fuori da una delle tre porte della città. Si cammina sul fondo del fossato, tra le grandi muraglie di pietra bianca e mattoni rossi, oppure in alto lungo il cammino di ronda, più ombreggiato e panoramico, passando bastioni, logge di guardia e polveriere, con la vista sulla città, sul fossato e sulla Roggia di Palma. Tra Porta Udine e Porta Cividale si incontrano una cascata, con un'area per il picnic, e la Galleria di contromina, un sistema difensivo sotterraneo che si visita negli orari previsti; più avanti ci sono la Polveriera napoleonica e il Bastione Garzoni, punto panoramico sulla città. Chi vuole un giro più corto può seguire il percorso segnalato di quattro chilometri e mezzo, poco più di un'ora. Si cammina su sterrato, erba e qualche tratto d'asfalto. Si può fare tutto l'anno; la primavera è forse il periodo migliore, per i grandi prati dei terrapieni e le fioriture. Vicino a Porta Cividale c'è una fontanella.",
+   "fonte": "turismofvg.it/it/outdoor/passeggiata-nel-parco-dei-bastioni-di-palmanova-una-storia-da-scoprire"
+  },
+  {
+   "chiave": 1000009000014,
+   "titolo": "Monte San Michele",
+   "latitudine": 45.8757,
+   "longitudine": 13.5373,
+   "impronta": "_e7a6785e",
+   "testo": "Sul monte San Michele, sul Carso sopra Sagrado, un museo all'aperto unisce storia e natura: è un percorso facile, da una a tre ore, che seguendo i cartelli tocca i principali resti italiani e austro-ungarici della Grande Guerra. Un anello parte da San Martino del Carso: lasciata l'auto al parcheggio del cimitero, uno sterrato con i segni bianchi e rossi sale alla Cima 3, poi il percorso dei cippi passa dalla Cima 2 e dalla Cima 1 e arriva al piazzale del museo. Da lì una terrazza panoramica mostra il corso dell'Isonzo e la pianura, con Gorizia in primo piano. Sul monte c'erano ben tredici cimiteri militari: dicono quanto furono duri i combattimenti.",
+   "fonte": ""
+  },
+  {
+   "chiave": 1000009000015,
+   "titolo": "Bocche del Timavo",
+   "latitudine": 45.7884,
+   "longitudine": 13.5907,
+   "impronta": "_af70492",
+   "testo": "A San Giovanni di Duino il Timavo torna alla luce dopo un viaggio sotterraneo di circa quaranta chilometri, e sfocia in mare dopo soli due chilometri: è tra i fiumi più corti d'Italia. Nasce in Slovenia e scompare nelle grotte di San Canziano. La zona delle risorgive è stata resa accessibile con facili tracciati e ponticelli che passano tra le diverse bocche, e c'è un'area con panchine. Arrivando da Monfalcone si svolta a destra prima di Duino e si raggiunge il piccolo parcheggio del parco. Una passeggiata molto facile, in parte su sterrato, arriva alle bocche anche dal Villaggio del Pescatore, seguendo poi il corso del fiume.",
+   "fonte": ""
+  },
+  {
+   "chiave": 1000009000016,
+   "titolo": "Via Sacra di Aquileia",
+   "latitudine": 45.7708,
+   "longitudine": 13.3722,
+   "impronta": "_86398243",
+   "testo": "Ad Aquileia la Via Sacra è una passeggiata archeologica all'ombra dei cipressi: comincia dietro la basilica e costeggia i resti dell'antico porto fluviale, sulla riva del Natissa. Fu realizzata negli anni Trenta del Novecento con la terra degli scavi del porto. Lungo il viale si vedono banchine, magazzini e strutture di ormeggio: qui si apriva un bacino largo quasi cinquanta metri, dove approdavano navi da tutto il Mediterraneo. L'area del porto è gratuita e sempre accessibile, e c'è un parcheggio gratuito nelle vicinanze.",
+   "fonte": ""
+  },
+  {
+   "chiave": 1000009000017,
+   "titolo": "Bosco di Plessiva",
+   "latitudine": 45.985154,
+   "longitudine": 13.484942,
+   "impronta": "_81c7015a",
+   "testo": "Il Bosco di Plessiva si trova tra Cormòns e Dolegna del Collio: querce, robinie d'alto fusto e castagni in mezzo alle colline dei vigneti. È una camminata semplice: c'è un sentiero, ci sono giochi per bambini e bacheche con la mappa e le informazioni su piante e animali. Lungo i percorsi si notano i resti di strutture militari: sull'altura c'era una polveriera, poi dismessa e ricoperta dalla vegetazione. Tutta l'area è stata trasformata in parco naturale.",
+   "fonte": "turismofvg.it/it/outdoor/bosco-di-plessiva"
+  },
+  {
+   "chiave": 1000009000018,
+   "titolo": "Monte Quarin",
+   "latitudine": 45.9603,
+   "longitudine": 13.4738,
+   "impronta": "_d780733f",
+   "testo": "Sopra Cormòns sale il monte Quarin, alto 274 metri: dalla cima il panorama si apre a tutto tondo sul Collio e sulla pianura. Un anello di circa cinque chilometri e mezzo, con poco più di duecento metri di dislivello, parte dal paese, sale lungo il sentiero del Crét, passa dall'osservatorio e arriva ai resti della rocca; si rientra per il sentiero del Porton Ros. In cima c'è un parco attrezzato con tavoli e panchine.",
+   "fonte": ""
+  },
+  {
+   "chiave": 1000009000019,
+   "titolo": "Dal Natissa alla laguna, ad Aquileia",
+   "latitudine": 45.757252,
+   "longitudine": 13.365991,
+   "impronta": "_570b335d",
+   "testo": "Ad Aquileia una passeggiata in piano porta dove il fiume Natissa sfocia nella laguna di Grado. Si parte dalla Marina di Aquileia, all'incrocio con via Tullia, dove c'è un comodo parcheggio: l'anello è di circa cinque chilometri e richiede poco più di un'ora. Si cammina per quattrocentocinquanta metri sull'asfalto, verso sud-ovest, poi su strade sterrate; dopo un chilometro e mezzo si piega a destra verso la laguna e si costeggia l'argine alberato di pini marittimi, chiamato Montonùs, fino al margine storico della laguna, alla foce del Natissa. Si torna lungo l'argine del fiume, sull'erba, e poi su una strada di ghiaia fino al parcheggio. È adatta a tutti, ma il fondo di ghiaia non è agevole per chi si muove con difficoltà. Fa parte dei percorsi \"10 mila passi di salute\".",
+   "fonte": "turismofvg.it/it/outdoor/10-mila-passi-di-salute-fvg-aquileia"
+  },
+  {
+   "chiave": 1000009000020,
+   "titolo": "Anello dei boschi di Muzzana",
+   "latitudine": 45.81555,
+   "longitudine": 13.12556,
+   "impronta": "_8ee17152",
+   "testo": "A Muzzana del Turgnano un anello porta nel bosco Lupanica, un bosco planiziale, cioè di pianura. Si parte dal Parco degli Orbi, in paese, su cui si affaccia Villa Muciana, e si va verso sud lungo via Levada, in mezzo alla campagna. Il giro completo è di circa otto chilometri, due ore, tutto in piano. Ci sono due varianti: quella breve costeggia il bosco e arriva all'area Rolaz; quella lunga lo attraversa partendo dall'area Toronduze, dove ci sono una fontana, panche, opere di Land Art e un apiario, e percorre un tratto della Romea Strata e lo Stradon di Miez, immerso tra gli alberi. Nelle aree di sosta ci sono panche e tavoli. È adatto alle famiglie e ai cani e fa parte dei percorsi \"10 mila passi di salute\".",
+   "fonte": "turismofvg.it/it/outdoor/10-mila-passi-di-salute-fvg-muzzana-del-turgnano"
+  },
+  {
+   "chiave": 1000009000021,
+   "titolo": "Lungo il Corno a San Giorgio di Nogaro",
+   "latitudine": 45.831744,
+   "longitudine": 13.214122,
+   "impronta": "_84a86e7b",
+   "testo": "A San Giorgio di Nogaro una breve passeggiata segue il fiume Corno. Si parte dal parco di Villa Dora, vicino al parcheggio pubblico di via Aquileia, e si costeggia il fiume nel punto in cui riceve le acque della Corgnolizza. Un ponticello di legno porta a un breve tratto sul marciapiede; attraversata con attenzione la vecchia statale 14, si prosegue nella zona del laghetto e tra i boschetti in mezzo alla pianura, risalendo il fiume fino alle porte di Porpetto. Si torna a Villa Dora per la stessa strada. In tutto sono due o tre chilometri, poco più di mezz'ora, in piano: va bene per famiglie, passeggini e cani. Fa parte dei percorsi \"10 mila passi di salute\".",
+   "fonte": "turismofvg.it/it/outdoor/10-mila-passi-di-salute-fvg-san-giorgio-di-nogaro"
+  },
+  {
+   "chiave": 1000009000022,
+   "titolo": "Argine del Torre a Ruda",
+   "latitudine": 45.83817,
+   "longitudine": 13.40203,
+   "impronta": "_8d0f0820",
+   "testo": "A Ruda un anello di quasi nove chilometri, circa due ore tutte in piano, porta sull'argine del torrente Torre. Si parte dalla piazza del paese e si segue la strada Clipigna; poi uno sterrato tra campagna e verde arriva a Mortesins, dove c'è la prima area sportiva attrezzata. Si raggiunge San Nicolò, con il ponte sulla roggia che conserva parte del parapetto ornamentale originale, e si continua verso Cortona fino all'argine del Torre, che si costeggia per un tratto immerso nel verde. Si rientra a Ruda, in piazza Libertà. Il percorso è facile e fa parte del Cammino Celeste e dei percorsi \"10 mila passi di salute\".",
+   "fonte": "turismofvg.it/it/outdoor/10-mila-passi-di-salute-fvg-ruda"
+  },
+  {
+   "chiave": 1000009000023,
+   "titolo": "Argine del Torre tra Tapogliano e Campolongo",
+   "latitudine": 45.872266,
+   "longitudine": 13.405915,
+   "impronta": "_6e579d47",
+   "testo": "Tra Tapogliano e Campolongo al Torre due percorsi collegati seguono l'argine del torrente Torre: in tutto un anello di sedici chilometri, quasi quattro ore, in gran parte su sterrato e senza difficoltà particolari. Usciti da Tapogliano si cammina sulla sommità dell'argine; una deviazione mostra una vecchia cava di argilla tornata alla natura. Il secondo percorso prosegue sullo stesso argine, passa tra le trincee della Prima guerra mondiale e tocca Cavenzano e Campolongo al Torre. Si può naturalmente farne solo una parte. È adatto a famiglie, passeggini e cani e fa parte dei percorsi \"10 mila passi di salute\".",
+   "fonte": "turismofvg.it/it/outdoor/10-mila-passi-di-salute-fvg-campolongo-tapogliano"
+  },
+  {
+   "chiave": 1000009000024,
+   "titolo": "Campagna di Aiello e il Groi",
+   "latitudine": 45.87566,
+   "longitudine": 13.34559,
+   "impronta": "_79f4f184",
+   "testo": "Ad Aiello del Friuli un anello di poco più di sette chilometri, circa un'ora e tre quarti in piano, gira nella campagna attorno al paese. Si parte dalla chiesa di Sant'Agnese, a Joannis, e si attraversa Aiello, tra ville dell'epoca austro-ungarica; un tratto coperto dagli alberi è chiamato la Galleria. Poi si prosegue su sterrato verso Novacco e, attraversata con attenzione la strada tra Strassoldo e Joannis, che è piuttosto trafficata, una strada campestre porta al Groi, un luogo tra sorgenti e campi coltivati. Si rientra passando vicino alla Centa medievale. Lungo il tragitto si incontrano meridiane quasi ovunque. Si cammina su asfalto, sterrato e strade di campagna; va bene anche con passeggini e cani, tutto l'anno.",
+   "fonte": "turismofvg.it/it/outdoor/10-mila-passi-di-salute-fvg-aiello-del-friuli"
+  },
+  {
+   "chiave": 1000009000025,
+   "titolo": "Dune e pineta di Lignano",
+   "latitudine": 45.680271,
+   "longitudine": 13.128054,
+   "impronta": "_a1e45776",
+   "testo": "A Lignano Sabbiadoro una passeggiata asfaltata, riservata a pedoni e biciclette, costeggia per circa un chilometro le vecchie dune di sabbia, ancora intatte, con il mare sulla sinistra. Si parte dalla grande curva del lungomare, dove comincia la pista ciclopedonale; sulla destra si vede la grande torre dell'orologio della vecchia colonia marina. Usciti dal cancello si prosegue verso Lignano Pineta, fino alle Terme, passando accanto alle ville degli architetti. In tutto poco più di tre chilometri, tre quarti d'ora, in piano: è accessibile anche a chi si muove con difficoltà e ci sono panchine. Nelle ore più calde si sente un intenso profumo di resina. Lì vicino c'è il Parco del Mare, con altri sentieri.",
+   "fonte": "turismofvg.it/it/outdoor/10-mila-passi-di-salute-fvg-lignano-sabbiadoro-nel-profumo-di-resina"
+  },
+  {
+   "chiave": 1000009000026,
+   "titolo": "Lungo il Tagliamento a Lignano Riviera",
+   "latitudine": 45.67202,
+   "longitudine": 13.071291,
+   "impronta": "_15dbd446",
+   "testo": "A Lignano Riviera un percorso riservato a pedoni e ciclisti segue l'andamento sinuoso del Tagliamento. Si parte dall'idrovora accanto ai cantieri nautici di Marina Uno. Sono quattro chilometri, poco meno di un'ora, in piano. Si cammina tra arbusti e piante del posto, con la spiaggia naturale sulla sinistra, risalendo il fiume fino al canale di Bevazzana: un'antica via d'acqua che separa la lingua di terra di Lignano dai campi dell'entroterra, in un ambiente rimasto integro. Va bene per famiglie, passeggini e cani.",
+   "fonte": "turismofvg.it/it/outdoor/10-mila-passi-di-salute-fvg-lignano-sabbiadoro-lungo-l-acqua-dolce"
+  },
+  {
+   "chiave": 1000009000027,
+   "titolo": "Argine del Tagliamento a Latisana",
+   "latitudine": 45.774049,
+   "longitudine": 12.996509,
+   "impronta": "_fb24f1a0",
+   "testo": "A Latisana si cammina sull'argine del Tagliamento, lungo la sponda sinistra del fiume. Si parte dal parcheggio vicino al ponte ferroviario della linea tra Venezia e Trieste e si arriva a Latisanotta: quattro chilometri e mezzo, poco più di un'ora, quasi sempre sulla sommità dell'argine e in piano. Si passa accanto al Parco Gaspari, un'area verde attrezzata, e allo stadio comunale, fino al limite dell'abitato di Latisanotta; da lì si può proseguire verso nord fino alla chiesetta della Santissima Trinità. A Latisana una rampa permette di salire sull'argine anche a chi si muove con difficoltà. Va bene per passeggini, famiglie e cani.",
+   "fonte": "turismofvg.it/it/outdoor/10-mila-passi-di-salute-fvg-latisana"
+  },
+  {
+   "chiave": 1000009000028,
+   "titolo": "Bosco Brussa",
+   "latitudine": 45.767515,
+   "longitudine": 13.082227,
+   "impronta": "_94607a63",
+   "testo": "Il Bosco Brussa, a Palazzolo dello Stella, è un bosco di pianura di querce e carpini, con biancospino, ligustro e sambuco. Lo si visita con un anello tutto in piano, attrezzato per lo svago, su fondo d'erba e terra battuta: è lungo qualche chilometro, da mezz'ora a un'ora di cammino, e si può dividere in tre tratti. Ci sono aree di sosta con giochi, tavoli e panchine. Lì vicino, sull'argine, si vede una bilancia, la grande rete della pesca tradizionale di laguna, e c'è l'idrovora Fraida. È adatto a famiglie, bambini, anziani e passeggini, e si può fare tutto l'anno.",
+   "fonte": "turismofvg.it/it/outdoor/10-mila-passi-di-salute-fvg-palazzolo-dello-stella"
+  },
+  {
+   "chiave": 1000009000029,
+   "titolo": "Valle Canal Novo",
+   "latitudine": 45.7655,
+   "longitudine": 13.172,
+   "impronta": "_50a63588",
+   "testo": "La Valle Canal Novo, a Marano Lagunare, è una riserva naturale nata in una ex valle da pesca di 121 ettari, a due passi dal borgo. È un mosaico di ambienti umidi, con acque più o meno salate, dove vivono moltissime specie di uccelli. Si entra dal centro visite di via delle Valli, dove c'è il parcheggio: gli edifici riprendono lo stile dei casoni, le capanne tradizionali della laguna. All'interno ci sono capanni per osservare gli uccelli e gli altri animali, recinti faunistici e un acquario con gli organismi della laguna. Ci sono un bar, punti di ristoro coperti e servizi anche per le persone con disabilità. Le visite guidate, anche in barca, si fanno su prenotazione.",
+   "fonte": "turismofvg.it/it/mare/riserva-naturale-della-valle-canal-novo"
+  },
+  {
+   "chiave": 1000009000030,
+   "titolo": "Litorale tra Staranzano e Monfalcone",
+   "latitudine": 45.78601,
+   "longitudine": 13.52978,
+   "impronta": "_73c27d54",
+   "testo": "Sul litorale tra Staranzano e Monfalcone un percorso pianeggiante collega spiagge, riserve naturali e aree attrezzate. Si parte da Riva Lunga, a Staranzano, nella zona della riserva della foce dell'Isonzo, e si attraversa Marina Iulia, affacciata sul golfo di Panzano tra il porto di Monfalcone e la foce dell'Isonzo. Si arriva a Marina Nova, sull'Isola dei Bagni: un isolotto artificiale collegato alla terraferma da un argine. Sono poco più di cinque chilometri, un'ora e un quarto, su fondo naturale, in gran parte erboso, con qualche tratto di ghiaino. Lungo il tragitto ci sono panchine, tavoli e punti di ristoro con i servizi. È adatto a tutti, anche con passeggini e cani. A Marina Iulia si collega un anello pedonale di due chilometri e mezzo.",
+   "fonte": "turismofvg.it/it/outdoor/10-mila-passi-di-salute-fvg-monfalcone-e-staranzano"
+  },
+  {
+   "chiave": 1000009000031,
+   "titolo": "Lungo l'Isonzo da San Pier al mare",
+   "latitudine": 45.851314,
+   "longitudine": 13.460328,
+   "impronta": "_2b7af0d7",
+   "testo": "Un lungo percorso segue l'Isonzo da San Pier d'Isonzo fino al mare, al Lido di Staranzano: diciannove chilometri, circa quattro ore e mezza, di media difficoltà. Si cammina su sentieri e argini dal fondo naturale, nella golena, la fascia tra il fiume e gli argini. Si parte poco fuori dall'abitato di San Pier; entrati a Turriaco si attraversa il Parco comunale dell'Isonzo, con le aree per la sosta e il barbecue, e si passa da Pieris. Più a valle si toccano la Marcorina, la riserva naturale della foce dell'Isonzo con l'Isola della Cona e la Marinetta, la Quarantia e gli Alberoni, fino al Lido di Staranzano, che è un'area protetta. Si può naturalmente percorrerne solo un tratto. I cani sono ammessi.",
+   "fonte": "turismofvg.it/it/outdoor/10-mila-passi-di-salute-fvg-turriaco-san-canzian-d-isonzo-san-pier-d-isonzo-e-staranzano"
+  },
+  {
+   "chiave": 1000009000032,
+   "titolo": "Colle di Medea",
+   "latitudine": 45.918503,
+   "longitudine": 13.414884,
+   "impronta": "_476a8d0a",
+   "testo": "Il Colle di Medea è un parco comunale che si visita con un anello sui due versanti: tra i quattro e i sei chilometri, circa un'ora e mezza, con un centinaio di metri di salita, su sterrato largo e agevole. Si parte dal parcheggio sotto la chiesetta di Sant'Antonio. Si scende per una scalinata di pietra verso il paese, tra le postazioni della Grande Guerra, e si prende la Strada panoramica, un vecchio percorso militare che corre lungo il crinale; una breve deviazione porta all'Osservatorio del Re. Il sentiero entra nel bosco, costeggia la vecchia cava di pietra e sale fin quasi in cima, poco prima dell'Ara Pacis. Si scende per il sentiero Tal Bosc, si attraversa la strada asfaltata e, passata la pineta, si torna alla chiesetta. È adatto a famiglie, bambini e cani.",
+   "fonte": "turismofvg.it/it/outdoor/10-mila-passi-di-salute-fvg-medea"
+  },
+  {
+   "chiave": 1000009000033,
+   "titolo": "Campagna e vigneti di Farra d'Isonzo",
+   "latitudine": 45.90795,
+   "longitudine": 13.51837,
+   "impronta": "_1eb88632",
+   "testo": "A Farra d'Isonzo un anello di quasi sei chilometri, circa un'ora e mezza, gira su sterrato nella campagna attorno al paese. Si parte da piazza Vittorio Emanuele III e si esce dall'abitato per via dei Conventi e via dei Pini; si attraversano i Campi dei Fratti e la Cjampagna Colomp fino al Volt di Fara, dove c'è un punto di ristoro con vista panoramica. Si prosegue in un boschetto fino al capitello di Sant'Eurosia, tra i vigneti e i Campi di Santa Rosa, e si rientra costeggiando il muro di Villa Russian-Cressati. È facile e adatto a famiglie e cani; fa parte dei percorsi \"10 mila passi di salute\".",
+   "fonte": "turismofvg.it/it/outdoor/10-mila-passi-di-salute-fvg-farra-d-isonzo"
+  },
+  {
+   "chiave": 1000009000034,
+   "titolo": "Piana del Preval",
+   "latitudine": 45.945659,
+   "longitudine": 13.545529,
+   "impronta": "_2c0cb028",
+   "testo": "La Piana del Preval è una conca tranquilla tra Capriva del Friuli, Cormòns, San Floriano e Mossa. Una rete di stradine e carrarecce poco frequentate, circa venticinque chilometri in tutto, è stata trasformata in percorsi per chi cammina e per chi va in bicicletta, tra zone coltivate, prati stabili e dolci colline coperte di boschi e vigneti. L'anello proposto è di quasi quattordici chilometri, poco più di tre ore, tutto in piano e segnalato, con brevi tratti d'asfalto; ci sono aree di sosta attrezzate. Si possono vedere gru, aironi, garzette, cicogne, caprioli e lepri. Il periodo migliore è la primavera, tra aprile e maggio, per le fioriture e per osservare gli uccelli; d'inverno sono suggestive le brinate del mattino. Meglio evitare l'estate: è tutto al sole. Va bene anche con passeggini e cani.",
+   "fonte": "turismofvg.it/it/active/la-piana-del-preval-dove-il-silenzio-prevale"
+  },
+  {
+   "chiave": 1000009000035,
+   "titolo": "Sentiero delle Vigne Alte",
+   "latitudine": 45.956129,
+   "longitudine": 13.516581,
+   "impronta": "_83367a24",
+   "testo": "Il Sentiero delle Vigne Alte è un anello tra le vigne più alte attorno a Cormòns: collega Spessa di Capriva, Pradis e la Subida. È lungo quattordici chilometri, quasi quattro ore, con circa duecentosessanta metri di salita: di media difficoltà. Si alternano sterrati, sentieri nel bosco e brevi tratti d'asfalto poco trafficati, tra filari di cipressi, uliveti, ciliegi, boschi, ville e castelli. Dall'alto la vista si apre sulla pianura e sulla Slovenia. Lo si riconosce dai cartelli rossi di legno con la scritta Vigne Alte. Alla Subida c'è un tratto con pendenza del venti per cento, scivoloso quando è bagnato. I periodi migliori sono la primavera e l'autunno. I cani sono ammessi.",
+   "fonte": "turismofvg.it/it/active/sentiero-vigne-alte-anello-completo-con-pradis-spessa-e-subida"
+  },
+  {
+   "chiave": 1000009000036,
+   "titolo": "Geosito di Russiz Superiore",
+   "latitudine": 45.962767,
+   "longitudine": 13.495821,
+   "impronta": "_2e5e4ee8",
+   "testo": "Dalla Subida di Cormòns un anello di quattro chilometri, poco più di un'ora, porta a vedere il geosito del colle di Russiz Superiore, tra fossili, vigneti e panorami. Si parte dal parcheggio dei camper del maneggio. Il primo tratto sale deciso in un bosco di castagni, querce e ornielli; poi si arriva sulla collina coltivata a vigneto e al bivio si piega a sinistra, tra le vigne, in piano. Dopo un altro tratto di bosco la vista si apre sul colle di Russiz Superiore, a Capriva del Friuli: il monolite del geosito è segnalato da alcuni cipressi e da un pannello. Lo sguardo arriva ai paesi del Brda sloveno e alle Prealpi e Alpi Giulie. Il fondo è naturale, a tratti sconnesso, e dopo forti piogge il primo tratto diventa fangoso e scivoloso. Meglio la primavera e l'autunno: d'estate è quasi tutto al sole. Si seguono i cartelli del Sentiero delle Vigne Alte.",
+   "fonte": "turismofvg.it/it/active/il-geosito-del-colle-di-russiz-superiore-anello-tra-fossili-vigneti-e-panorami"
+  },
+  {
+   "chiave": 1000009000037,
+   "titolo": "Panchine arancioni di Oslavia",
+   "latitudine": 45.968005,
+   "longitudine": 13.614956,
+   "impronta": "_c4b72da6",
+   "testo": "A Oslavia, sopra Gorizia, un percorso tocca sette panchine arancioni messe nei punti più panoramici tra i vigneti, con la vista oltre il confine, verso la Slovenia. È lungo cinque chilometri e mezzo, circa un'ora e quaranta, con centosettanta metri di salita, ed è facile. Non è un anello: procede a zig-zag attraverso il paese, alternando asfalto, stradine e sentieri, e l'ultima panchina è alle porte di San Floriano. Accanto a ogni panchina un codice da inquadrare con il telefono racconta il territorio e la sua storia: l'idea è dei viticoltori dell'Associazione produttori Ribolla di Oslavia. Il simbolo da seguire è un acino d'uva su fondo bianco. In primavera e in estate due tratti possono avere l'erba alta, e la salita verso l'ultima panchina può essere sconnessa. È molto soleggiato: i mesi migliori sono aprile, maggio e ottobre. I cani sono ammessi.",
+   "fonte": "turismofvg.it/it/active/percorso-delle-panchine-arancioni-di-oslavia"
+  },
+  {
+   "chiave": 1000009000038,
+   "titolo": "Bosco Piuma",
+   "latitudine": 45.957701,
+   "longitudine": 13.610976,
+   "impronta": "_bb55a16b",
+   "testo": "Il Parco del Bosco Piuma si trova alle porte di Gorizia: trentadue ettari affacciati sull'Isonzo, tra il monte Calvario e il fiume. In basso, lungo l'Isonzo, corre un percorso pedonale in parte lastricato, adatto alle passeggiate in famiglia, con tavoli e panche per il pranzo al sacco, un'area giochi e una panchina per lo scambio dei libri. La parte in collina, ricca di castagni, ciliegi selvatici, roveri e carpini, ha sentieri e carrarecce per camminate più lunghe. Lungo i percorsi ci sono cartelli sulla flora e sulla fauna. Nell'area Remuda ci sono postazioni per il barbecue. L'area per il picnic si può usare liberamente tutto l'anno.",
+   "fonte": "turismofvg.it/it/outdoor/parco-del-bosco-piuma"
+  },
+  {
+   "chiave": 1000009000039,
+   "titolo": "Monte Brestovec",
+   "latitudine": 45.8815,
+   "longitudine": 13.562,
+   "impronta": "_5c7d2180",
+   "testo": "Il percorso storico del monte Brestovec si trova nel cuore del Carso isontino, vicino alla cima del San Michele e a San Martino del Carso. Si parte da Còtici Inferiore, frazione di San Michele del Carso, accanto al parcheggio del centro sportivo. È facile, ben segnalato e adatto a tutti: in circa mezz'ora si arriva alla linea trincerata italiana, e in un'altra mezz'ora il sentiero numero 74 riporta al punto di partenza. Il Brestovec, un'altura di duecento metri, non fu mai teatro diretto di combattimenti: era un posto di osservazione dell'esercito austro-ungarico e, dopo la sesta battaglia dell'Isonzo, gli italiani lo trasformarono in una linea di trincee. Lungo il cammino si vedono i resti delle trincee, un osservatorio della Guerra fredda e la cannoniera, la parte più interessante. Dalla radura che segue si apre un ampio panorama verso sud-ovest, sull'altopiano carsico.",
+   "fonte": "turismofvg.it/it/108505/historical-route-of-mt-brestovec; montagnadiviaggi.it"
+  },
+  {
+   "chiave": 1000009000040,
+   "titolo": "Sentiero Josef Ressel",
+   "latitudine": 45.64561,
+   "longitudine": 13.863706,
+   "impronta": "_289e80cc",
+   "testo": "Il sentiero Josef Ressel parte da Basovizza, sul Carso triestino, e attraversa il bosco Igouza: è tutto in piano e facile. Secondo la scheda turistica regionale oggi si percorre il tratto italiano, di quasi due chilometri, fino alla linea di confine con la Slovenia; il tracciato completo, di quattro o cinque chilometri, arriva all'allevamento di cavalli di Lipizza, e per passare il confine serve un documento valido per l'espatrio. È stato pensato perché anche le persone non vedenti possano percorrerlo da sole: ci sono messaggi vocali di guida, un corrimano e soste attrezzate con panchine, pannelli in tre lingue e materiali da toccare, dedicate al bosco, alla geologia e agli animali. Verso la fine si supera un affioramento di calcare su un ponticello; al confine un pannello racconta la storia della strada tra Basovizza e Sesana. A Basovizza c'è il Centro didattico naturalistico del Corpo forestale regionale.",
+   "fonte": "turismofvg.it/it/carso/itinerari/sentiero-josef-ressel; regione.fvg.it (Centro didattico naturalistico di Basovizza)"
+  },
+  {
+   "chiave": 1000009000041,
+   "titolo": "Sentiero della Salvia",
+   "latitudine": 45.749417,
+   "longitudine": 13.661852,
+   "impronta": "_9a167a9b",
+   "testo": "Il Sentiero della Salvia corre sul ciglione del Carso da Santa Croce ad Aurisina: quasi due chilometri e mezzo, un'ora, in leggera pendenza, facile. Deve il nome al profumo della salvia selvatica che accompagna il cammino; è dedicato a Tiziana Weiss, alpinista triestina morta giovanissima sulle Pale di San Martino nel 1978. Nelle giornate limpide si vedono la laguna di Grado, il golfo di Trieste, Punta Salvore in Croazia e le montagne friulane. Lungo il sentiero, tra la pietra chiara del Carso, spiccano i ginepri e lo scotano, detto anche sommacco. Ci sono parcheggi all'inizio e alla fine. Il fondo è irregolare: non va bene per carrozzine e passeggini, e servono scarpe adatte. D'estate fa caldo e c'è poca ombra.",
+   "fonte": "turismofvg.it/it/outdoor/sentiero-della-salvia-o-tiziana-weiss"
+  },
+  {
+   "chiave": 1000009000042,
+   "titolo": "Monte Lanaro",
+   "latitudine": 45.727762,
+   "longitudine": 13.763774,
+   "impronta": "_d0767dc4",
+   "testo": "Il monte Lanaro, sul Carso triestino, è alto 543 metri: dalla cima lo sguardo va dalle Alpi Giulie al mare Adriatico. Ci si sale con un anello di sette chilometri, poco più di due ore, con duecentocinquanta metri di dislivello: di media difficoltà. Dal paese si segue il sentiero numero 3 del Club alpino italiano fino alla vetta; si scende per il sentiero numero 5, in direzione di Rupinpiccolo, fino a ritrovare il numero 3, che riporta alla partenza. Si attraversano boschi di querce, prati carsici e affioramenti di roccia. Lungo il percorso non ci sono né acqua né punti di ristoro: bisogna portarsi tutto. Si può fare tutto l'anno, ma in autunno i colori dei boschi sono particolarmente belli. I cani sono ammessi.",
+   "fonte": "turismofvg.it/it/active/anello-del-monte-lanaro"
+  },
+  {
+   "chiave": 1000009000043,
+   "titolo": "Monte Stena",
+   "latitudine": 45.627745,
+   "longitudine": 13.872043,
+   "impronta": "_c9017358",
+   "testo": "Sul monte Stena, sopra la Val Rosandra, un anello facile di tre chilometri, meno di un'ora, attraversa la landa carsica. Si parte dal parcheggio della chiesetta di San Lorenzo: si prende il sentiero nel bosco verso destra e si procede sempre dritti, tra prati e tratti rocciosi con arbusti bassi, con ampie vedute sulla Val Rosandra. Si arriva alla grande piana di landa carsica dove si trova la cima, con la vista sulla città. Si rientra dal versante opposto, riattraversando la piana e tornando nel bosco. È adatto alle famiglie con bambini e ai cani. Tira sempre vento: conviene vestirsi di conseguenza. I momenti migliori sono l'autunno, quando la landa prende colori caldi, e l'ora del tramonto.",
+   "fonte": "turismofvg.it/it/outdoor/camminata-sul-monte-stena"
+  },
+  {
+   "chiave": 1000009000044,
+   "titolo": "Sentiero Derin e Monte Calvo",
+   "latitudine": 45.654376,
+   "longitudine": 13.826761,
+   "impronta": "_f20fe7e4",
+   "testo": "Sul Carso sopra Trieste un anello di poco più di sette chilometri, circa due ore e un quarto, unisce il sentiero Derin e il Parco Globojner. Si parte dal parcheggio davanti all'ingresso del parco. Si imbocca il sentiero Derin verso la cava Faccanoni, per un tratto insieme all'Alpe Adria Trail; si piega a destra verso il monte Belvedere e ancora a destra sul sentiero numero 1, fino al valico di Trebiciano. Da lì si sale al monte Calvo, detto anche Globojner, lo si supera e si torna alla partenza. Il percorso alterna landa carsica e bosco, con ampie vedute sulla città e sul golfo; lungo il tragitto si incontrano pecore e asinelli al pascolo. I sentieri sono larghi e ben segnalati, con centosessanta metri di salita in tutto. D'estate fa caldo e c'è poca ombra; in autunno i colori lo rendono spettacolare. I cani sono ammessi.",
+   "fonte": "turismofvg.it/it/outdoor/anello-sul-sentiero-derin-e-parco-globojner"
+  },
+  {
+   "chiave": 1000009000045,
+   "titolo": "Monte Ermada",
+   "latitudine": 45.77799,
+   "longitudine": 13.616157,
+   "impronta": "_3c12fc81",
+   "testo": "Il monte Ermada, sopra Duino, è alto 323 metri: ci si sale con una passeggiata di cinque chilometri tra andata e ritorno, circa un'ora e mezza, con duecentottanta metri di salita. Si parte dal parcheggio del bowling sulla statale 14, a Duino. Si segue la strada asfaltata fino alla vecchia stazione ferroviaria; superati i binari si prende a sinistra una carrareccia che sale, e si prosegue dritti fino a Ceroglie dell'Ermada, un paese che conserva quasi intatto l'aspetto dei villaggi del Carso. Da lì una carrareccia e poi un sentiero portano in cima. Lungo il percorso si vedono il paesaggio carsico e i resti delle trincee e delle fortificazioni della Grande Guerra, in parte coperti dalla vegetazione. L'ultimo tratto è il più ripido e il terreno è un po' sconnesso. Si torna per la stessa strada. Si può fare tutto l'anno.",
+   "fonte": "turismofvg.it/it/active/passeggiata-naturalistica-sul-monte-ermada"
+  },
+  {
+   "chiave": 1000009000046,
+   "titolo": "Isole del Villaggio del Pescatore",
+   "latitudine": 45.78025,
+   "longitudine": 13.58661,
+   "impronta": "_2c1ec8f1",
+   "testo": "Al Villaggio del Pescatore, nel comune di Duino-Aurisina, un anello di neanche due chilometri, mezz'ora in piano, gira tra il borgo e le sue due isole. Si parte davanti alla chiesa di San Marco Evangelista e si segue la costa; dallo squero, il piccolo cantiere delle barche, si attraversa il ponte che porta alla prima isola, costeggiando le barche ormeggiate. Si passa poi sulla seconda isola e si chiude l'anello tra prati e pinete, con il fiume Timavo sulla destra e il mare sullo sfondo. È adatto a famiglie, bambini e cani; fa parte dei percorsi \"10 mila passi di salute\".",
+   "fonte": "turismofvg.it/it/outdoor/10-mila-passi-di-salute-fvg-duino-aurisina"
+  },
+  {
+   "chiave": 1000009000047,
+   "titolo": "Bosco Romagno",
+   "latitudine": 46.030347,
+   "longitudine": 13.456454,
+   "impronta": "_b94b11c1",
+   "testo": "Il Bosco Romagno si trova tra Cividale del Friuli e Prepotto: un'area di grande ricchezza naturale, con sentieri immersi nel verde. Tra gli alberi ci sono pioppi neri, tigli, castagni, aceri e ciliegi selvatici; lungo i percorsi è facile vedere caprioli, scoiattoli, ghiri, volpi e tassi. È apprezzato da chi osserva gli uccelli: qui vive il picchio rosso mezzano, e alcune zone delicate sono delimitate per proteggere gli uccelli. Lungo il cammino si trovano cartelli che spiegano il bosco, una capanna per le attività con i ragazzi, giochi per bambini e un percorso a ostacoli. Ci sono aree per il picnic e per il barbecue, e una panchina ricavata da un cedro abbattuto.",
+   "fonte": "turismofvg.it/it/family/aree-barbecue/bosco-romagno"
+  },
+  {
+   "chiave": 1000009000048,
+   "titolo": "Castelmonte e la chiesetta dei Tre Re",
+   "latitudine": 46.093514,
+   "longitudine": 13.519165,
+   "impronta": "_f0726777",
+   "testo": "Dal santuario di Castelmonte, sopra Cividale, un anello di quasi otto chilometri, circa due ore e mezza, gira sul versante nord della valle dello Judrio. Ha poco più di trecento metri di dislivello ed è di media difficoltà, quasi tutto su sterrati e sentieri. Si parte dal grande parcheggio nel piazzale davanti al santuario: si scende sulla strada asfaltata e dopo un centinaio di metri si prende a sinistra la carrareccia. Si attraversano ambienti diversi, senza salite eccessive, fino alla chiesetta votiva dei Tre Re, del Quattrocento, dedicata ai Re Magi: accanto cresce un grande tiglio dall'enorme chioma, albero sacro alle popolazioni slave. Si può fare tutto l'anno.",
+   "fonte": "turismofvg.it/it/active/anello-della-pieve-dei-tre-re-castelmonte"
+  },
+  {
+   "chiave": 1000009000049,
+   "titolo": "San Giovanni d'Antro da Biacis",
+   "latitudine": 46.149536,
+   "longitudine": 13.48145,
+   "impronta": "_bbdcdc87",
+   "testo": "Nelle Valli del Natisone un sentiero ad anello sale da Biacis, frazione di Pulfero, alla grotta di San Giovanni d'Antro, con la sua chiesa incastonata nella roccia. Si parte dal parcheggio vicino al castello di Ahrensperg, detto il castello dell'aquila. Sono due chilometri e mezzo, circa un'ora, con centocinquanta metri di salita: facile. Lungo il percorso si incontrano tracce di storia, curiosità geologiche e punti panoramici, e ci sono tre punti di sosta, uno con una panca di pietra. In alcuni tratti bisogna fare attenzione alle auto. Si può fare tutto l'anno; la grotta si visita negli orari di apertura.",
+   "fonte": "turismofvg.it/it/active/anello-biacis-antro-pulfero"
+  },
+  {
+   "chiave": 1000009000050,
+   "titolo": "Cascate di Kot",
+   "latitudine": 46.113835,
+   "longitudine": 13.535104,
+   "impronta": "_3b430778",
+   "testo": "Le cascate di Kot sono a San Leonardo, nelle Valli del Natisone. Si lascia l'auto nel parcheggio al primo tornante della strada per Altana e si risale un sentiero semplice lungo due rii, nella val Erbezzo: poco più di un chilometro tra andata e ritorno, meno di mezz'ora. Si passa accanto alle rovine di un antico mulino e si arriva alla conca delle cascate: il salto più alto supera i dieci metri, e davanti si allarga una grande colata di travertino. A sinistra c'è un ampio antro coperto di muschio, che si raggiunge solo quando l'acqua è bassa. È adatto a famiglie e bambini; dopo la pioggia il fondo può essere scivoloso.",
+   "fonte": "turismofvg.it/it/active/le-cascate-di-kot"
+  },
+  {
+   "chiave": 1000009000051,
+   "titolo": "Prati di Tribil",
+   "latitudine": 46.126815,
+   "longitudine": 13.578066,
+   "impronta": "_49a96bee",
+   "testo": "A Stregna, nelle Valli del Natisone, un anello di poco più di otto chilometri attraversa i prati di Tribil. Richiede quasi tre ore, con circa trecentocinquanta metri di dislivello: di media difficoltà, in gran parte su sentiero. Si parte da Stregna, dove si parcheggia lungo la strada principale del paese, e si passa da Tribil Inferiore, tra ambienti diversi e soprattutto tra i prati che gli abitanti della valle tengono curati con gli sfalci. Il momento migliore è quello delle fioriture, tra primavera ed estate, quando i prati si riempiono di colori. Lungo il percorso si notano affioramenti di flysch, una roccia a strati, e merita una sosta la Kamenica: una pietra incisa che ricorda l'arengo, l'antica assemblea della Slavia, con un pannello che la spiega. I cani sono ammessi.",
+   "fonte": "turismofvg.it/it/active/i-prati-di-tribil-stregna"
+  },
+  {
+   "chiave": 1000009000052,
+   "titolo": "Monte Matajur",
+   "latitudine": 46.202745,
+   "longitudine": 13.53883,
+   "impronta": "_68728203",
+   "testo": "Il Matajur è una delle cime più panoramiche del Friuli. Ci si sale con un anello su sentieri facili che parte dal rifugio Pelizzo, in comune di Savogna: lì finisce la strada e c'è un ampio parcheggio, a ventisette chilometri da Cividale. Sono quasi sette chilometri, poco meno di tre ore, con circa cinquecento metri di salita: di media difficoltà. Si attraversano i pascoli estivi delle pecore plezzane, le antiche planine, cioè le casere usate per l'alpeggio, e zone dove la roccia mostra i segni del carsismo. In stagione ci sono grandi fioriture. In vetta c'è una piccola cappella; prima di rientrare si passa dal Dom na Matajure, il rifugio gestito dai volontari delle Valli del Natisone. Il fondo è scivoloso quando è bagnato, e d'inverno c'è spesso molta neve.",
+   "fonte": "turismofvg.it/it/active/anello-monte-matajur"
+  },
+  {
+   "chiave": 1000009000053,
+   "titolo": "Cascate Gemelle di Faedis",
+   "latitudine": 46.171566,
+   "longitudine": 13.358214,
+   "impronta": "_fa80e01d",
+   "testo": "Le Cascate Gemelle, nel comune di Faedis, si raggiungono con una passeggiata brevissima: mezzo chilometro tra andata e ritorno, un quarto d'ora. Si lascia l'auto in uno spiazzo sul bordo di via Ruobia, una cinquantina di metri prima di un cartello di legno. Il sentiero risale un bosco di latifoglie accanto al rio Marchiat: dopo il cartello si tiene la sinistra, si segue il torrente e si sale fino a una conca ad anfiteatro, da cui si vedono le due cascate, dette gemelle perché simili per posizione e aspetto. In autunno i colori vanno dal verde del muschio all'arancio delle foglie. Il terreno è spesso molto scivoloso per gli schizzi d'acqua: servono scarpe adatte. Si torna per lo stesso sentiero.",
+   "fonte": "turismofvg.it/it/active/cascate-gemelle-semplice-passeggiata-a-faedis"
+  },
+  {
+   "chiave": 1000009000054,
+   "titolo": "Castello di Partistagno",
+   "latitudine": 46.172742,
+   "longitudine": 13.318177,
+   "impronta": "_6259b7bc",
+   "testo": "Ad Attimis un anello di meno di quattro chilometri, circa un'ora e mezza, sale nel bosco fino al castello di Partistagno. Si parte da Borgo Faris: si segue la strada principale fino al bivio, si piega a destra e, passato l'agriturismo, si sale sull'asfalto con una serie di tornanti fino al parcheggio vicino al monastero delle Clarisse. Da lì una strada forestale entra nel bosco e arriva allo spiazzo sotto il castello: un complesso medievale con il nucleo centrale, la torre e una chiesetta, spiegato da pannelli. Si torna per la stessa strada oppure per il sentiero che scende dal piazzale e riporta al borgo. La salita è di centoquaranta metri in tutto; è un percorso facile e panoramico, adatto alle famiglie. Bisogna fare attenzione ai cartelli di legno che indicano la via.",
+   "fonte": "turismofvg.it/it/active/castello-di-partistagno-semplice-escursione-ad-attimis"
+  },
+  {
+   "chiave": 1000009000055,
+   "titolo": "Sentiero geologico di Villanova delle Grotte",
+   "latitudine": 46.255824,
+   "longitudine": 13.283044,
+   "impronta": "_38d3a529",
+   "testo": "A Villanova delle Grotte, in Val Torre, un anello di poco più di cinque chilometri mostra dall'esterno il mondo delle grotte. Si parte dal Terminal Grotte: circa un'ora e mezza, con centosessanta metri di salita, tra asfalto, sterrato e sentiero nei boschi. Lungo il cammino si incontrano doline, inghiottitoi, cioè i punti dove l'acqua sparisce sottoterra, e ingressi di grotte: il vecchio ingresso della Grotta Nuova in borgo Zajama, la grotta Doviza, l'Abisso Vigant con l'antico lavatoio di pietra, la dolina detta Grotta dei Ragni e la Grotta Feruglio. Da Borgo Vigant si apre la vista sulla val Cornappo. È adatto a famiglie e bambini, ma è sconsigliato durante il maltempo e nei giorni dopo forti piogge, perché alcuni tratti diventano scivolosi. I cani vanno tenuti al guinzaglio.",
+   "fonte": "turismofvg.it/it/active/sentiero-geologico-di-villanova-delle-grotte"
+  },
+  {
+   "chiave": 1000009000056,
+   "titolo": "Valle dei Musi",
+   "latitudine": 46.311014,
+   "longitudine": 13.281509,
+   "impronta": "_73ebb62c",
+   "testo": "Nell'alta Val Torre il sentiero natura della valle dei Musi parte da borgo Simaz, frazione di Musi, dove la strada finisce e si parcheggia. Si segue il sentiero numero 719 lungo la valle del torrente Mea, si scende verso l'agriturismo e il torrente, di cui si segue il greto tra le ghiaie, si passa accanto ad alcune casere e si arriva al rifugio Pian dei Ciclamini. Tra andata e ritorno sono nove chilometri e mezzo, circa quattro ore, con più di quattrocento metri di dislivello; è classificato facile. Siamo in un parco naturale: i cani vanno tenuti al guinzaglio e non si raccolgono piante. I periodi migliori sono l'inizio dell'estate, per le fioriture, e l'autunno, per i colori dei faggi. Lungo tutto il percorso il telefono non prende.",
+   "fonte": "turismofvg.it/it/active/sentiero-natura-valle-musi"
+  },
+  {
+   "chiave": 1000009000057,
+   "titolo": "Cascate dell'Orvenco",
+   "latitudine": 46.248105,
+   "longitudine": 13.158683,
+   "impronta": "_325f2f3b",
+   "testo": "Ad Artegna il sentiero delle cascate risale la valle del torrente Orvenco. Si parte dall'antico lavatoio, lungo la strada provinciale per Montenars: il sentiero comincia proprio dietro. Si costeggia il torrente tra boschi e radure, incontrando cascate e pozze, fino a un piccolo ponte di metallo. Chi vuole fare l'anello completo deve mettere in conto quasi nove chilometri, più di tre ore e mezza e cinquecento metri di salita: dal ponte si sale verso il monte Faeit fino alla sella tra il Faeit e il Campeon, dove restano postazioni d'artiglieria della Prima guerra mondiale, e si rientra con una lunga discesa su sterrato e asfalto. Non ci sono né acqua potabile né punti di ristoro. Nelle giornate più calde dell'estate in alcune pozze si può fare il bagno.",
+   "fonte": "turismofvg.it/it/active/sentiero-delle-cascate-nella-valle-del-torrente-orvenco"
+  },
+  {
+   "chiave": 1000009000058,
+   "titolo": "Parco del Cormor",
+   "latitudine": 46.0836,
+   "longitudine": 13.1903,
+   "impronta": "_835b4790",
+   "testo": "Il Parco del Cormor è il parco più conosciuto di Udine, poco fuori dal centro. Da qui parte il percorso chiamato In Natura, più noto come Ippovia: un tracciato di circa venticinque chilometri che risale il torrente Cormor fino alle sue sorgenti, vicino a Buja. Si può fare a piedi, in bicicletta e a cavallo. Per chi cammina conviene dividerlo in tappe: la prima va dal parco fino al cimitero di Tavagnacco, circa dodici chilometri tra andata e ritorno. Chi lo ha descritto parla di un percorso quasi sempre in piano, ben tenuto, con qualche panchina, che segue da vicino il letto del torrente; in diversi tratti il fondo è argilloso, e conviene non andarci subito dopo piogge abbondanti.",
+   "fonte": "gulliver.it (Parco del Cormor, In@Natura/Ippovia, tappe 1-3); komoot.com; it.wikipedia.org"
+  },
+  {
+   "chiave": 1000009000059,
+   "titolo": "Parco del Torre a Udine",
+   "latitudine": 46.07903,
+   "longitudine": 13.28315,
+   "impronta": "_2748e999",
+   "testo": "Alle porte di Udine si cammina lungo l'argine ovest del Torre, al confine con il comune di Remanzacco, tra le frazioni di San Gottardo, a sud, e Godia, a nord: si può partire dall'una o dall'altra. Il percorso si chiama \"La memoria dell'acqua\" ed è lungo tre chilometri e mezzo, poco meno di un'ora; andata e ritorno sono sette chilometri. È facile, quasi in piano, e si può fare anche in bicicletta. Lungo il tragitto si vede la fornace di calce di via Emilia; con una breve deviazione si arriva al mulino Coiutti, a Godia. Va bene per famiglie, passeggini e cani. Fa parte dei percorsi \"10 mila passi di salute\".",
+   "fonte": "turismofvg.it/it/outdoor/10-mila-passi-di-salute-fvg-udine"
+  },
+  {
+   "chiave": 1000009000060,
+   "titolo": "Dal Gruagno al castello di Villalta",
+   "latitudine": 46.111977,
+   "longitudine": 13.152513,
+   "impronta": "_62f18195",
+   "testo": "Tra Moruzzo e Martignacco un percorso facile collega il borgo di Santa Margherita del Gruagno al castello di Villalta: cinque chilometri, un'ora e un quarto. In friulano si chiama Troi dai cjistiei e dai mulins, il sentiero dei castelli e dei mulini. Si parte dalla piazza di Santa Margherita, si esce dalla porta ovest del borgo e si raggiunge Borgo Lavia, dove un'ancona votiva ricorda la Madonna dei Mulini. Si prosegue fino al ponticello sul Lavia e al Poggio Stringher, poi verso ovest, attraversando il rio Volpe e i campi coltivati, fino al castello. Nei paesi si cammina sull'asfalto, fuori su strade bianche e sentieri di campagna. Non è adatto a chi si muove con difficoltà: i sentieri sono stretti e alcuni tratti sono in pendenza. Si può fare tutto l'anno, anche con il cane.",
+   "fonte": "turismofvg.it/it/outdoor/10-mila-passi-di-salute-fvg-moruzzo-e-martignacco"
+  },
+  {
+   "chiave": 1000009000061,
+   "titolo": "Lago di Ragogna",
+   "latitudine": 46.1698,
+   "longitudine": 13.00597,
+   "impronta": "_afdc2f09",
+   "testo": "Tra Ragogna e San Daniele del Friuli un anello facile di quattro chilometri e mezzo, poco più di un'ora, costeggia il lago di Ragogna: un lago tra le colline moreniche, nato dall'antico ghiacciaio del Tagliamento. Si cammina su fondo naturale, in parte su un percorso per pedoni e biciclette e in parte su una strada di campagna, quasi in piano. Lungo il tragitto si incontrano il cimitero israelitico e la cava di Kric, un anfiteatro naturale da cui in passato si estraevano torba, lignite, conglomerati e tufi. Un tratto coincide con la Romea Strata. È accessibile a tutti, anche con i passeggini, e ci sono numerose varianti, a piedi o in bicicletta. I cani sono ammessi.",
+   "fonte": "turismofvg.it/it/outdoor/10-mila-passi-di-salute-fvg-san-daniele-del-friuli-e-ragogna"
+  },
+  {
+   "chiave": 1000009000062,
+   "titolo": "Monte di Ragogna",
+   "latitudine": 46.187027,
+   "longitudine": 12.961542,
+   "impronta": "_2b05e0e6",
+   "testo": "Sul monte di Ragogna, sopra il Tagliamento, l'anello completo è per chi ha voglia di camminare: dodici chilometri, quasi cinque ore, con più di quattrocento metri di salita. Si parte dal parcheggio del castello di Ragogna e si prende lo sterrato del sentiero numero 813, che corre lungo il fiume; poi si sale per via del Monte fino a un tornante con una panchina e si riprende il sentiero di cresta nel bosco, tra le opere della Grande Guerra. Tra saliscendi e vedute sul Tagliamento e sulle colline si arriva alla chiesetta di San Giovanni in Monte e ai resti di un romitorio. Sul versante sud c'è un belvedere; poi si scende, passando accanto ai ruderi di un mulino, e si rientra in paese. Lungo il percorso l'acqua è scarsa e non ci sono punti di ristoro: bisogna portarsi tutto. I sentieri della zona sono numerosi e conviene fare attenzione a non sbagliare traccia.",
+   "fonte": "turismofvg.it/it/active/anello-del-monte-di-ragogna"
+  },
+  {
+   "chiave": 1000009000063,
+   "titolo": "Lago di Cornino",
+   "latitudine": 46.233053,
+   "longitudine": 13.035693,
+   "impronta": "_3c4f1f3e",
+   "testo": "La riserva naturale del lago di Cornino si estende per circa cinquecento ettari tra Forgaria nel Friuli e Trasaghis: comprende l'ampio greto del Tagliamento e le pareti rocciose delle Prealpi Carniche. Qui da molti anni si porta avanti un progetto internazionale per proteggere il grifone, un grande avvoltoio che in queste pareti fa il nido. Dal centro visite, in via Sompcornino, partono percorsi panoramici con punti di osservazione: al mattino è possibile vedere i grifoni in volo. Sentieri facili e ben segnalati arrivano al lago di Cornino, dalle acque color smeraldo, e all'ambiente del fiume. I sentieri sono sempre aperti e si percorrono liberamente; hanno il fondo naturale e non sono adatti a passeggini e carrozzine. Chi è più allenato può salire all'altopiano del monte Prat, con la vista su San Daniele e sulle colline.",
+   "fonte": "turismofvg.it/it/outdoor/riserva-naturale-lago-di-cornino"
+  },
+  {
+   "chiave": 1000009000064,
+   "titolo": "Colle e forte di Osoppo",
+   "latitudine": 46.260224,
+   "longitudine": 13.084297,
+   "impronta": "_530c7d1",
+   "testo": "Il colle di Osoppo, con il suo forte, si gira con un anello di cinque chilometri, circa un'ora e mezza, con centoventi metri di salita: facile. Si parte dal parcheggio del campo sportivo, si entra nel parco del Rivellino e si segue il sentiero numero 720, che aggira la base del colle tenendo la sinistra. Nel tratto più ripido si apre la vista sul Tagliamento e sulle Prealpi Carniche. Si arriva al piazzale del Forte e, per un sentierino a spirale, alla sommità dedicata a Napoleone, con un belvedere a 310 metri. Sul pianoro si incontrano la polveriera, le batterie sud e nord, quest'ultima rivolta verso il ponte di Braulins, e alcune gallerie sotterranee: per visitarle serve una torcia. Si scende per la strada fino alla via dei Capitelli, lastricata e scivolosa dopo la pioggia, che riporta in paese. Lungo il percorso non c'è acqua. Va bene per famiglie e cani.",
+   "fonte": "turismofvg.it/it/active/anello-del-colle-di-osoppo"
+  },
+  {
+   "chiave": 1000009000065,
+   "titolo": "Parco delle Risorgive di Codroipo",
+   "latitudine": 45.9620901,
+   "longitudine": 12.9771072,
+   "impronta": "_f4bc5e9b",
+   "testo": "Il Parco delle Risorgive si trova a sud di Codroipo: circa quarantacinque ettari, protetti dal 1983, in una zona umida ricca di acque di risorgiva che alimentano il fiume Stella. Lo si visita su sentieri pedonali e strade bianche, con ponti e aree di sosta: per il giro servono circa due ore. Si osservano le olle, le polle da cui l'acqua risale in superficie, circondate da fasce di vegetazione. Tra gli alberi ci sono ontani, pioppi, salici, querce, olmi e aceri; tra gli animali si possono intravedere volpi, lepri, caprioli e scoiattoli. L'ingresso è libero e il parco è aperto tutto l'anno, tutti i giorni.",
+   "fonte": "turismofvg.it/it/outdoor/parco-delle-risorgive-di-codroipo"
+  },
+  {
+   "chiave": 1000009000066,
+   "titolo": "Risorgive di Flambro",
+   "latitudine": 45.914843,
+   "longitudine": 13.080212,
+   "impronta": "_2e01aa6",
+   "testo": "Il biotopo delle Risorgive di Flambro, nel comune di Talmassons, è un'area protetta di settantatré ettari: il più grande insieme di vegetazione umida d'acqua dolce della regione, tra torbiere, prati umidi, canneti e zone di bosco. Lo si visita con un anello facile di due chilometri e mezzo, su strada sterrata, con passerelle e punti di osservazione; si può fare a piedi o in bicicletta. Si parcheggia lungo la strada, vicino al mulino Braida, da cui parte il percorso attrezzato. È un luogo importante per gli uccelli, soprattutto per gli aironi: l'airone rosso, la nitticora, la garzetta, l'airone bianco maggiore; ci sono anche rapaci come il falco di palude. La primavera è la stagione migliore, per le specie di passo e per quelle che qui fanno il nido.",
+   "fonte": "birdingplaces.eu/it/birdingplaces/italy/biotopo-risorgive-di-flambro; komoot.com"
+  },
+  {
+   "chiave": 1000009000067,
+   "titolo": "Monte Cumieli e lago Minisini",
+   "latitudine": 46.299207,
+   "longitudine": 13.11937,
+   "impronta": "_79ca4964",
+   "testo": "Da Ospedaletto di Gemona un anello di dieci chilometri, circa tre ore e mezza, sale al monte Cumieli e torna dal lago Minisini. Ha poco più di quattrocento metri di dislivello ed è classificato facile, quasi tutto su sterrati e sentieri. Si parte dal parcheggio vicino alla chiesa del Santo Spirito, si passa sotto la ferrovia e si raggiunge il forte di monte Ercole. Una salita su sterrato e un tratto di bosco portano alla sella di Sant'Agnese, dove ci sono una chiesetta e una fontana; da lì si sale alla cima panoramica del Cumieli, che domina la pedemontana e la pianura. Al ritorno si costeggia il lago Minisini, il più grande bacino naturale delle Prealpi Giulie, e si attraversa una parte dei Rivoli Bianchi di Venzone. La rete di sentieri è intricata e conviene seguire con attenzione la traccia; non c'è acqua e si cammina molto al sole. Il tratto dei Rivoli Bianchi può essere chiuso quando il poligono militare è in attività: lo segnalano le bandierine rosse. Per la bassa quota è consigliato d'inverno.",
+   "fonte": "turismofvg.it/it/active/anello-del-monte-cumieli-e-lago-minisini"
+  },
+  {
+   "chiave": 1000009000068,
+   "titolo": "Sentiero natura di Venzone",
+   "latitudine": 46.333707,
+   "longitudine": 13.139322,
+   "impronta": "_2fbd5d1d",
+   "testo": "A Venzone un sentiero natura ad anello, di due chilometri e mezzo e circa un'ora, sale sul pendio alle spalle del paese. Si parte dalla piazza del Municipio, si esce da Porta San Genesio e, lasciato l'asfalto, si risale il versante tra noccioli, ornielli e carpini. Lungo il percorso si notano massi con i segni del carsismo, muretti a secco e una piccola edicola. Si arriva ai prati attorno alla chiesetta di Santa Caterina, con la vista sul monte Plauris, e si prosegue verso un'altra chiesetta e poi tra i resti delle fortificazioni medievali, fino a rientrare a Venzone. La salita è di un centinaio di metri; metà del percorso è su asfalto e metà su sentiero. È adatto a famiglie e bambini; i cani vanno tenuti al guinzaglio.",
+   "fonte": "turismofvg.it/it/active/sentiero-natura-anello-delle-chiesette-di-venzone"
+  },
+  {
+   "chiave": 1000009000069,
+   "titolo": "Laghetti di Bordano",
+   "latitudine": 46.312733,
+   "longitudine": 13.110678,
+   "impronta": "_f1dd22d4",
+   "testo": "A Bordano un anello facile di tre chilometri e mezzo, meno di un'ora in piano, porta ai laghetti vicino al Tagliamento. Si parte da via Campo Sportivo, vicino alla Casa delle Farfalle, e si segue la strada asfaltata verso il campo sportivo; si attraversa un prato usato da chi vola con il parapendio e si entra nel boschetto su una strada sterrata segnalata. Lo sguardo va al monte San Simeone e ai monti sopra Gemona, il Chiampon e il Cuarnan. Si arriva al laghetto, un invaso artificiale alimentato dal Tagliamento, e si prosegue lungo l'argine naturale del fiume, per poi rientrare nel boschetto. Lungo il percorso, accanto alla scultura di legno di un orso, c'è una fontanella d'acqua potabile; ci sono aree per il picnic, panchine e tavoli. Va bene per famiglie, passeggini e cani. Nei laghetti non si fa il bagno.",
+   "fonte": "turismofvg.it/it/active/anello-dei-laghetti-di-bordano"
+  },
+  {
+   "chiave": 1000009000070,
+   "titolo": "Sentiero delle farfalle",
+   "latitudine": 46.322116,
+   "longitudine": 13.091329,
+   "impronta": "_3dbe153a",
+   "testo": "Sopra Bordano il Sentiero delle farfalle è un anello facile di poco più di tre chilometri, un'ora e un quarto, con centocinquanta metri di salita. Si parte dal parcheggio al bivio tra monte Festa e monte San Simeone. Si sale verso il monte Festa su una strada asfaltata immersa nel bosco, accompagnati dai cartelli che illustrano le farfalle della zona; al bivio si prende il sentiero numero 838 in direzione di Interneppo, che scende nel bosco con vedute sui monti intorno, sul lago dei Tre Comuni e sulla pieve di Cesclans. Arrivati a Interneppo si seguono le indicazioni del sentiero, si attraversa la strada provinciale e si risale al parcheggio. A Bordano e a Interneppo ci sono fontane d'acqua potabile. È adatto a famiglie e cani e si può fare tutto l'anno.",
+   "fonte": "turismofvg.it/it/active/sentiero-delle-farfalle-percorso-breve"
+  },
+  {
+   "chiave": 1000009000071,
+   "titolo": "Lago di Cavazzo",
+   "latitudine": 46.328342,
+   "longitudine": 13.080168,
+   "impronta": "_e8ac893a",
+   "testo": "Il lago di Cavazzo, detto anche lago dei Tre Comuni, è il più esteso lago naturale del Friuli Venezia Giulia, di origine glaciale. Il giro del lago è un anello facile di quasi nove chilometri, poco più di due ore, praticamente in piano. Nel tratto dei comuni di Cavazzo Carnico e Bordano, circa sei chilometri, si cammina tra pontili sull'acqua e sentieri nel verde, con aree di sosta attrezzate; nel comune di Trasaghis si alternano sentieri e strada. Lungo le rive ci sono punti di ristoro e aree per il picnic e per il barbecue. È adatto a famiglie, bambini e cani, e in buona parte anche a chi si muove con difficoltà.",
+   "fonte": "turismofvg.it/it/outdoor/10-mila-passi-di-salute-fvg-cavazzo-carnico-e-bordano"
+  },
+  {
+   "chiave": 1000009000072,
+   "titolo": "Palude Vuarbis",
+   "latitudine": 46.35962,
+   "longitudine": 13.050981,
+   "impronta": "_62d15263",
+   "testo": "La palude Vuarbis, a Cavazzo Carnico, è una depressione allungata che ospita una torbiera, simile a quelle delle Alpi e del nord Europa. Ci si arriva con una passeggiata facile di due chilometri e mezzo tra andata e ritorno, meno di un'ora. Si parte dal parcheggio davanti all'ex locale che porta il nome della palude, lungo la strada regionale, dove comincia la ciclovia del Tagliamento. Si attraversa la strada, si prosegue a lato della carreggiata fino al sentiero sulla sinistra e si scende leggermente nel bosco, fino a uno spiazzo da cui si intravede la palude. Al ritorno una deviazione a destra porta a un ponticello di legno e a un punto di osservazione con la vista su tutta la palude. In autunno e in inverno la superficie può ghiacciare. Il terreno può essere scivoloso.",
+   "fonte": "turismofvg.it/it/active/palude-vuarbis-la-torbiera-nella-val-del-lago"
+  },
+  {
+   "chiave": 1000009000073,
+   "titolo": "Lago di Verzegnis",
+   "latitudine": 46.380278,
+   "longitudine": 12.974561,
+   "impronta": "_7e3eb11a",
+   "testo": "Il giro del lago di Verzegnis è un anello breve ma non banale: due chilometri e mezzo, un'ora e mezza, con un centinaio di metri di salita. Si parte dal parcheggio vicino al lago, in via Ambiesta, nella frazione di Chiaicis. Si attraversa il ponte sul lago e si prende il sentiero segnato in bianco e verde fino alla diga, alta sessanta metri e lunga centoquaranta, che si percorre in cima, con la vista sul lago. Poi si risale per un breve tratto via Panias e si entra nel bosco. Il rientro passa su diversi ponti sospesi, privi di protezioni ai lati, con vedute sul lago e sul monte Amariana. Non va fatto con tempo incerto, neve o ghiaccio, perché il fondo diventa sdrucciolevole, ed è sconsigliato a chi soffre di vertigini. Quasi non c'è acqua lungo il percorso. Il momento più bello è il tardo pomeriggio, verso il tramonto.",
+   "fonte": "turismofvg.it/it/outdoor/anello-del-lago-di-verzegnis"
+  },
+  {
+   "chiave": 1000009000074,
+   "titolo": "Da Tolmezzo a Illegio",
+   "latitudine": 46.392479,
+   "longitudine": 13.035871,
+   "impronta": "_e63c650c",
+   "testo": "Da Tolmezzo si può salire a piedi al paese di Illegio: cinque chilometri, quasi due ore, con trecentocinquanta metri di salita; è classificato facile. Si lascia l'auto in centro a Tolmezzo e si segue verso sud-est il tracciato della vecchia ferrovia, fino ai piedi del conoide dei Rivoli Bianchi. Al primo ponte della ciclabile si svolta a sinistra, si attraversa la strada provinciale e si sale su un argine. Oltre la strada per Illegio un sentiero risale le pendici del monte Strabut, passa sotto la palestra di roccia e poi su una strada sterrata, accanto a una cappella votiva. L'ultimo tratto segue il sentiero numero 461 fino alla parte alta di Illegio. Si cammina su asfalto, sterrato e sentiero. Chi vuole accorciare può arrivare in auto fino alla località Pissebus.",
+   "fonte": "turismofvg.it/it/outdoor/da-tolmezzo-a-illegio"
+  },
+  {
+   "chiave": 1000009000075,
+   "titolo": "Colline carniche da Raveo",
+   "latitudine": 46.447083,
+   "longitudine": 12.862077,
+   "impronta": "_9bf3c5fa",
+   "testo": "Sopra Raveo un anello di nove chilometri e mezzo, quasi tre ore e mezza, gira tra i borghi e gli stavoli delle colline carniche. Ha quattrocento metri di dislivello ed è classificato facile. Si parte dalla spianata di prati di Cjasal e si attraversano radure, boschi e stavoli, cioè le vecchie stalle con il fienile. Dagli stavoli di Luvieis la vista si apre sul Col Gentile e sui boschi, fino alla conca di Pani. Si sale alla località Paradis, il punto più alto, a 989 metri; si scende a Valdie, con la sua chiesetta, e si risale al monte Sorantri, dove c'è un ampio belvedere sulle colline carniche e restano le tracce di un insediamento romano. Al ritorno si passa dalla cascata del Mulignon: lì il terreno è umido e scivoloso. Non ci sono punti di ristoro. Le strade per arrivare alla partenza sono strette e a tratti ripide. Si fa dalla primavera all'autunno.",
+   "fonte": "turismofvg.it/it/active/tra-i-borghi-delle-colline-carniche"
+  },
+  {
+   "chiave": 1000009000076,
+   "titolo": "Bosco Flobia al Passo del Pura",
+   "latitudine": 46.425746,
+   "longitudine": 12.741588,
+   "impronta": "_21fdc91",
+   "testo": "Al Passo del Pura, sulla strada che da Ampezzo sale verso Sauris, il sentiero didattico del Bosco Flobia è un anello facile di quattro chilometri: un'ora e venti, con centotrenta metri di dislivello. Si parte dal rifugio Tita Piaz. All'inizio si segue la strada forestale; poco dopo un sentiero scende a sinistra nel bosco, in alcuni tratti con pendenza decisa. Raggiunta una seconda strada forestale si va a destra per qualche centinaio di metri, poi si prende a sinistra una deviazione non sempre evidente. Il punto più basso, a 1302 metri, è un tornante della strada per Sauris; da lì il sentiero risale nel bosco fino al rifugio. Lungo il percorso numerosi pannelli spiegano le piante, gli animali e la natura del bosco. È adatto a famiglie e bambini. Lungo il sentiero non ci sono punti di ristoro: c'è solo il rifugio, alla partenza.",
+   "fonte": "turismofvg.it/it/outdoor/sentiero-didattico-del-bosco-flobia-al-passo-del-pura"
+  },
+  {
+   "chiave": 1000009000077,
+   "titolo": "Lago di Sauris",
+   "latitudine": 46.448796,
+   "longitudine": 12.736178,
+   "impronta": "_2bddfbeb",
+   "testo": "Dalla diga della Maina un percorso segue la riva sud del lago di Sauris e sale fino a Sauris di Sopra: nove chilometri, circa tre ore e mezza, con seicento metri di salita. È di media difficoltà e non è un anello. Dalla diga si prende la strada del Passo Pura fino al primo tornante, vicino al rio Storto, dove comincia una strada bianca lungo il lago, sotto i boschi. Si arriva alla baia occidentale, dove sbocca la galleria che porta nel lago l'acqua del Tagliamento, e più avanti alle località Pamelouche e Mulini; l'ultimo tratto sale ripido. Attenzione: l'accesso alla forra del torrente Lumiei è pericoloso, anche quando l'acqua è poca. Si cammina quasi sempre su sterrato. D'inverno si può trovare la neve. Ci sono diversi parcheggi gratuiti; i cani sono ammessi.",
+   "fonte": "turismofvg.it/it/outdoor/lago-panoramico-la-maina-pamelouche-mulini-1d"
+  },
+  {
+   "chiave": 1000009000078,
+   "titolo": "Lago Volaia",
+   "latitudine": 46.591932,
+   "longitudine": 12.868,
+   "impronta": "_23e5a534",
+   "testo": "Il lago Volaia sta in una conca ai piedi del monte Coglians. Ci si sale dal rifugio Tolazzi, in comune di Forni Avoltri, dove si arriva in auto e si parcheggia. È una vera escursione di montagna: poco più di tre chilometri di sola salita, quasi due ore, con seicento metri di dislivello. Dal rifugio si segue una strada forestale fino a un bivio, poi il sentiero numero 144 sale a tornanti nel bosco, con vedute sulla val Fulìn e su Collina. Più in alto una mulattiera risale sotto le pareti del monte Capolago e del Coglians e arriva al rifugio Lambertenghi Romanin, a 1955 metri, e al Passo Volaia, a 1977 metri, da cui si apre la conca del lago. In quota c'è quasi sempre vento: serve una giacca. In inverno e in primavera possono esserci neve e ghiaccio, e bisogna informarsi sul pericolo di valanghe.",
+   "fonte": "turismofvg.it/it/outdoor/lago-volaia"
+  },
+  {
+   "chiave": 1000009000079,
+   "titolo": "Lungo il Tagliamento a Forni di Sopra",
+   "latitudine": 46.424077,
+   "longitudine": 12.578473,
+   "impronta": "_c1dacad6",
+   "testo": "A Forni di Sopra un anello di fondovalle segue il Tagliamento: dieci chilometri, circa quattro ore, con meno di duecento metri di salita; è classificato facile. Si parte dalla località Davost, alle spalle dei laghetti. Il sentiero passa accanto a un affioramento di rocce gessose, costeggia alcuni stavoli e attraversa piccoli ruscelli. Dopo un ponte si prende una strada forestale: poco oltre ci sono un grande formicaio di formiche rosse dei boschi e una piccola torbiera. Si raggiungono i casolari e i prati della località Piniei e poi le faggete del fondovalle; si rientra lungo il percorso delle biciclette da montagna, seguendo i bollini colorati. Il primo tratto non ha i segnavia del Club alpino, ma è ampio e frequentato. È adatto alle famiglie con bambini e ai cani.",
+   "fonte": "turismofvg.it/it/active/anello-lungo-il-fiume-tagliamento"
+  },
+  {
+   "chiave": 1000009000080,
+   "titolo": "Laghi di Fusine",
+   "latitudine": 46.48848,
+   "longitudine": 13.6728,
+   "impronta": "_ae54191c",
+   "testo": "Il giro dei laghi di Fusine, vicino a Tarvisio, è un anello facile di poco più di cinque chilometri: due ore, con un centinaio di metri di dislivello. Si parte dal parcheggio dopo le case di Scicchizza. Si attraversa un tratto di bosco su alcune passerelle; sulla destra compaiono le grandi pareti del Mangart e delle Ponze. Si cammina lungo la sponda del lago, tra faggi e abeti rossi, poi si sale oltre un cordone di morena cosparso di grandi massi portati dal ghiacciaio. Si arriva al lago Superiore, lo si costeggia fino alla piana a sud e si raggiunge la capanna Edelweiss. Si torna al parcheggio per il sentiero del lago oppure lungo la strada asfaltata. È adatto a famiglie e bambini, e lungo il percorso ci sono diversi punti di ristoro. In alcuni periodi dell'anno il parcheggio è a pagamento.",
+   "fonte": "turismofvg.it/it/active/anello-dei-laghi-di-fusine"
+  },
+  {
+   "chiave": 1000009000081,
+   "titolo": "Lago del Predil",
+   "latitudine": 46.42623,
+   "longitudine": 13.565468,
+   "impronta": "_545d7a99",
+   "testo": "Il giro del lago del Predil, sopra Tarvisio, è un anello di poco più di cinque chilometri: un'ora e quaranta, con circa centoquaranta metri di salita. È di media difficoltà: alcuni tratti sono esposti e attrezzati con un cavo, e per questo è sconsigliato alle famiglie con bambini e quando il tempo è incerto. Si parte dal parcheggio dello Chalet al Lago e si segue il sentiero lungo la strada per Sella Nevea, con vedute sul lago e panchine. Dopo un paio di chilometri si prende lo sterrato con il cartello Giro del Lago, si scende al rio del Lago e si segue la sponda orientale. Dal greto del rio Verde il sentiero sale a tornanti in un bosco di faggi fino alla strada, vicino al Passo del Predil; si rientra per una vecchia strada militare, fino al ponte sull'emissario e alla riva davanti all'isolotto. Quasi non c'è acqua da bere lungo il percorso. L'autunno è la stagione più bella, per i colori del bosco.",
+   "fonte": "turismofvg.it/it/outdoor/anello-del-lago-del-predil"
+  },
+  {
+   "chiave": 1000009000082,
+   "titolo": "Monte Lussari dal Sentiero del Pellegrino",
+   "latitudine": 46.50519,
+   "longitudine": 13.539658,
+   "impronta": "_b5375a44",
+   "testo": "Al monte Lussari, con il suo santuario, si può salire a piedi lungo il Sentiero del Pellegrino, da Camporosso. È una salita impegnativa: poco più di cinque chilometri e mezzo, due ore e mezza, con oltre novecento metri di dislivello. Si parte dal parcheggio di via Lussari. Dopo una stradina asfaltata si prende la strada forestale sterrata, che sale in buona parte dentro la foresta millenaria di Tarvisio, costeggiando il rio Lussari; lungo la via si incontrano le cappelle votive della Via Crucis. In cima c'è il borgo del Lussari, meta di pellegrinaggi, da cui si vedono le Alpi Giulie con le pareti del Montasio, dello Jôf Fuart e del Mangart; ci sono diversi punti di ristoro. Si può scendere a piedi oppure con la telecabina: conviene verificare prima che gli impianti siano aperti. Serve una buona scorta d'acqua.",
+   "fonte": "turismofvg.it/it/active/monte-lussari-lungo-il-sentiero-del-pellegrino"
+  },
+  {
+   "chiave": 1000009000083,
+   "titolo": "Val Saisera",
+   "latitudine": 46.4896153,
+   "longitudine": 13.4915792,
+   "impronta": "_ab0755ac",
+   "testo": "In Val Saisera, a Valbruna, il sentiero degli alberi di risonanza attraversa la foresta degli abeti rossi dal legno pregiato, usato dai liutai per costruire gli strumenti musicali. È facile e tutto segnalato, con cartelli che spiegano la risonanza dell'abete e la liuteria. Si parte dall'Hotel Saisera, a 820 metri: cinque chilometri e mezzo, circa due ore e mezza per l'andata; oppure dai Prati Oitzinger, con una variante di meno di tre chilometri, un'ora e venti. In entrambi i casi si arriva al pianoro del Nabois, a 1050 metri, sotto le pareti del Nabois Piccolo, e si torna per la stessa strada. Lungo il percorso si incontrano il parco d'arte Altrememorie e la sorgente Sabuata; nell'ultimo tratto c'è un parco tematico sulla Grande Guerra, con trincee, camminamenti e postazioni. Si può partire anche dalla Saisera Hütte, dove c'è un parcheggio.",
+   "fonte": "turismofvg.it/montagna365/itinerari-trekking/sentiero-degli-alberi-di-risonanza"
+  },
+  {
+   "chiave": 1000009000084,
+   "titolo": "Val Bartolo",
+   "latitudine": 46.510668,
+   "longitudine": 13.547917,
+   "impronta": "_24f4b01",
+   "testo": "La Val Bartolo si risale da Camporosso lungo una strada forestale, senza deviazioni: dieci chilometri tra andata e ritorno, quasi tre ore, con trecento metri di salita. È facile e adatta anche ai passeggini. Si parcheggia vicino al locale La Bettola, in via Sella. Il primo tratto, sterrato, è in ombra; ai lati scorrono diversi corsi d'acqua. Si incontrano un monumento che ricorda i combattimenti del 1813 e vecchie mulattiere, e, dopo un tratto asfaltato, una palestra di roccia sulla sinistra. Si arriva alla prima baita e infine ai prati della valle, punteggiati di baite tradizionali con i tetti spioventi e i balconi fioriti. Si può fare tutto l'anno, a piedi o in bicicletta; l'estate e l'autunno sono le stagioni consigliate. I cani sono ammessi.",
+   "fonte": "turismofvg.it/it/active/val-bartolo"
+  },
+  {
+   "chiave": 1000009000085,
+   "titolo": "Orrido dello Slizza",
+   "latitudine": 46.5054287,
+   "longitudine": 13.5720146,
+   "impronta": "_d12ad941",
+   "testo": "L'Orrido dello Slizza è la gola che il torrente Slizza ha scavato alle porte di Tarvisio. La si visita con un anello di un chilometro e mezzo, circa un'ora, con novanta metri di dislivello: breve, ma con una discesa molto ripida, per cui servono scarpe da montagna. Si parte dal piccolo parcheggio di via Bamberga, vicino alla ciclabile Alpe Adria. In pochi minuti si arriva al monumento al fuciliere austriaco; poi il sentiero scende con tornanti fino al torrente e risale la gola su passerelle costruite a sbalzo sull'acqua. Si passano una galleria scavata a mano e una scala di legno, fino a uno sperone di roccia da cui si vede il vecchio ponte ferroviario di ferro, alto sessantatré metri, oggi pista ciclabile. Si scende in un'ampia grotta, si risale con una scala di ferro e, dopo altre passerelle, si torna su nel bosco tra gradini e tornanti, fino alla ciclabile.",
+   "fonte": "montagnadiviaggi.it/2025/12/orrido-dello-slizza-tarvisio-come-arrivare-sentiero.html; siviaggia.it"
+  },
+  {
+   "chiave": 1000009000086,
+   "titolo": "Fontanone di Goriuda",
+   "latitudine": 46.395278,
+   "longitudine": 13.434846,
+   "impronta": "_34b5e1c3",
+   "testo": "Il Fontanone di Goriuda è una cascata che si raggiunge in pochi minuti da Pian della Sega, dove restano i ruderi di un'infermeria della Grande Guerra. L'anello è brevissimo: seicento metri, un quarto d'ora, con una cinquantina di metri di salita. Si sale dolcemente sulla strada asfaltata fino al bosco di faggi e in una decina di minuti si è alla cascata, con un laghetto limpidissimo alla base. Si può passare dietro il salto d'acqua; poi si scende lungo il torrente, tra piccole cascate, e in cinque minuti si torna alla partenza. Un centinaio di metri sopra la cascata il torrente esce da una grotta, che si visita solo con una guida speleologica. È adatto a famiglie e bambini; i cani vanno tenuti al guinzaglio. D'inverno la cascata può gelare e servono i ramponcini. In autunno il bosco di faggi si colora.",
+   "fonte": "turismofvg.it/it/active/fontanone-di-goriuda"
+  },
+  {
+   "chiave": 1000009000087,
+   "titolo": "Stolvizza e la cascata del Potok",
+   "latitudine": 46.362062,
+   "longitudine": 13.350157,
+   "impronta": "_cfdef776",
+   "testo": "A Stolvizza, in Val Resia, un anello di cinque chilometri e mezzo, un'ora e tre quarti, scende dal paese al torrente e alla cascata del Potok. Si chiama Ta Lipa Pot. Si parte da via Pustigost. Dopo la cascata si attraversa una pineta tipica della Val Resia fino al prato dove sorge la Casa Resiana, un centro didattico sulla natura; si guada un torrente e si passa dalla frazione di Zamlin. Il ritorno risale in un bosco ombroso e finisce su un breve tratto d'asfalto. Ha centocinquanta metri di dislivello ed è di media difficoltà, ma senza passaggi tecnici: basta essere un po' abituati a camminare. È sconsigliato con il maltempo e nelle ore più calde dell'estate. Nelle aree protette i cani vanno tenuti al guinzaglio.",
+   "fonte": "turismofvg.it/it/active/ta-lipa-pot-percorso-breve"
+  },
+  {
+   "chiave": 1000009000088,
+   "titolo": "Lago di Barcis",
+   "latitudine": 46.189437,
+   "longitudine": 12.57774,
+   "impronta": "_91096f87",
+   "testo": "Il giro del lago di Barcis è un anello facile di cinque chilometri e mezzo: due ore, quasi in piano. Si parte da Ponte Antoi, dove ci sono il punto informativo e il centro visite della riserva della Forra del Cellina. Si entra nella galleria della vecchia strada della Valcellina, chiusa alle auto nel 1992 e oggi riservata a chi va a piedi e in bicicletta, e si prosegue sul terrapieno che attraversa il lago artificiale. Una pista ciclopedonale porta al paese di Barcis, che nell'agosto del 1944 fu incendiato dalle truppe tedesche. Oltre il paese una passerella, in località Fontane, porta sulla sponda opposta, dove un tratto del Sentiero degli Alpini offre la vista sulla forra del torrente Caltea. Si attraversano prati e boschi di faggio e si scende alla breve galleria che sbuca sulla diga, da cui si torna alla partenza. È adatto a famiglie, bambini e cani, e ci sono punti di ristoro.",
+   "fonte": "turismofvg.it/it/active/anello-del-lago-di-barcis"
+  },
+  {
+   "chiave": 1000009000089,
+   "titolo": "Sentiero del Dint",
+   "latitudine": 46.189349,
+   "longitudine": 12.577721,
+   "impronta": "_cd4e1954",
+   "testo": "Il Sentiero del Dint, a Barcis, è un anello panoramico sopra la forra del Cellina: poco più di quattro chilometri, un'ora e mezza, con duecento metri di salita; è di media difficoltà. Si parte dal centro visite della riserva della Forra del Cellina, a Ponte Antoi, e si sale seguendo il segnavia 997. Si incontrano tre belvedere: il primo sul lago di Barcis e sulla diga, il secondo sull'ultimo tratto della forra, il terzo, a cui si sale per una scala a chiocciola rossa, con la vista sul lago e sul paese di Andreis. Si scende verso est seguendo i segni bianchi e rossi; una strada asfaltata porta alla Forcella Dint e poi al lago e al parcheggio. Dopo la pioggia le rocce calcaree sono scivolose. Dallo stesso punto parte la vecchia strada della Valcellina, che attraversa tutta la riserva lungo la gola: la scheda del sentiero consiglia di abbinarla.",
+   "fonte": "turismofvg.it/it/active/sentiero-del-dint; turismofvg.it/it/montagna365/riserva-naturale-forra-del-cellina"
+  },
+  {
+   "chiave": 1000009000090,
+   "titolo": "Pozze smeraldine di Tramonti",
+   "latitudine": 46.300953,
+   "longitudine": 12.77693,
+   "impronta": "_b44f8241",
+   "testo": "In Val Tramontina il sentiero delle Pozze smeraldine è un anello facile di quasi sette chilometri: due ore e mezza, con un centinaio di metri di salita. Si parte dall'area picnic Sottrivea, sul greto del Meduna, che si raggiunge da Tramonti di Sopra. Si imbocca la Strada da lis Fornas, il sentiero delle antiche fornaci da calce; si passa da Borgo Titol, da un belvedere sul Meduna e da un bosco, fino ai casolari di Curs, e poi dal borgo e dal mulino di Pradiél. Una pista forestale entra nel Canale di Meduna e arriva alle prime pozze: si formano dietro gli accumuli di ghiaia spostati dalle piene. Dal piazzale si può raggiungere il ponte Rusubet, da cui si vedono una cascata e le pozze. Si rientra dalla strada principale fino a Tramonti di Sopra. Si cammina su asfalto, pista forestale, mulattiera e sentiero. È adatto a famiglie, bambini e cani.",
+   "fonte": "turismofvg.it/it/active/sentiero-delle-pozze-smeraldine"
+  },
+  {
+   "chiave": 1000009000091,
+   "titolo": "Sorgenti del Livenza e del Gorgazzo",
+   "latitudine": 46.022281,
+   "longitudine": 12.47826,
+   "impronta": "_9a15f235",
+   "testo": "A Polcenigo il percorso delle sorgenti è un anello facile di quasi otto chilometri, circa due ore, che tocca le sorgenti attorno al paese. Si parte dal parcheggio vicino al santuario della Santissima Trinità e si raggiunge il capitello della Madonna degli Occhi, costruito sopra una sorgente, e poi le sorgenti del fiume Livenza. Si costeggia il fiume fino al ponte di legno, lasciando sulla destra il Palù di Livenza, il sito delle palafitte preistoriche riconosciuto dall'UNESCO, l'organizzazione delle Nazioni Unite per la cultura. Si sale verso Coltura fino alla sorgente del Gorgazzo, si attraversa il centro storico di Polcenigo e si rientra per il sentiero naturalistico lungo il Gorgazzo, sotto la volta degli alberi, fino ai piedi del colle di San Floriano. Si cammina in gran parte sull'asfalto, con tratti sterrati e di sentiero; tra Coltura e San Michele c'è una salita ripida.",
+   "fonte": "turismofvg.it/it/outdoor/10-mila-passi-di-salute-fvg-polcenigo"
+  },
+  {
+   "chiave": 1000009000092,
+   "titolo": "Magredi di San Quirino",
+   "latitudine": 46.03657,
+   "longitudine": 12.68118,
+   "impronta": "_9921bb2b",
+   "testo": "I Magredi sono una vasta area non abitata, indicata come la più estesa del nord Italia. Li attraversa da nord a sud, in piano, il percorso \"Magredi in cammino\", su strade di campagna già esistenti: parte dal parco Brolo di Villa Cattaneo, nel centro storico di San Quirino, e arriva al parco Parareit, a Cordenons. È lungo quasi trentatré chilometri, quasi otto ore: conviene percorrerne solo una parte, o dividerlo in tappe. A metà strada si trova il biotopo di San Quirino, un piccolo magredo con la vegetazione tipica delle antiche praterie. Il parco Parareit, all'arrivo, sta tra l'area protetta dei Magredi e quella delle risorgive di Vinchiaruzzo. È un percorso facile, adatto a famiglie e cani e percorribile anche dalle persone con disabilità; vicino alla partenza ci sono punti di ristoro.",
+   "fonte": "turismofvg.it/it/outdoor/10-mila-passi-di-salute-fvg-san-quirino-e-cordenons"
+  },
+  {
+   "chiave": 1000009000093,
+   "titolo": "Lungo il Tagliamento a Spilimbergo",
+   "latitudine": 46.11053,
+   "longitudine": 12.90546,
+   "impronta": "_de354be",
+   "testo": "A Spilimbergo un anello di otto chilometri e mezzo, circa due ore, scende dal centro al greto del Tagliamento. Si parte da piazza Duomo e si scende alla chiesetta dell'Ancona; si prosegue lungo il greto del fiume, su tratti sterrati tra la vegetazione spontanea. Si risale la cleva, cioè la salita, di Gaio e si ridiscende a Baseglia; il ritorno passa per via Filanda Vecchia e via della Roggia, accanto alla roggia di Spilimbergo. È facile, con una cinquantina di metri di dislivello: poco meno di metà del percorso è su asfalto, il resto su sterrato. Si può fare a piedi o in bicicletta, anche con passeggini e cani; fa parte dei percorsi \"10 mila passi di salute\".",
+   "fonte": "turismofvg.it/it/outdoor/10-mila-passi-di-salute-fvg-spilimbergo"
+  },
+  {
+   "chiave": 1000009000094,
+   "titolo": "Da Clauzetto a Vito d'Asio",
+   "latitudine": 46.227383,
+   "longitudine": 12.91811,
+   "impronta": "_3cbd7485",
+   "testo": "Tra Clauzetto e Vito d'Asio il percorso di San Martino collega i due paesi: quasi dieci chilometri, circa tre ore, con meno di trecento metri di dislivello; è classificato facile. Si parte dalla chiesa di San Giacomo, a Clauzetto. Dopo cinquecento metri si attraversa una grande pietraia, lasciata da una frana disastrosa nel 1914. A metà strada si incontra la pieve di San Martino; l'ultimo tratto si snoda nel bosco, lungo sentieri delimitati dai caratteristici muri a secco. Brevi salite e discese si alternano a tratti in piano. Si arriva alla chiesa di San Michele Arcangelo, a Vito d'Asio; chi vuole chiudere un anello può rientrare con una variante di sette chilometri e mezzo. È panoramico e adatto a famiglie e cani, tutto l'anno.",
+   "fonte": "turismofvg.it/it/outdoor/10-mila-passi-di-salute-fvg-clauzetto-e-vito-d-asio"
+  },
+  {
+   "chiave": 1000009000095,
+   "titolo": "Piancavallo: forra dell'Artugna",
+   "latitudine": 46.10712,
+   "longitudine": 12.519425,
+   "impronta": "_595dc424",
+   "testo": "A Piancavallo un anello di sette chilometri e mezzo, circa tre ore, porta al guado del Cunath, dove comincia la forra dell'Artugna, tra acqua e rocce. Ha quasi cinquecento metri di dislivello ed è di media difficoltà. Si parte dall'Infopoint, alla rotonda d'ingresso della località, e si segue il sentiero numero 994, detto Sentiero della Memoria e dedicato al comandante partigiano Maso. Si attraversa la dorsale tra Piancavallo e il Cansiglio fino alla casera Sauc, quasi nascosta dalla vegetazione; poi si percorre la strada sterrata chiamata Venezia delle Nevi e si supera la fontana del Tarabin. Dopo circa un quarto d'ora si è al guado. Si rientra per il sentiero numero 990, lungo la valle de la Stua. Lungo il percorso non ci sono punti di ristoro: serve una buona scorta d'acqua.",
+   "fonte": "turismofvg.it/it/active/anello-alla-scoperta-del-guado-del-cunath-e-forra-dell-artugna"
+  },
+  {
+   "chiave": 1000009000096,
+   "titolo": "Diga del Vajont e Casso",
+   "latitudine": 46.268,
+   "longitudine": 12.332,
+   "impronta": "_cd95364b",
+   "testo": "Dalla diga del Vajont un sentiero sale al paese di Casso: si chiama Troi de Moliesa, il sentiero Moliesa. Comincia vicino al parcheggio tra la diga e la palestra di roccia, dove si trova il punto informativo del Parco delle Dolomiti Friulane. La salita è di poco più di cento metri e richiede circa un'ora. Lungo il percorso si ha una visione ravvicinata e completa della diga e della grande frana del Vajont, che nel 1963 segnò la valle. Si entra in un bosco e, nella parte alta, si cammina per un tratto sull'antico Troi de Sant'Antoni, fino alle case di Casso. Verso oriente si vedono la valle di Erto, con ciò che resta del lago, e sullo sfondo le pareti del Col Nudo. Si rientra al punto di partenza scendendo alla strada statale.",
+   "fonte": "parcodolomitifriulane.it (scheda Sentiero Moliesa)"
+  },
+  {
+   "chiave": 1000009000097,
+   "titolo": "Parchi di Pordenone",
+   "latitudine": 45.96939,
+   "longitudine": 12.64354,
+   "impronta": "_63f490f6",
+   "testo": "A Pordenone un lungo anello collega i parchi della città: quasi tredici chilometri, poco più di tre ore, in piano. Si parte dal ponte di Adamo ed Eva e si costeggia il fiume; si attraversano il parco Galvani e il parco del Seminario e si arriva a Torre, con il parco del Castello. Si prosegue per il parco San Valentino e il parco dell'Immacolata, e lungo il tragitto si incontra il lago della Burida, prima di chiudere l'anello al ponte. È adatto a famiglie, passeggini e cani, e lungo il percorso ci sono punti di sosta e di ristoro. Si può naturalmente farne solo una parte. Fa parte dei percorsi \"10 mila passi di salute\".",
+   "fonte": "turismofvg.it/it/outdoor/10-mila-passi-di-salute-fvg-pordenone"
+  }
+ ]
+}
