@@ -1,4 +1,4 @@
-# Ogni giorno prepara qualche nuovo racconto, finché la quota gratuita lo permette.
+# Ogni giorno prepara qualche nuovo racconto, entro il tetto di spesa scritto più sotto.
 # Si può anche avviare a mano dalla scheda "Actions" del deposito.
 name: Nuovi racconti
 
@@ -25,6 +25,8 @@ jobs:
       - name: Prepara i racconti
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          # Chiave a pagamento con credito prepagato: il programma si ferma da solo a questa cifra.
+          TETTO_DOLLARI: "18"
         run: python3 strumenti/genera.py
       - name: Pubblica i nuovi racconti
         run: |
