@@ -290,7 +290,7 @@ def gemini(modello, corpo):
                           {"Content-Type": "application/json; charset=utf-8", "x-goog-api-key": chiave})
         return json.loads(risposta)
     except urllib.error.HTTPError as errore:
-        dettaglio = errore.read().decode("utf-8", "replace")[:300]
+        dettaglio = " ".join(errore.read().decode("utf-8", "replace").split())[:900]
         if errore.code == 402:
             raise QuotaFinita("il credito prepagato è finito")
         if errore.code in (400, 401, 403):
@@ -332,6 +332,16 @@ def scrivi_testo(istruzioni, richiesta):
 
 
 def voce_gemini(testo):
+    """Fa leggere il testo a Gemini. Se tutti i modelli rispondono "quota finita", può essere solo
+    il limite al minuto: aspetta un po' e riprova una volta prima di arrendersi."""
+    try:
+        return una_voce_gemini(testo)
+    except QuotaFinita:
+        time.sleep(70)
+        return una_voce_gemini(testo)
+
+
+def una_voce_gemini(testo):
     """Fa leggere il testo a Gemini e restituisce l'audio non compresso (formato WAV)."""
     ultimo = None
     solo_quota = True
