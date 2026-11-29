@@ -39,6 +39,10 @@ MINUTI_MASSIMI = int(os.environ.get("MINUTI", "40"))
 # così il conto del programma è sempre un po' più pessimista di quello vero.
 TETTO_DOLLARI = float(os.environ.get("TETTO_DOLLARI", "0") or 0)
 PREZZO_VOCE = float(os.environ.get("PREZZO_VOCE", "20") or 20)
+# Zona da fare per prima: centri scritti come "latitudine,longitudine" separati da punto e virgola,
+# e il raggio in chilometri attorno a ciascuno. Lì si fanno tutte e tre le puntate prima di passare al resto.
+PRIMA_QUI = [tuple(float(n) for n in c.split(",")) for c in os.environ.get("PRIMA_QUI", "").split(";") if c.strip()]
+RAGGIO_KM = float(os.environ.get("RAGGIO_KM", "10") or 10)
 COSTO_TESTO = 0.003  # stima larga, in dollari, del testo di un racconto
 
 GEMINI = "https://generativelanguage.googleapis.com/v1beta/models/"
@@ -47,7 +51,7 @@ MODELLI_TESTO = ["gemini-3.1-flash-lite", "gemini-3.5-flash-lite", "gemini-3.5-f
 MODELLI_VOCE = [("gemini-3.8-flash-lite-tts", True), ("gemini-3.1-flash-tts-preview", False)]
 STILE_VOCE = ("Warm, natural Italian storyteller for a travel audio guide. "
               "Calm, unhurried pace. Clear pronunciation of Italian place names.")
-SECONDI_TRA_VOCI = 21  # la quota gratuita concede circa tre letture al minuto
+SECONDI_TRA_VOCI = int(os.environ.get("SECONDI_TRA_VOCI", "21"))  # la quota gratuita concede circa tre letture al minuto
 
 # Le parole che le voci leggono male, con la grafia che le fa pronunciare bene.
 PRONUNCE = [("Marina Julia", "Marina Iulia")]
@@ -431,6 +435,15 @@ def registra(chiave, puntata, testo):
     return nome, secondi
 
 
+def nella_zona(luogo):
+    for lat, lon in PRIMA_QUI:
+        dy = (luogo["latitudine"] - lat) * 111.2
+        dx = (luogo["longitudine"] - lon) * 111.2 * math.cos(math.radians(lat))
+        if math.hypot(dx, dy) <= RAGGIO_KM:
+            return True
+    return False
+
+
 def costo(secondi):
     return secondi * 25 / 1_000_000 * PREZZO_VOCE + COSTO_TESTO
 
@@ -453,14 +466,21 @@ def main():
         print("Tetto di spesa: %.2f dollari. Spesi finora, secondo il mio conto: %.2f."
               % (TETTO_DOLLARI, spesa["dollari"]))
 
+    # L'ordine del lavoro: prima la zona scelta (se c'è), con tutte le sue puntate; poi il resto.
+    zona = [l for l in coda if nella_zona(l)]
+    resto = [l for l in coda if not nella_zona(l)]
+    if zona:
+        print("Zona da fare per prima: %d luoghi." % len(zona))
+    giro = [(p, l) for gruppo in (zona, resto) for p in (1, 2, 3) for l in gruppo]
+
     inizio = time.time()
     fatti = 0
     ultima_voce = 0.0
     errori_di_fila = 0
     try:
         # Prima il racconto di tutti i luoghi, dal più letto; poi le seconde e le terze puntate.
-        for puntata in (1, 2, 3):
-            for luogo in coda:
+        for puntata, luogo in giro:
+            if True:
                 chiave = luogo["chiave"]
                 if (chiave, puntata) in presenti or "%d_%d" % (chiave, puntata) in senza:
                     continue

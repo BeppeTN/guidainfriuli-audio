@@ -27,6 +27,11 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           # Chiave a pagamento con credito prepagato: il programma si ferma da solo a questa cifra.
           TETTO_DOLLARI: "18"
+          # Zona da fare per prima: Cervignano, Palmanova, Udine (10 chilometri attorno a ciascuna).
+          PRIMA_QUI: "45.823,13.335;45.905,13.310;46.063,13.235"
+          RAGGIO_KM: "10"
+          # Con la chiave a pagamento si possono chiedere più voci al minuto.
+          SECONDI_TRA_VOCI: "8"
         run: python3 strumenti/genera.py
       - name: Pubblica i nuovi racconti
         run: |
