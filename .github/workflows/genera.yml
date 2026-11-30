@@ -38,6 +38,8 @@ jobs:
           # Per ora solo la zona, e solo prime e seconde puntate (le terze e il resto della regione dopo).
           SOLO_ZONA: "1"
           PUNTATE: "1,2"
+          # Solo il modello vocale principale: quello di riserva legge peggio.
+          SOLO_VOCE_PRINCIPALE: "1"
           # Con la chiave a pagamento si possono chiedere più voci al minuto.
           SECONDI_TRA_VOCI: "8"
           MASSIMO: ${{ inputs.massimo || '220' }}
@@ -49,7 +51,7 @@ jobs:
         run: |
           git config user.name "Guida in Friuli (automatico)"
           git config user.email "actions@users.noreply.github.com"
-          git add indice.json audio annunci testi coda
+          git add -A indice.json audio annunci testi coda
           git diff --cached --quiet || git commit -m "Nuovi racconti del $(date +%F)"
           git pull --rebase --autostash
           git push

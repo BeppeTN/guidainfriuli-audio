@@ -53,6 +53,9 @@ GEMINI = "https://generativelanguage.googleapis.com/v1beta/models/"
 MODELLI_TESTO = ["gemini-3.1-flash-lite", "gemini-3.5-flash-lite", "gemini-3.5-flash"]
 # (nome, formato nuovo della richiesta)
 MODELLI_VOCE = [("gemini-3.8-flash-lite-tts", True), ("gemini-3.1-flash-tts-preview", False)]
+# Il modello di riserva legge peggio: con "1" si usa solo il principale (100 letture al giorno).
+if os.environ.get("SOLO_VOCE_PRINCIPALE", "") == "1":
+    MODELLI_VOCE = MODELLI_VOCE[:1]
 STILE_VOCE = ("Warm, natural Italian storyteller for a travel audio guide. "
               "Calm, unhurried pace. Clear pronunciation of Italian place names.")
 SECONDI_TRA_VOCI = int(os.environ.get("SECONDI_TRA_VOCI", "21"))  # la quota gratuita concede circa tre letture al minuto
@@ -561,6 +564,32 @@ def lavori(coda, indice, senza):
             })
         yield {"nome": "escursione: " + p["titolo"], "testo": testo, "file": base + ".ogg",
                "cartella": "audio", "fatto": fatto}
+
+    # 2 bis. I racconti da rifare (coda/rifare.json): il testo c'è già, cambia solo la voce.
+    rifare = leggi_json("coda/rifare.json", {})
+    for voce in list(indice["racconti"]):
+        if voce["file"] not in rifare.get("file", []):
+            continue
+        testo_gia = leggi_testo(voce["chiave"], voce["puntata"])
+        if not testo_gia:
+            continue
+
+        # Il file rifatto prende un nome nuovo: così i telefoni che avevano già scaricato
+        # quello vecchio capiscono che devono prendere questo.
+        vecchio = voce["file"]
+        nuovo = vecchio.replace(".ogg", "_b.ogg")
+
+        def fatto(nome, secondi, voce=voce, vecchio=vecchio):
+            voce["file"] = nome
+            voce["secondi"] = secondi
+            rifare["file"].remove(vecchio)
+            scrivi_json("coda/rifare.json", rifare)
+            try:
+                os.unlink(percorso("audio", vecchio))
+            except OSError:
+                pass
+        yield {"nome": "da rifare: %s, puntata %d" % (voce["titolo"], voce["puntata"]),
+               "testo": (lambda t=testo_gia: t), "file": nuovo, "cartella": "audio", "fatto": fatto}
 
     # 3. I luoghi di storia: prima la zona scelta (se c'è), poi il resto; prima tutte le prime
     #    puntate di un gruppo, poi le seconde, poi le terze.
