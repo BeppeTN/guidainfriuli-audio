@@ -6,6 +6,9 @@ on:
   schedule:
     # Poco dopo le 9 di mattina in Italia, quando Google azzera i limiti giornalieri.
     - cron: "17 8 * * *"
+    # Un secondo avvio di scorta: GitHub a volte salta quello programmato. Se il primo ha già
+    # fatto tutto, questo trova la quota del giorno finita e si ferma subito.
+    - cron: "47 11 * * *"
   workflow_dispatch:
     inputs:
       massimo:
