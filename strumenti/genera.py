@@ -379,6 +379,10 @@ def voce_gemini(testo):
         return una_voce_gemini(testo)
 
 
+# Quale modello vocale ha letto l'ultimo testo: finisce nell'indice, per poterli confrontare.
+ULTIMO_MODELLO = [""]
+
+
 def una_voce_gemini(testo):
     """Fa leggere il testo a Gemini e restituisce l'audio non compresso (formato WAV)."""
     ultimo = None
@@ -399,6 +403,7 @@ def una_voce_gemini(testo):
                 dati = (p.get("inlineData") or {}).get("data")
                 if dati:
                     audio = base64.b64decode(dati)
+                    ULTIMO_MODELLO[0] = modello
                     if audio[:4] == b"RIFF":
                         return audio
                     intestazione = struct.pack("<4sI4s4sIHHIIHH4sI", b"RIFF", 36 + len(audio), b"WAVE", b"fmt ",
@@ -646,6 +651,9 @@ def main():
                 continue
             errori_di_fila = 0
             lavoro["fatto"](nome, secondi)
+            for voce in indice["racconti"]:
+                if voce["file"] == nome and ULTIMO_MODELLO[0]:
+                    voce["modello"] = ULTIMO_MODELLO[0]
             fatti += 1
             if TETTO_DOLLARI > 0:
                 spesa["dollari"] = round(spesa["dollari"] + costo(secondi), 4)
