@@ -9,6 +9,11 @@ on:
     # Un secondo avvio di scorta: GitHub a volte salta quello programmato. Se il primo ha già
     # fatto tutto, questo trova la quota del giorno finita e si ferma subito.
     - cron: "47 11 * * *"
+    # Altri avvii nel corso della giornata: non è chiaro a che ora Google rinnovi davvero la quota
+    # delle voci, quindi si riprova più volte. Se la quota è finita, il giro si ferma subito.
+    - cron: "37 15 * * *"
+    - cron: "37 20 * * *"
+    - cron: "7 2 * * *"
   workflow_dispatch:
     inputs:
       massimo:
