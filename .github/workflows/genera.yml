@@ -39,7 +39,7 @@ jobs:
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           # Chiave a pagamento con credito prepagato: il programma si ferma da solo a questa cifra.
-          TETTO_DOLLARI: "18"
+          TETTO_DOLLARI: "21"
           # Zona da fare per prima: Cervignano e Palmanova (10 chilometri attorno a ciascuna).
           # Udine è stata tolta il primo dicembre: prima si completa questa zona.
           PRIMA_QUI: "45.823,13.335;45.905,13.310"
@@ -53,8 +53,9 @@ jobs:
           SECONDI_TRA_VOCI: "8"
           MASSIMO: ${{ inputs.massimo || '220' }}
           MINUTI: "150"
-          # Prezzo tarato sulla spesa vera vista il 29 novembre, tenuto un po' più alto.
-          PREZZO_VOCE: "14"
+          # Prezzo tarato sulla spesa vera del primo dicembre (solo modello principale):
+          # 1,77 euro per 73 racconti, cioè circa 12 dollari per milione di gettoni audio.
+          PREZZO_VOCE: "12"
         run: python3 strumenti/genera.py
       - name: Pubblica i nuovi racconti
         run: |
