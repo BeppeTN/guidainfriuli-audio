@@ -10,9 +10,22 @@
    "longitudine": 13.366667,
    "categoria": "STORIA",
    "puntata": 1,
-   "file": "27482_1.ogg",
-   "secondi": 86,
-   "fonte": "https://it.wikipedia.org/?curid=27482"
+   "file": "27482_1_b.ogg",
+   "secondi": 87,
+   "fonte": "https://it.wikipedia.org/?curid=27482",
+   "modello": "gemini-3.8-flash-lite-tts"
+  },
+  {
+   "chiave": 34632,
+   "titolo": "Aiello del Friuli",
+   "latitudine": 45.866667,
+   "longitudine": 13.366667,
+   "categoria": "STORIA",
+   "puntata": 1,
+   "file": "34632_1.ogg",
+   "secondi": 87,
+   "fonte": "https://it.wikipedia.org/?curid=34632",
+   "modello": "gemini-3.8-flash-lite-tts"
   },
   {
    "chiave": 35399,
@@ -46,6 +59,30 @@
    "file": "35414_1.ogg",
    "secondi": 90,
    "fonte": "https://it.wikipedia.org/?curid=35414"
+  },
+  {
+   "chiave": 35417,
+   "titolo": "Campolongo al Torre",
+   "latitudine": 45.866667,
+   "longitudine": 13.383333,
+   "categoria": "STORIA",
+   "puntata": 1,
+   "file": "35417_1.ogg",
+   "secondi": 88,
+   "fonte": "https://it.wikipedia.org/?curid=35417",
+   "modello": "gemini-3.8-flash-lite-tts"
+  },
+  {
+   "chiave": 35433,
+   "titolo": "Cervignano del Friuli",
+   "latitudine": 45.823056,
+   "longitudine": 13.335,
+   "categoria": "STORIA",
+   "puntata": 1,
+   "file": "35433_1.ogg",
+   "secondi": 92,
+   "fonte": "https://it.wikipedia.org/?curid=35433",
+   "modello": "gemini-3.8-flash-lite-tts"
   },
   {
    "chiave": 35436,
@@ -252,9 +289,10 @@
    "longitudine": 13.4,
    "categoria": "STORIA",
    "puntata": 1,
-   "file": "36997_1.ogg",
-   "secondi": 94,
-   "fonte": "https://it.wikipedia.org/?curid=36997"
+   "file": "36997_1_b.ogg",
+   "secondi": 89,
+   "fonte": "https://it.wikipedia.org/?curid=36997",
+   "modello": "gemini-3.8-flash-lite-tts"
   },
   {
    "chiave": 36998,
@@ -301,6 +339,18 @@
    "fonte": "https://it.wikipedia.org/?curid=73417"
   },
   {
+   "chiave": 109466,
+   "titolo": "Scodovacca",
+   "latitudine": 45.821667,
+   "longitudine": 13.365278,
+   "categoria": "STORIA",
+   "puntata": 1,
+   "file": "109466_1.ogg",
+   "secondi": 91,
+   "fonte": "https://it.wikipedia.org/?curid=109466",
+   "modello": "gemini-3.8-flash-lite-tts"
+  },
+  {
    "chiave": 225071,
    "titolo": "Cargnacco",
    "latitudine": 46.004,
@@ -310,6 +360,30 @@
    "file": "225071_1.ogg",
    "secondi": 82,
    "fonte": "https://it.wikipedia.org/?curid=225071"
+  },
+  {
+   "chiave": 274945,
+   "titolo": "Fiumicello",
+   "latitudine": 45.79202,
+   "longitudine": 13.40964,
+   "categoria": "STORIA",
+   "puntata": 1,
+   "file": "274945_1.ogg",
+   "secondi": 84,
+   "fonte": "https://it.wikipedia.org/?curid=274945",
+   "modello": "gemini-3.8-flash-lite-tts"
+  },
+  {
+   "chiave": 275994,
+   "titolo": "Palmanova",
+   "latitudine": 45.9,
+   "longitudine": 13.316944,
+   "categoria": "STORIA",
+   "puntata": 1,
+   "file": "275994_1.ogg",
+   "secondi": 96,
+   "fonte": "https://it.wikipedia.org/?curid=275994",
+   "modello": "gemini-3.8-flash-lite-tts"
   },
   {
    "chiave": 289584,
@@ -343,6 +417,18 @@
    "file": "339068_1.ogg",
    "secondi": 91,
    "fonte": "https://it.wikipedia.org/?curid=339068"
+  },
+  {
+   "chiave": 365499,
+   "titolo": "Torviscosa",
+   "latitudine": 45.816667,
+   "longitudine": 13.283333,
+   "categoria": "STORIA",
+   "puntata": 1,
+   "file": "365499_1.ogg",
+   "secondi": 91,
+   "fonte": "https://it.wikipedia.org/?curid=365499",
+   "modello": "gemini-3.8-flash-lite-tts"
   },
   {
    "chiave": 402195,
@@ -387,6 +473,18 @@
    "file": "589711_1.ogg",
    "secondi": 91,
    "fonte": "https://it.wikipedia.org/?curid=589711"
+  },
+  {
+   "chiave": 602714,
+   "titolo": "Villa De Obizzi Lanzone",
+   "latitudine": 45.807242,
+   "longitudine": 13.348206,
+   "categoria": "STORIA",
+   "puntata": 1,
+   "file": "602714_1.ogg",
+   "secondi": 87,
+   "fonte": "https://it.wikipedia.org/?curid=602714",
+   "modello": "gemini-3.8-flash-lite-tts"
   },
   {
    "chiave": 653245,
@@ -450,9 +548,10 @@
    "longitudine": 13.4287543,
    "categoria": "STORIA",
    "puntata": 1,
-   "file": "963421_1.ogg",
-   "secondi": 85,
-   "fonte": "https://it.wikipedia.org/?curid=963421"
+   "file": "963421_1_b.ogg",
+   "secondi": 89,
+   "fonte": "https://it.wikipedia.org/?curid=963421",
+   "modello": "gemini-3.8-flash-lite-tts"
   },
   {
    "chiave": 1036494,
@@ -483,9 +582,10 @@
    "longitudine": 13.370833,
    "categoria": "STORIA",
    "puntata": 1,
-   "file": "1247468_1.ogg",
-   "secondi": 89,
-   "fonte": "https://it.wikipedia.org/?curid=1247468"
+   "file": "1247468_1_b.ogg",
+   "secondi": 88,
+   "fonte": "https://it.wikipedia.org/?curid=1247468",
+   "modello": "gemini-3.8-flash-lite-tts"
   },
   {
    "chiave": 1255686,
@@ -598,6 +698,18 @@
    "fonte": "https://it.wikipedia.org/?curid=1873863"
   },
   {
+   "chiave": 1879844,
+   "titolo": "Stazione di Cervignano-Aquileia-Grado",
+   "latitudine": 45.8238,
+   "longitudine": 13.3428,
+   "categoria": "STORIA",
+   "puntata": 1,
+   "file": "1879844_1.ogg",
+   "secondi": 80,
+   "fonte": "https://it.wikipedia.org/?curid=1879844",
+   "modello": "gemini-3.8-flash-lite-tts"
+  },
+  {
    "chiave": 1891950,
    "titolo": "Orgnano (Basiliano)",
    "latitudine": 46.00726,
@@ -615,9 +727,10 @@
    "longitudine": 13.444319,
    "categoria": "STORIA",
    "puntata": 1,
-   "file": "2055473_1.ogg",
-   "secondi": 88,
-   "fonte": "https://it.wikipedia.org/?curid=2055473"
+   "file": "2055473_1_b.ogg",
+   "secondi": 87,
+   "fonte": "https://it.wikipedia.org/?curid=2055473",
+   "modello": "gemini-3.8-flash-lite-tts"
   },
   {
    "chiave": 2059816,
@@ -681,9 +794,10 @@
    "longitudine": 13.333333,
    "categoria": "STORIA",
    "puntata": 1,
-   "file": "2435029_1.ogg",
-   "secondi": 84,
-   "fonte": "https://it.wikipedia.org/?curid=2435029"
+   "file": "2435029_1_b.ogg",
+   "secondi": 79,
+   "fonte": "https://it.wikipedia.org/?curid=2435029",
+   "modello": "gemini-3.8-flash-lite-tts"
   },
   {
    "chiave": 2499758,
@@ -835,9 +949,10 @@
    "longitudine": 13.2235,
    "categoria": "STORIA",
    "puntata": 1,
-   "file": "2631061_1.ogg",
-   "secondi": 86,
-   "fonte": "https://it.wikipedia.org/?curid=2631061"
+   "file": "2631061_1_b.ogg",
+   "secondi": 85,
+   "fonte": "https://it.wikipedia.org/?curid=2631061",
+   "modello": "gemini-3.8-flash-lite-tts"
   },
   {
    "chiave": 2649200,
@@ -884,6 +999,18 @@
    "fonte": "https://it.wikipedia.org/?curid=2840276"
   },
   {
+   "chiave": 3191010,
+   "titolo": "Circo romano di Aquileia",
+   "latitudine": 45.775007,
+   "longitudine": 13.361778,
+   "categoria": "STORIA",
+   "puntata": 1,
+   "file": "3191010_1.ogg",
+   "secondi": 81,
+   "fonte": "https://it.wikipedia.org/?curid=3191010",
+   "modello": "gemini-3.8-flash-lite-tts"
+  },
+  {
    "chiave": 3406409,
    "titolo": "San Gottardo (Udine)",
    "latitudine": 46.076111,
@@ -912,9 +1039,22 @@
    "longitudine": 13.366509,
    "categoria": "STORIA",
    "puntata": 1,
-   "file": "3559592_1.ogg",
-   "secondi": 91,
-   "fonte": "https://it.wikipedia.org/?curid=3559592"
+   "file": "3559592_1_b.ogg",
+   "secondi": 93,
+   "fonte": "https://it.wikipedia.org/?curid=3559592",
+   "modello": "gemini-3.8-flash-lite-tts"
+  },
+  {
+   "chiave": 3615654,
+   "titolo": "Foro romano di Aquileia",
+   "latitudine": 45.77352,
+   "longitudine": 13.36631,
+   "categoria": "STORIA",
+   "puntata": 1,
+   "file": "3615654_1.ogg",
+   "secondi": 98,
+   "fonte": "https://it.wikipedia.org/?curid=3615654",
+   "modello": "gemini-3.8-flash-lite-tts"
   },
   {
    "chiave": 3636643,
@@ -926,6 +1066,18 @@
    "file": "3636643_1.ogg",
    "secondi": 83,
    "fonte": "https://it.wikipedia.org/?curid=3636643"
+  },
+  {
+   "chiave": 3857345,
+   "titolo": "Campo di concentramento di Gonars",
+   "latitudine": 45.896556,
+   "longitudine": 13.237528,
+   "categoria": "STORIA",
+   "puntata": 1,
+   "file": "3857345_1.ogg",
+   "secondi": 98,
+   "fonte": "https://it.wikipedia.org/?curid=3857345",
+   "modello": "gemini-3.8-flash-lite-tts"
   },
   {
    "chiave": 3893590,
@@ -1099,9 +1251,10 @@
    "longitudine": 13.400786,
    "categoria": "STORIA",
    "puntata": 1,
-   "file": "4672393_1.ogg",
-   "secondi": 96,
-   "fonte": "https://it.wikipedia.org/?curid=4672393"
+   "file": "4672393_1_b.ogg",
+   "secondi": 94,
+   "fonte": "https://it.wikipedia.org/?curid=4672393",
+   "modello": "gemini-3.8-flash-lite-tts"
   },
   {
    "chiave": 4763412,
@@ -1143,9 +1296,10 @@
    "longitudine": 13.37778,
    "categoria": "STORIA",
    "puntata": 1,
-   "file": "5108294_1.ogg",
-   "secondi": 79,
-   "fonte": "https://it.wikipedia.org/?curid=5108294"
+   "file": "5108294_1_b.ogg",
+   "secondi": 80,
+   "fonte": "https://it.wikipedia.org/?curid=5108294",
+   "modello": "gemini-3.8-flash-lite-tts"
   },
   {
    "chiave": 5235702,
@@ -1352,9 +1506,22 @@
    "longitudine": 13.388889,
    "categoria": "STORIA",
    "puntata": 1,
-   "file": "7029188_1.ogg",
-   "secondi": 80,
-   "fonte": "https://it.wikipedia.org/?curid=7029188"
+   "file": "7029188_1_b.ogg",
+   "secondi": 83,
+   "fonte": "https://it.wikipedia.org/?curid=7029188",
+   "modello": "gemini-3.8-flash-lite-tts"
+  },
+  {
+   "chiave": 7037668,
+   "titolo": "Chiesa di Santa Margherita (Manzinello)",
+   "latitudine": 45.983783,
+   "longitudine": 13.3445,
+   "categoria": "STORIA",
+   "puntata": 1,
+   "file": "7037668_1.ogg",
+   "secondi": 94,
+   "fonte": "https://it.wikipedia.org/?curid=7037668",
+   "modello": "gemini-3.8-flash-lite-tts"
   },
   {
    "chiave": 7045253,
@@ -1368,15 +1535,28 @@
    "fonte": "https://it.wikipedia.org/?curid=7045253"
   },
   {
+   "chiave": 7526752,
+   "titolo": "Chiesa di Santa Maria Maggiore (Visco)",
+   "latitudine": 45.890522,
+   "longitudine": 13.348423,
+   "categoria": "STORIA",
+   "puntata": 1,
+   "file": "7526752_1.ogg",
+   "secondi": 82,
+   "fonte": "https://it.wikipedia.org/?curid=7526752",
+   "modello": "gemini-3.8-flash-lite-tts"
+  },
+  {
    "chiave": 7552176,
    "titolo": "Sottoselva",
    "latitudine": 45.91134,
    "longitudine": 13.32416,
    "categoria": "STORIA",
    "puntata": 1,
-   "file": "7552176_1.ogg",
+   "file": "7552176_1_b.ogg",
    "secondi": 79,
-   "fonte": "https://it.wikipedia.org/?curid=7552176"
+   "fonte": "https://it.wikipedia.org/?curid=7552176",
+   "modello": "gemini-3.8-flash-lite-tts"
   },
   {
    "chiave": 7566453,
@@ -1385,9 +1565,10 @@
    "longitudine": 13.437306,
    "categoria": "STORIA",
    "puntata": 1,
-   "file": "7566453_1.ogg",
+   "file": "7566453_1_b.ogg",
    "secondi": 72,
-   "fonte": "https://it.wikipedia.org/?curid=7566453"
+   "fonte": "https://it.wikipedia.org/?curid=7566453",
+   "modello": "gemini-3.8-flash-lite-tts"
   },
   {
    "chiave": 7573487,
@@ -1407,9 +1588,22 @@
    "longitudine": 13.383457,
    "categoria": "STORIA",
    "puntata": 1,
-   "file": "7583790_1.ogg",
+   "file": "7583790_1_b.ogg",
    "secondi": 92,
-   "fonte": "https://it.wikipedia.org/?curid=7583790"
+   "fonte": "https://it.wikipedia.org/?curid=7583790",
+   "modello": "gemini-3.8-flash-lite-tts"
+  },
+  {
+   "chiave": 7584124,
+   "titolo": "Chiesa di San Michele Arcangelo (Chiopris-Viscone)",
+   "latitudine": 45.924804,
+   "longitudine": 13.401603,
+   "categoria": "STORIA",
+   "puntata": 1,
+   "file": "7584124_1.ogg",
+   "secondi": 90,
+   "fonte": "https://it.wikipedia.org/?curid=7584124",
+   "modello": "gemini-3.8-flash-lite-tts"
   },
   {
    "chiave": 7592577,
@@ -1418,9 +1612,22 @@
    "longitudine": 13.295183,
    "categoria": "STORIA",
    "puntata": 1,
-   "file": "7592577_1.ogg",
-   "secondi": 85,
-   "fonte": "https://it.wikipedia.org/?curid=7592577"
+   "file": "7592577_1_b.ogg",
+   "secondi": 86,
+   "fonte": "https://it.wikipedia.org/?curid=7592577",
+   "modello": "gemini-3.8-flash-lite-tts"
+  },
+  {
+   "chiave": 7597168,
+   "titolo": "Chiesa di San Michele Arcangelo (Mereto di Capitolo)",
+   "latitudine": 45.922273,
+   "longitudine": 13.29523,
+   "categoria": "STORIA",
+   "puntata": 1,
+   "file": "7597168_1.ogg",
+   "secondi": 84,
+   "fonte": "https://it.wikipedia.org/?curid=7597168",
+   "modello": "gemini-3.8-flash-lite-tts"
   },
   {
    "chiave": 7611086,
@@ -1429,9 +1636,22 @@
    "longitudine": 13.284056,
    "categoria": "STORIA",
    "puntata": 1,
-   "file": "7611086_1.ogg",
-   "secondi": 91,
-   "fonte": "https://it.wikipedia.org/?curid=7611086"
+   "file": "7611086_1_b.ogg",
+   "secondi": 89,
+   "fonte": "https://it.wikipedia.org/?curid=7611086",
+   "modello": "gemini-3.8-flash-lite-tts"
+  },
+  {
+   "chiave": 7621862,
+   "titolo": "Duomo di Cervignano del Friuli",
+   "latitudine": 45.821944,
+   "longitudine": 13.336917,
+   "categoria": "STORIA",
+   "puntata": 1,
+   "file": "7621862_1.ogg",
+   "secondi": 86,
+   "fonte": "https://it.wikipedia.org/?curid=7621862",
+   "modello": "gemini-3.8-flash-lite-tts"
   },
   {
    "chiave": 7629658,
@@ -1440,9 +1660,10 @@
    "longitudine": 13.339139,
    "categoria": "STORIA",
    "puntata": 1,
-   "file": "7629658_1.ogg",
-   "secondi": 86,
-   "fonte": "https://it.wikipedia.org/?curid=7629658"
+   "file": "7629658_1_b.ogg",
+   "secondi": 91,
+   "fonte": "https://it.wikipedia.org/?curid=7629658",
+   "modello": "gemini-3.8-flash-lite-tts"
   },
   {
    "chiave": 7630617,
@@ -1451,9 +1672,10 @@
    "longitudine": 13.36307,
    "categoria": "STORIA",
    "puntata": 1,
-   "file": "7630617_1.ogg",
-   "secondi": 88,
-   "fonte": "https://it.wikipedia.org/?curid=7630617"
+   "file": "7630617_1_b.ogg",
+   "secondi": 87,
+   "fonte": "https://it.wikipedia.org/?curid=7630617",
+   "modello": "gemini-3.8-flash-lite-tts"
   },
   {
    "chiave": 7631221,
@@ -1462,9 +1684,22 @@
    "longitudine": 13.401611,
    "categoria": "STORIA",
    "puntata": 1,
-   "file": "7631221_1.ogg",
-   "secondi": 84,
-   "fonte": "https://it.wikipedia.org/?curid=7631221"
+   "file": "7631221_1_b.ogg",
+   "secondi": 81,
+   "fonte": "https://it.wikipedia.org/?curid=7631221",
+   "modello": "gemini-3.8-flash-lite-tts"
+  },
+  {
+   "chiave": 7631486,
+   "titolo": "Chiesa di San Giorgio Martire (Campolongo Tapogliano)",
+   "latitudine": 45.863974,
+   "longitudine": 13.395205,
+   "categoria": "STORIA",
+   "puntata": 1,
+   "file": "7631486_1.ogg",
+   "secondi": 90,
+   "fonte": "https://it.wikipedia.org/?curid=7631486",
+   "modello": "gemini-3.8-flash-lite-tts"
   },
   {
    "chiave": 7637178,
@@ -1473,9 +1708,34 @@
    "longitudine": 13.394533,
    "categoria": "STORIA",
    "puntata": 1,
-   "file": "7637178_1.ogg",
-   "secondi": 96,
-   "fonte": "https://it.wikipedia.org/?curid=7637178"
+   "file": "7637178_1_b.ogg",
+   "secondi": 85,
+   "fonte": "https://it.wikipedia.org/?curid=7637178",
+   "modello": "gemini-3.8-flash-lite-tts"
+  },
+  {
+   "chiave": 7639428,
+   "titolo": "Chiesa di Sant'Agnese (Aiello del Friuli)",
+   "latitudine": 45.875755,
+   "longitudine": 13.345564,
+   "categoria": "STORIA",
+   "puntata": 1,
+   "file": "7639428_1.ogg",
+   "secondi": 95,
+   "fonte": "https://it.wikipedia.org/?curid=7639428",
+   "modello": "gemini-3.8-flash-lite-tts"
+  },
+  {
+   "chiave": 7644741,
+   "titolo": "Chiesa di San Giusto Martire (Bicinicco)",
+   "latitudine": 45.915427,
+   "longitudine": 13.261751,
+   "categoria": "STORIA",
+   "puntata": 1,
+   "file": "7644741_1.ogg",
+   "secondi": 84,
+   "fonte": "https://it.wikipedia.org/?curid=7644741",
+   "modello": "gemini-3.8-flash-lite-tts"
   },
   {
    "chiave": 7644934,
@@ -1528,9 +1788,10 @@
    "longitudine": 13.32603,
    "categoria": "STORIA",
    "puntata": 1,
-   "file": "7653298_1.ogg",
-   "secondi": 86,
-   "fonte": "https://it.wikipedia.org/?curid=7653298"
+   "file": "7653298_1_b.ogg",
+   "secondi": 84,
+   "fonte": "https://it.wikipedia.org/?curid=7653298",
+   "modello": "gemini-3.8-flash-lite-tts"
   },
   {
    "chiave": 7655517,
@@ -1583,9 +1844,10 @@
    "longitudine": 13.384064,
    "categoria": "STORIA",
    "puntata": 1,
-   "file": "7672878_1.ogg",
-   "secondi": 88,
-   "fonte": "https://it.wikipedia.org/?curid=7672878"
+   "file": "7672878_1_b.ogg",
+   "secondi": 85,
+   "fonte": "https://it.wikipedia.org/?curid=7672878",
+   "modello": "gemini-3.8-flash-lite-tts"
   },
   {
    "chiave": 7672886,
@@ -1616,9 +1878,22 @@
    "longitudine": 13.401295,
    "categoria": "STORIA",
    "puntata": 1,
-   "file": "7683481_1.ogg",
-   "secondi": 84,
-   "fonte": "https://it.wikipedia.org/?curid=7683481"
+   "file": "7683481_1_b.ogg",
+   "secondi": 81,
+   "fonte": "https://it.wikipedia.org/?curid=7683481",
+   "modello": "gemini-3.8-flash-lite-tts"
+  },
+  {
+   "chiave": 7687003,
+   "titolo": "Chiesa di San Marco Evangelista (Scodovacca, Cervignano del Friuli)",
+   "latitudine": 45.821658,
+   "longitudine": 13.36497,
+   "categoria": "STORIA",
+   "puntata": 1,
+   "file": "7687003_1.ogg",
+   "secondi": 88,
+   "fonte": "https://it.wikipedia.org/?curid=7687003",
+   "modello": "gemini-3.8-flash-lite-tts"
   },
   {
    "chiave": 7688720,
@@ -1627,9 +1902,10 @@
    "longitudine": 13.364049,
    "categoria": "STORIA",
    "puntata": 1,
-   "file": "7688720_1.ogg",
-   "secondi": 90,
-   "fonte": "https://it.wikipedia.org/?curid=7688720"
+   "file": "7688720_1_b.ogg",
+   "secondi": 86,
+   "fonte": "https://it.wikipedia.org/?curid=7688720",
+   "modello": "gemini-3.8-flash-lite-tts"
   },
   {
    "chiave": 7690109,
@@ -1638,9 +1914,10 @@
    "longitudine": 13.219831,
    "categoria": "STORIA",
    "puntata": 1,
-   "file": "7690109_1.ogg",
-   "secondi": 92,
-   "fonte": "https://it.wikipedia.org/?curid=7690109"
+   "file": "7690109_1_b.ogg",
+   "secondi": 95,
+   "fonte": "https://it.wikipedia.org/?curid=7690109",
+   "modello": "gemini-3.8-flash-lite-tts"
   },
   {
    "chiave": 7693391,
@@ -1649,9 +1926,10 @@
    "longitudine": 13.27534,
    "categoria": "STORIA",
    "puntata": 1,
-   "file": "7693391_1.ogg",
-   "secondi": 77,
-   "fonte": "https://it.wikipedia.org/?curid=7693391"
+   "file": "7693391_1_b.ogg",
+   "secondi": 74,
+   "fonte": "https://it.wikipedia.org/?curid=7693391",
+   "modello": "gemini-3.8-flash-lite-tts"
   },
   {
    "chiave": 7693423,
@@ -1660,9 +1938,22 @@
    "longitudine": 13.274583,
    "categoria": "STORIA",
    "puntata": 1,
-   "file": "7693423_1.ogg",
-   "secondi": 91,
-   "fonte": "https://it.wikipedia.org/?curid=7693423"
+   "file": "7693423_1_b.ogg",
+   "secondi": 79,
+   "fonte": "https://it.wikipedia.org/?curid=7693423",
+   "modello": "gemini-3.8-flash-lite-tts"
+  },
+  {
+   "chiave": 7694004,
+   "titolo": "Percoto",
+   "latitudine": 45.97471,
+   "longitudine": 13.32304,
+   "categoria": "STORIA",
+   "puntata": 1,
+   "file": "7694004_1.ogg",
+   "secondi": 78,
+   "fonte": "https://it.wikipedia.org/?curid=7694004",
+   "modello": "gemini-3.8-flash-lite-tts"
   },
   {
    "chiave": 7694048,
@@ -1682,9 +1973,10 @@
    "longitudine": 13.323721,
    "categoria": "STORIA",
    "puntata": 1,
-   "file": "7696336_1.ogg",
-   "secondi": 87,
-   "fonte": "https://it.wikipedia.org/?curid=7696336"
+   "file": "7696336_1_b.ogg",
+   "secondi": 88,
+   "fonte": "https://it.wikipedia.org/?curid=7696336",
+   "modello": "gemini-3.8-flash-lite-tts"
   },
   {
    "chiave": 7696394,
@@ -1693,9 +1985,10 @@
    "longitudine": 13.230923,
    "categoria": "STORIA",
    "puntata": 1,
-   "file": "7696394_1.ogg",
-   "secondi": 80,
-   "fonte": "https://it.wikipedia.org/?curid=7696394"
+   "file": "7696394_1_b.ogg",
+   "secondi": 84,
+   "fonte": "https://it.wikipedia.org/?curid=7696394",
+   "modello": "gemini-3.8-flash-lite-tts"
   },
   {
    "chiave": 7707125,
@@ -1704,9 +1997,34 @@
    "longitudine": 13.387463,
    "categoria": "STORIA",
    "puntata": 1,
-   "file": "7707125_1.ogg",
+   "file": "7707125_1_b.ogg",
+   "secondi": 80,
+   "fonte": "https://it.wikipedia.org/?curid=7707125",
+   "modello": "gemini-3.8-flash-lite-tts"
+  },
+  {
+   "chiave": 7713219,
+   "titolo": "Chiesa di San Silvestro (Cassegliano)",
+   "latitudine": 45.841466,
+   "longitudine": 13.445232,
+   "categoria": "STORIA",
+   "puntata": 1,
+   "file": "7713219_1.ogg",
+   "secondi": 79,
+   "fonte": "https://it.wikipedia.org/?curid=7713219",
+   "modello": "gemini-3.8-flash-lite-tts"
+  },
+  {
+   "chiave": 7715940,
+   "titolo": "Chiesa dei Santi Ermacora e Fortunato (Manzano)",
+   "latitudine": 45.971222,
+   "longitudine": 13.353584,
+   "categoria": "STORIA",
+   "puntata": 1,
+   "file": "7715940_1.ogg",
    "secondi": 86,
-   "fonte": "https://it.wikipedia.org/?curid=7707125"
+   "fonte": "https://it.wikipedia.org/?curid=7715940",
+   "modello": "gemini-3.8-flash-lite-tts"
   },
   {
    "chiave": 7743198,
@@ -1715,9 +2033,22 @@
    "longitudine": 13.221813,
    "categoria": "STORIA",
    "puntata": 1,
-   "file": "7743198_1.ogg",
+   "file": "7743198_1_b.ogg",
+   "secondi": 79,
+   "fonte": "https://it.wikipedia.org/?curid=7743198",
+   "modello": "gemini-3.8-flash-lite-tts"
+  },
+  {
+   "chiave": 7743601,
+   "titolo": "Chiesa di San Martino Vescovo (Privano)",
+   "latitudine": 45.88068,
+   "longitudine": 13.322828,
+   "categoria": "STORIA",
+   "puntata": 1,
+   "file": "7743601_1.ogg",
    "secondi": 83,
-   "fonte": "https://it.wikipedia.org/?curid=7743198"
+   "fonte": "https://it.wikipedia.org/?curid=7743601",
+   "modello": "gemini-3.8-flash-lite-tts"
   },
   {
    "chiave": 7744112,
@@ -1731,15 +2062,28 @@
    "fonte": "https://it.wikipedia.org/?curid=7744112"
   },
   {
+   "chiave": 7744450,
+   "titolo": "Perteole",
+   "latitudine": 45.85222,
+   "longitudine": 13.38333,
+   "categoria": "STORIA",
+   "puntata": 1,
+   "file": "7744450_1.ogg",
+   "secondi": 82,
+   "fonte": "https://it.wikipedia.org/?curid=7744450",
+   "modello": "gemini-3.8-flash-lite-tts"
+  },
+  {
    "chiave": 7744499,
    "titolo": "Santo Stefano Udinese",
    "latitudine": 45.95556,
    "longitudine": 13.28389,
    "categoria": "STORIA",
    "puntata": 1,
-   "file": "7744499_1.ogg",
-   "secondi": 88,
-   "fonte": "https://it.wikipedia.org/?curid=7744499"
+   "file": "7744499_1_b.ogg",
+   "secondi": 90,
+   "fonte": "https://it.wikipedia.org/?curid=7744499",
+   "modello": "gemini-3.8-flash-lite-tts"
   },
   {
    "chiave": 7745397,
@@ -1748,9 +2092,10 @@
    "longitudine": 13.260678,
    "categoria": "STORIA",
    "puntata": 1,
-   "file": "7745397_1.ogg",
-   "secondi": 83,
-   "fonte": "https://it.wikipedia.org/?curid=7745397"
+   "file": "7745397_1_b.ogg",
+   "secondi": 84,
+   "fonte": "https://it.wikipedia.org/?curid=7745397",
+   "modello": "gemini-3.8-flash-lite-tts"
   },
   {
    "chiave": 7765734,
@@ -1759,9 +2104,10 @@
    "longitudine": 13.375675,
    "categoria": "STORIA",
    "puntata": 1,
-   "file": "7765734_1.ogg",
-   "secondi": 83,
-   "fonte": "https://it.wikipedia.org/?curid=7765734"
+   "file": "7765734_1_b.ogg",
+   "secondi": 89,
+   "fonte": "https://it.wikipedia.org/?curid=7765734",
+   "modello": "gemini-3.8-flash-lite-tts"
   },
   {
    "chiave": 7784976,
@@ -1781,9 +2127,10 @@
    "longitudine": 13.332712,
    "categoria": "STORIA",
    "puntata": 1,
-   "file": "7800955_1.ogg",
-   "secondi": 83,
-   "fonte": "https://it.wikipedia.org/?curid=7800955"
+   "file": "7800955_1_b.ogg",
+   "secondi": 89,
+   "fonte": "https://it.wikipedia.org/?curid=7800955",
+   "modello": "gemini-3.8-flash-lite-tts"
   },
   {
    "chiave": 7806694,
@@ -1803,9 +2150,10 @@
    "longitudine": 13.418028,
    "categoria": "STORIA",
    "puntata": 1,
-   "file": "7826529_1.ogg",
-   "secondi": 90,
-   "fonte": "https://it.wikipedia.org/?curid=7826529"
+   "file": "7826529_1_b.ogg",
+   "secondi": 89,
+   "fonte": "https://it.wikipedia.org/?curid=7826529",
+   "modello": "gemini-3.8-flash-lite-tts"
   },
   {
    "chiave": 7829533,
@@ -1814,9 +2162,10 @@
    "longitudine": 13.438881,
    "categoria": "STORIA",
    "puntata": 1,
-   "file": "7829533_1.ogg",
-   "secondi": 96,
-   "fonte": "https://it.wikipedia.org/?curid=7829533"
+   "file": "7829533_1_b.ogg",
+   "secondi": 90,
+   "fonte": "https://it.wikipedia.org/?curid=7829533",
+   "modello": "gemini-3.8-flash-lite-tts"
   },
   {
    "chiave": 7847205,
@@ -1825,9 +2174,10 @@
    "longitudine": 13.445389,
    "categoria": "STORIA",
    "puntata": 1,
-   "file": "7847205_1.ogg",
+   "file": "7847205_1_b.ogg",
    "secondi": 85,
-   "fonte": "https://it.wikipedia.org/?curid=7847205"
+   "fonte": "https://it.wikipedia.org/?curid=7847205",
+   "modello": "gemini-3.8-flash-lite-tts"
   },
   {
    "chiave": 7850183,
@@ -1836,9 +2186,10 @@
    "longitudine": 13.251498,
    "categoria": "STORIA",
    "puntata": 1,
-   "file": "7850183_1.ogg",
-   "secondi": 85,
-   "fonte": "https://it.wikipedia.org/?curid=7850183"
+   "file": "7850183_1_b.ogg",
+   "secondi": 80,
+   "fonte": "https://it.wikipedia.org/?curid=7850183",
+   "modello": "gemini-3.8-flash-lite-tts"
   },
   {
    "chiave": 7872609,
@@ -1847,9 +2198,10 @@
    "longitudine": 13.369756,
    "categoria": "STORIA",
    "puntata": 1,
-   "file": "7872609_1.ogg",
-   "secondi": 88,
-   "fonte": "https://it.wikipedia.org/?curid=7872609"
+   "file": "7872609_1_b.ogg",
+   "secondi": 86,
+   "fonte": "https://it.wikipedia.org/?curid=7872609",
+   "modello": "gemini-3.8-flash-lite-tts"
   },
   {
    "chiave": 7872876,
@@ -1907,6 +2259,18 @@
    "fonte": "https://it.wikipedia.org/?curid=8222953"
   },
   {
+   "chiave": 8271069,
+   "titolo": "Unione Territoriale Intercomunale Agro Aquileiese",
+   "latitudine": 45.823056,
+   "longitudine": 13.335,
+   "categoria": "STORIA",
+   "puntata": 1,
+   "file": "8271069_1.ogg",
+   "secondi": 74,
+   "fonte": "https://it.wikipedia.org/?curid=8271069",
+   "modello": "gemini-3.8-flash-lite-tts"
+  },
+  {
    "chiave": 8279968,
    "titolo": "Palazzo Tinghi",
    "latitudine": 46.066667,
@@ -1916,6 +2280,18 @@
    "file": "8279968_1.ogg",
    "secondi": 90,
    "fonte": "https://it.wikipedia.org/?curid=8279968"
+  },
+  {
+   "chiave": 8284864,
+   "titolo": "Chiesa di San Michele Arcangelo (Trivignano Udinese)",
+   "latitudine": 45.943503,
+   "longitudine": 13.345832,
+   "categoria": "STORIA",
+   "puntata": 1,
+   "file": "8284864_1.ogg",
+   "secondi": 96,
+   "fonte": "https://it.wikipedia.org/?curid=8284864",
+   "modello": "gemini-3.8-flash-lite-tts"
   },
   {
    "chiave": 8297863,
@@ -2292,6 +2668,42 @@
    "fonte": "https://it.wikipedia.org/?curid=9483059"
   },
   {
+   "chiave": 9485856,
+   "titolo": "Chiesa di San Bartolomeo Apostolo (Trivignano Udinese)",
+   "latitudine": 45.95406,
+   "longitudine": 13.32183,
+   "categoria": "STORIA",
+   "puntata": 1,
+   "file": "9485856_1.ogg",
+   "secondi": 88,
+   "fonte": "https://it.wikipedia.org/?curid=9485856",
+   "modello": "gemini-3.8-flash-lite-tts"
+  },
+  {
+   "chiave": 9486772,
+   "titolo": "Chiesa di San Giorgio Martire (Trivignano Udinese)",
+   "latitudine": 45.92851,
+   "longitudine": 13.33301,
+   "categoria": "STORIA",
+   "puntata": 1,
+   "file": "9486772_1.ogg",
+   "secondi": 87,
+   "fonte": "https://it.wikipedia.org/?curid=9486772",
+   "modello": "gemini-3.8-flash-lite-tts"
+  },
+  {
+   "chiave": 9487593,
+   "titolo": "Chiesa di Santa Caterina (Trivignano Udinese)",
+   "latitudine": 45.94964,
+   "longitudine": 13.30871,
+   "categoria": "STORIA",
+   "puntata": 1,
+   "file": "9487593_1.ogg",
+   "secondi": 87,
+   "fonte": "https://it.wikipedia.org/?curid=9487593",
+   "modello": "gemini-3.8-flash-lite-tts"
+  },
+  {
    "chiave": 9493028,
    "titolo": "Chiesa di San Leonardo (San Giorgio di Nogaro)",
    "latitudine": 45.81632,
@@ -2411,6 +2823,30 @@
    "file": "9858609_1.ogg",
    "secondi": 79,
    "fonte": "https://it.wikipedia.org/?curid=9858609"
+  },
+  {
+   "chiave": 9881898,
+   "titolo": "Merlana",
+   "latitudine": 45.95038,
+   "longitudine": 13.3099,
+   "categoria": "STORIA",
+   "puntata": 1,
+   "file": "9881898_1.ogg",
+   "secondi": 78,
+   "fonte": "https://it.wikipedia.org/?curid=9881898",
+   "modello": "gemini-3.8-flash-lite-tts"
+  },
+  {
+   "chiave": 10526157,
+   "titolo": "Chiesa della Beata Vergine Lauretana (Romans d'Isonzo)",
+   "latitudine": 45.900094,
+   "longitudine": 13.412028,
+   "categoria": "STORIA",
+   "puntata": 1,
+   "file": "10526157_1.ogg",
+   "secondi": 82,
+   "fonte": "https://it.wikipedia.org/?curid=10526157",
+   "modello": "gemini-3.8-flash-lite-tts"
   },
   {
    "chiave": 10577579,
