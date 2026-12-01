@@ -35,12 +35,13 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           # Chiave a pagamento con credito prepagato: il programma si ferma da solo a questa cifra.
           TETTO_DOLLARI: "18"
-          # Zona da fare per prima: Cervignano, Palmanova, Udine (10 chilometri attorno a ciascuna).
-          PRIMA_QUI: "45.823,13.335;45.905,13.310;46.063,13.235"
+          # Zona da fare per prima: Cervignano e Palmanova (10 chilometri attorno a ciascuna).
+          # Udine è stata tolta il primo dicembre: prima si completa questa zona.
+          PRIMA_QUI: "45.823,13.335;45.905,13.310"
           RAGGIO_KM: "10"
-          # Per ora solo la zona, e solo prime e seconde puntate (le terze e il resto della regione dopo).
+          # Per ora solo la zona (il resto della regione dopo), con tutte e tre le puntate.
           SOLO_ZONA: "1"
-          PUNTATE: "1,2"
+          PUNTATE: "1,2,3"
           # Solo il modello vocale principale: quello di riserva legge peggio.
           SOLO_VOCE_PRINCIPALE: "1"
           # Con la chiave a pagamento si possono chiedere più voci al minuto.

@@ -491,11 +491,11 @@ def registra(chiave, puntata, testo, nome=None, cartella="audio"):
     return nome, secondi
 
 
-def nella_zona(luogo):
+def nella_zona(luogo, raggio=None):
     for lat, lon in PRIMA_QUI:
         dy = (luogo["latitudine"] - lat) * 111.2
         dx = (luogo["longitudine"] - lon) * 111.2 * math.cos(math.radians(lat))
-        if math.hypot(dx, dy) <= RAGGIO_KM:
+        if math.hypot(dx, dy) <= (raggio or RAGGIO_KM):
             return True
     return False
 
@@ -514,110 +514,142 @@ def lavori(coda, indice, senza):
     file e cartella dell'audio, fatto (una funzione che annota il risultato nell'indice)."""
     presenti = {(r["chiave"], r["puntata"]) for r in indice["racconti"]}
 
-    # 1. Le frasi di annuncio ("Sulla destra, a circa un chilometro"): poche, brevi, usate sempre.
-    annunci = indice.setdefault("annunci", {"cartella": "annunci/", "voce": VOCE, "file": {}})
-    for codice, frase in ANNUNCI:
-        if codice in annunci["file"]:
-            continue
-
-        def fatto(nome, secondi, codice=codice):
-            annunci["file"][codice] = nome
-        yield {"nome": "annuncio «%s»" % frase, "testo": (lambda frase=frase: frase),
-               "file": codice + ".ogg", "cartella": "annunci", "fatto": fatto}
-
-    # 2. Le escursioni: i testi sono quelli scritti nell'app (coda/passeggiate.json), riscritti
-    #    per l'ascolto. L'impronta cambia quando un testo viene corretto: allora si registra di nuovo.
-    passeggiate = leggi_json("coda/passeggiate.json", {}).get("passeggiate", [])
-    if PRIMA_QUI:
-        passeggiate.sort(key=lambda p: distanza_km(PRIMA_QUI[0][0], PRIMA_QUI[0][1], p["latitudine"], p["longitudine"]))
-    attuali = {p["chiave"]: p["impronta"] for p in passeggiate}
-    indice["racconti"] = [r for r in indice["racconti"]
-                          if r.get("categoria") != "ESCURSIONE" or attuali.get(r["chiave"]) == r.get("impronta")]
-    registrate = {r["chiave"] for r in indice["racconti"] if r.get("categoria") == "ESCURSIONE"}
-    for p in passeggiate:
-        if p["chiave"] in registrate:
-            continue
-        base = "%d%s_1" % (p["chiave"], p["impronta"])
-
-        def testo(p=p, base=base):
-            gia = None
-            try:
-                with open(percorso("testi", base + ".txt"), encoding="utf-8") as f:
-                    gia = f.read().strip()
-            except OSError:
-                pass
-            if gia:
-                return gia
-            richiesta = "Località: %s\n\nTesto della guida di viaggio:\n%s" % (p["titolo"], p["testo"])
-            scritto = accorcia(pulisci(scrivi_testo(ISTRUZIONI_ESCURSIONE, richiesta)), MASSIMO_RACCONTO[1])
-            if len(scritto) < 80:
-                raise RuntimeError("testo troppo corto")
-            with open(percorso("testi", base + ".txt"), "w", encoding="utf-8") as f:
-                f.write(scritto + "\n")
-            return scritto
-
-        def fatto(nome, secondi, p=p):
-            indice["racconti"].append({
-                "chiave": p["chiave"], "titolo": p["titolo"], "latitudine": p["latitudine"],
-                "longitudine": p["longitudine"], "categoria": "ESCURSIONE", "puntata": 1,
-                "file": nome, "secondi": secondi, "impronta": p["impronta"], "fonte": p.get("fonte", ""),
-            })
-        yield {"nome": "escursione: " + p["titolo"], "testo": testo, "file": base + ".ogg",
-               "cartella": "audio", "fatto": fatto}
-
-    # 2 bis. I racconti da rifare (coda/rifare.json): il testo c'è già, cambia solo la voce.
-    rifare = leggi_json("coda/rifare.json", {})
-    for voce in list(indice["racconti"]):
-        if voce["file"] not in rifare.get("file", []):
-            continue
-        testo_gia = leggi_testo(voce["chiave"], voce["puntata"])
-        if not testo_gia:
-            continue
-
-        # Il file rifatto prende un nome nuovo: così i telefoni che avevano già scaricato
-        # quello vecchio capiscono che devono prendere questo.
-        vecchio = voce["file"]
-        nuovo = vecchio.replace(".ogg", "_b.ogg")
-
-        def fatto(nome, secondi, voce=voce, vecchio=vecchio):
-            voce["file"] = nome
-            voce["secondi"] = secondi
-            rifare["file"].remove(vecchio)
-            scrivi_json("coda/rifare.json", rifare)
-            try:
-                os.unlink(percorso("audio", vecchio))
-            except OSError:
-                pass
-        yield {"nome": "da rifare: %s, puntata %d" % (voce["titolo"], voce["puntata"]),
-               "testo": (lambda t=testo_gia: t), "file": nuovo, "cartella": "audio", "fatto": fatto}
-
-    # 3. I luoghi di storia: prima la zona scelta (se c'è), poi il resto; prima tutte le prime
-    #    puntate di un gruppo, poi le seconde, poi le terze.
     zona = [l for l in coda if nella_zona(l)]
     resto = [] if SOLO_ZONA else [l for l in coda if not nella_zona(l)]
     if zona:
         print("Zona da fare per prima: %d luoghi." % len(zona))
-    for gruppo in (zona, resto):
-        for puntata in PUNTATE:
-            for luogo in gruppo:
-                chiave = luogo["chiave"]
-                if (chiave, puntata) in presenti or "%d_%d" % (chiave, puntata) in senza:
-                    continue
-                # Una puntata si fa solo se esiste già la precedente.
-                if puntata > 1 and (chiave, puntata - 1) not in presenti:
-                    continue
 
-                def fatto(nome, secondi, luogo=luogo, puntata=puntata):
-                    indice["racconti"].append({
-                        "chiave": luogo["chiave"], "titolo": luogo["titolo"], "latitudine": luogo["latitudine"],
-                        "longitudine": luogo["longitudine"], "categoria": "STORIA", "puntata": puntata,
-                        "file": nome, "secondi": secondi,
-                        "fonte": "https://it.wikipedia.org/?curid=%d" % luogo["chiave"],
-                    })
-                    presenti.add((luogo["chiave"], puntata))
-                yield {"nome": "%s, puntata %d" % (luogo["titolo"], puntata),
-                       "testo": (lambda luogo=luogo, puntata=puntata: prepara_testo(luogo, puntata, senza)),
-                       "file": "%d_%d.ogg" % (chiave, puntata), "cartella": "audio", "fatto": fatto}
+    def frasi():
+        # 1. Le frasi di annuncio ("Sulla destra, a circa un chilometro"): poche, brevi, usate sempre.
+        annunci = indice.setdefault("annunci", {"cartella": "annunci/", "voce": VOCE, "file": {}})
+        for codice, frase in ANNUNCI:
+            if codice in annunci["file"]:
+                continue
+
+            def fatto(nome, secondi, codice=codice):
+                annunci["file"][codice] = nome
+            yield {"nome": "annuncio «%s»" % frase, "testo": (lambda frase=frase: frase),
+                   "file": codice + ".ogg", "cartella": "annunci", "fatto": fatto}
+
+
+    def escursioni(vicine):
+        # 2. Le escursioni: i testi sono quelli scritti nell'app (coda/passeggiate.json), riscritti
+        #    per l'ascolto. L'impronta cambia quando un testo viene corretto: allora si registra di nuovo.
+        passeggiate = leggi_json("coda/passeggiate.json", {}).get("passeggiate", [])
+        if PRIMA_QUI:
+            passeggiate.sort(key=lambda p: distanza_km(PRIMA_QUI[0][0], PRIMA_QUI[0][1], p["latitudine"], p["longitudine"]))
+        attuali = {p["chiave"]: p["impronta"] for p in passeggiate}
+        indice["racconti"] = [r for r in indice["racconti"]
+                              if r.get("categoria") != "ESCURSIONE" or attuali.get(r["chiave"]) == r.get("impronta")]
+        registrate = {r["chiave"] for r in indice["racconti"] if r.get("categoria") == "ESCURSIONE"}
+        for p in passeggiate:
+            if p["chiave"] in registrate:
+                continue
+            if bool(PRIMA_QUI) and nella_zona(p, RAGGIO_KM * 2.5) != vicine:
+                continue
+            base = "%d%s_1" % (p["chiave"], p["impronta"])
+
+            def testo(p=p, base=base):
+                gia = None
+                try:
+                    with open(percorso("testi", base + ".txt"), encoding="utf-8") as f:
+                        gia = f.read().strip()
+                except OSError:
+                    pass
+                if gia:
+                    return gia
+                richiesta = "Località: %s\n\nTesto della guida di viaggio:\n%s" % (p["titolo"], p["testo"])
+                scritto = accorcia(pulisci(scrivi_testo(ISTRUZIONI_ESCURSIONE, richiesta)), MASSIMO_RACCONTO[1])
+                if len(scritto) < 80:
+                    raise RuntimeError("testo troppo corto")
+                with open(percorso("testi", base + ".txt"), "w", encoding="utf-8") as f:
+                    f.write(scritto + "\n")
+                return scritto
+
+            def fatto(nome, secondi, p=p):
+                indice["racconti"].append({
+                    "chiave": p["chiave"], "titolo": p["titolo"], "latitudine": p["latitudine"],
+                    "longitudine": p["longitudine"], "categoria": "ESCURSIONE", "puntata": 1,
+                    "file": nome, "secondi": secondi, "impronta": p["impronta"], "fonte": p.get("fonte", ""),
+                })
+            yield {"nome": "escursione: " + p["titolo"], "testo": testo, "file": base + ".ogg",
+                   "cartella": "audio", "fatto": fatto}
+
+
+    def da_rifare(in_zona):
+        # 2 bis. I racconti da rifare (coda/rifare.json): il testo c'è già, cambia solo la voce.
+        rifare = leggi_json("coda/rifare.json", {})
+        for voce in list(indice["racconti"]):
+            if voce["file"] not in rifare.get("file", []):
+                continue
+            if bool(PRIMA_QUI) and nella_zona(voce) != in_zona:
+                continue
+            testo_gia = leggi_testo(voce["chiave"], voce["puntata"])
+            if not testo_gia:
+                continue
+
+            # Il file rifatto prende un nome nuovo: così i telefoni che avevano già scaricato
+            # quello vecchio capiscono che devono prendere questo.
+            vecchio = voce["file"]
+            nuovo = vecchio.replace(".ogg", "_b.ogg")
+
+            def fatto(nome, secondi, voce=voce, vecchio=vecchio):
+                voce["file"] = nome
+                voce["secondi"] = secondi
+                rifare["file"].remove(vecchio)
+                scrivi_json("coda/rifare.json", rifare)
+                try:
+                    os.unlink(percorso("audio", vecchio))
+                except OSError:
+                    pass
+            yield {"nome": "da rifare: %s, puntata %d" % (voce["titolo"], voce["puntata"]),
+                   "testo": (lambda t=testo_gia: t), "file": nuovo, "cartella": "audio", "fatto": fatto}
+
+
+    def storia(gruppo, puntata):
+        for luogo in gruppo:
+            chiave = luogo["chiave"]
+            if (chiave, puntata) in presenti or "%d_%d" % (chiave, puntata) in senza:
+                continue
+            # Una puntata si fa solo se esiste già la precedente.
+            if puntata > 1 and (chiave, puntata - 1) not in presenti:
+                continue
+
+            def fatto(nome, secondi, luogo=luogo, puntata=puntata):
+                indice["racconti"].append({
+                    "chiave": luogo["chiave"], "titolo": luogo["titolo"], "latitudine": luogo["latitudine"],
+                    "longitudine": luogo["longitudine"], "categoria": "STORIA", "puntata": puntata,
+                    "file": nome, "secondi": secondi,
+                    "fonte": "https://it.wikipedia.org/?curid=%d" % luogo["chiave"],
+                })
+                presenti.add((luogo["chiave"], puntata))
+            yield {"nome": "%s, puntata %d" % (luogo["titolo"], puntata),
+                   "testo": (lambda luogo=luogo, puntata=puntata: prepara_testo(luogo, puntata, senza)),
+                   "file": "%d_%d.ogg" % (chiave, puntata), "cartella": "audio", "fatto": fatto}
+
+
+
+    # L'ordine: prima tutto ciò che serve nella zona scelta (frasi di annuncio, prime puntate che
+    # mancano, racconti da rifare, escursioni dei dintorni, puntate successive), poi il resto.
+    for lavoro in frasi():
+        yield lavoro
+    for lavoro in storia(zona, 1):
+        yield lavoro
+    for lavoro in da_rifare(True):
+        yield lavoro
+    for lavoro in escursioni(True):
+        yield lavoro
+    for puntata in PUNTATE:
+        if puntata > 1:
+            for lavoro in storia(zona, puntata):
+                yield lavoro
+    for lavoro in escursioni(False):
+        yield lavoro
+    for lavoro in da_rifare(False):
+        yield lavoro
+    for puntata in PUNTATE:
+        for lavoro in storia(resto, puntata):
+            yield lavoro
 
 
 def salva(indice, senza):
