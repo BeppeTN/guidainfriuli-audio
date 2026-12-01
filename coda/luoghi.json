@@ -11753,6 +11753,20 @@
    "latitudine": 46.499535,
    "longitudine": 12.879016,
    "visite": 1
+  },
+  {
+   "chiave": 1879844,
+   "titolo": "Stazione di Cervignano-Aquileia-Grado",
+   "latitudine": 45.8238,
+   "longitudine": 13.3428,
+   "visite": 0
+  },
+  {
+   "chiave": 8271069,
+   "titolo": "Unione Territoriale Intercomunale Agro Aquileiese",
+   "latitudine": 45.823056,
+   "longitudine": 13.335,
+   "visite": 0
   }
  ]
 }
