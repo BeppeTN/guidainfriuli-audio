@@ -15,17 +15,6 @@
    "fonte": "https://it.wikipedia.org/?curid=27482"
   },
   {
-   "chiave": 34632,
-   "titolo": "Aiello del Friuli",
-   "latitudine": 45.866667,
-   "longitudine": 13.366667,
-   "categoria": "STORIA",
-   "puntata": 1,
-   "file": "34632_1.ogg",
-   "secondi": 87,
-   "fonte": "https://it.wikipedia.org/?curid=34632"
-  },
-  {
    "chiave": 35399,
    "titolo": "Bicinicco",
    "latitudine": 45.933333,
@@ -57,17 +46,6 @@
    "file": "35414_1.ogg",
    "secondi": 90,
    "fonte": "https://it.wikipedia.org/?curid=35414"
-  },
-  {
-   "chiave": 35417,
-   "titolo": "Campolongo al Torre",
-   "latitudine": 45.866667,
-   "longitudine": 13.383333,
-   "categoria": "STORIA",
-   "puntata": 1,
-   "file": "35417_1.ogg",
-   "secondi": 82,
-   "fonte": "https://it.wikipedia.org/?curid=35417"
   },
   {
    "chiave": 35436,
@@ -323,17 +301,6 @@
    "fonte": "https://it.wikipedia.org/?curid=73417"
   },
   {
-   "chiave": 109466,
-   "titolo": "Scodovacca",
-   "latitudine": 45.82166666666667,
-   "longitudine": 13.365277777777777,
-   "categoria": "STORIA",
-   "puntata": 1,
-   "file": "109466_1.ogg",
-   "secondi": 88,
-   "fonte": "https://it.wikipedia.org/?curid=109466"
-  },
-  {
    "chiave": 225071,
    "titolo": "Cargnacco",
    "latitudine": 46.004,
@@ -343,28 +310,6 @@
    "file": "225071_1.ogg",
    "secondi": 82,
    "fonte": "https://it.wikipedia.org/?curid=225071"
-  },
-  {
-   "chiave": 274945,
-   "titolo": "Fiumicello",
-   "latitudine": 45.79202,
-   "longitudine": 13.40964,
-   "categoria": "STORIA",
-   "puntata": 1,
-   "file": "274945_1.ogg",
-   "secondi": 95,
-   "fonte": "https://it.wikipedia.org/?curid=274945"
-  },
-  {
-   "chiave": 275994,
-   "titolo": "Palmanova",
-   "latitudine": 45.9,
-   "longitudine": 13.316944444444443,
-   "categoria": "STORIA",
-   "puntata": 1,
-   "file": "275994_1.ogg",
-   "secondi": 94,
-   "fonte": "https://it.wikipedia.org/?curid=275994"
   },
   {
    "chiave": 289584,
@@ -398,17 +343,6 @@
    "file": "339068_1.ogg",
    "secondi": 91,
    "fonte": "https://it.wikipedia.org/?curid=339068"
-  },
-  {
-   "chiave": 365499,
-   "titolo": "Torviscosa",
-   "latitudine": 45.816667,
-   "longitudine": 13.283333,
-   "categoria": "STORIA",
-   "puntata": 1,
-   "file": "365499_1.ogg",
-   "secondi": 84,
-   "fonte": "https://it.wikipedia.org/?curid=365499"
   },
   {
    "chiave": 402195,
@@ -994,17 +928,6 @@
    "fonte": "https://it.wikipedia.org/?curid=3636643"
   },
   {
-   "chiave": 3857345,
-   "titolo": "Campo di concentramento di Gonars",
-   "latitudine": 45.896556,
-   "longitudine": 13.237528,
-   "categoria": "STORIA",
-   "puntata": 1,
-   "file": "3857345_1.ogg",
-   "secondi": 91,
-   "fonte": "https://it.wikipedia.org/?curid=3857345"
-  },
-  {
    "chiave": 3893590,
    "titolo": "Porto Nogaro",
    "latitudine": 45.7967,
@@ -1500,17 +1423,6 @@
    "fonte": "https://it.wikipedia.org/?curid=7592577"
   },
   {
-   "chiave": 7597168,
-   "titolo": "Chiesa di San Michele Arcangelo (Mereto di Capitolo)",
-   "latitudine": 45.922273,
-   "longitudine": 13.29523,
-   "categoria": "STORIA",
-   "puntata": 1,
-   "file": "7597168_1.ogg",
-   "secondi": 92,
-   "fonte": "https://it.wikipedia.org/?curid=7597168"
-  },
-  {
    "chiave": 7611086,
    "titolo": "Chiesa di San Giorgio Martire (Bagnaria Arsa)",
    "latitudine": 45.8835,
@@ -1555,17 +1467,6 @@
    "fonte": "https://it.wikipedia.org/?curid=7631221"
   },
   {
-   "chiave": 7631486,
-   "titolo": "Chiesa di San Giorgio Martire (Campolongo Tapogliano)",
-   "latitudine": 45.863974,
-   "longitudine": 13.395205,
-   "categoria": "STORIA",
-   "puntata": 1,
-   "file": "7631486_1.ogg",
-   "secondi": 94,
-   "fonte": "https://it.wikipedia.org/?curid=7631486"
-  },
-  {
    "chiave": 7637178,
    "titolo": "Chiesa di Santa Maria (Villa Vicentina)",
    "latitudine": 45.816807,
@@ -1575,28 +1476,6 @@
    "file": "7637178_1.ogg",
    "secondi": 96,
    "fonte": "https://it.wikipedia.org/?curid=7637178"
-  },
-  {
-   "chiave": 7639428,
-   "titolo": "Chiesa di Sant'Agnese (Aiello del Friuli)",
-   "latitudine": 45.875755,
-   "longitudine": 13.345564,
-   "categoria": "STORIA",
-   "puntata": 1,
-   "file": "7639428_1.ogg",
-   "secondi": 86,
-   "fonte": "https://it.wikipedia.org/?curid=7639428"
-  },
-  {
-   "chiave": 7644741,
-   "titolo": "Chiesa di San Giusto Martire (Bicinicco)",
-   "latitudine": 45.915427,
-   "longitudine": 13.261751,
-   "categoria": "STORIA",
-   "puntata": 1,
-   "file": "7644741_1.ogg",
-   "secondi": 84,
-   "fonte": "https://it.wikipedia.org/?curid=7644741"
   },
   {
    "chiave": 7644934,
@@ -1742,17 +1621,6 @@
    "fonte": "https://it.wikipedia.org/?curid=7683481"
   },
   {
-   "chiave": 7687003,
-   "titolo": "Chiesa di San Marco Evangelista (Scodovacca, Cervignano del Friuli)",
-   "latitudine": 45.821658,
-   "longitudine": 13.36497,
-   "categoria": "STORIA",
-   "puntata": 1,
-   "file": "7687003_1.ogg",
-   "secondi": 82,
-   "fonte": "https://it.wikipedia.org/?curid=7687003"
-  },
-  {
    "chiave": 7688720,
    "titolo": "Chiesa di Sant'Ulderico (Aiello del Friuli)",
    "latitudine": 45.872415,
@@ -1795,17 +1663,6 @@
    "file": "7693423_1.ogg",
    "secondi": 91,
    "fonte": "https://it.wikipedia.org/?curid=7693423"
-  },
-  {
-   "chiave": 7694004,
-   "titolo": "Percoto",
-   "latitudine": 45.97471,
-   "longitudine": 13.32304,
-   "categoria": "STORIA",
-   "puntata": 1,
-   "file": "7694004_1.ogg",
-   "secondi": 81,
-   "fonte": "https://it.wikipedia.org/?curid=7694004"
   },
   {
    "chiave": 7694048,
@@ -1872,17 +1729,6 @@
    "file": "7744112_1.ogg",
    "secondi": 94,
    "fonte": "https://it.wikipedia.org/?curid=7744112"
-  },
-  {
-   "chiave": 7744450,
-   "titolo": "Perteole",
-   "latitudine": 45.85222,
-   "longitudine": 13.38333,
-   "categoria": "STORIA",
-   "puntata": 1,
-   "file": "7744450_1.ogg",
-   "secondi": 83,
-   "fonte": "https://it.wikipedia.org/?curid=7744450"
   },
   {
    "chiave": 7744499,
@@ -2070,17 +1916,6 @@
    "file": "8279968_1.ogg",
    "secondi": 90,
    "fonte": "https://it.wikipedia.org/?curid=8279968"
-  },
-  {
-   "chiave": 8284864,
-   "titolo": "Chiesa di San Michele Arcangelo (Trivignano Udinese)",
-   "latitudine": 45.943503,
-   "longitudine": 13.345832,
-   "categoria": "STORIA",
-   "puntata": 1,
-   "file": "8284864_1.ogg",
-   "secondi": 94,
-   "fonte": "https://it.wikipedia.org/?curid=8284864"
   },
   {
    "chiave": 8297863,
@@ -2457,17 +2292,6 @@
    "fonte": "https://it.wikipedia.org/?curid=9483059"
   },
   {
-   "chiave": 9486772,
-   "titolo": "Chiesa di San Giorgio Martire (Trivignano Udinese)",
-   "latitudine": 45.92851,
-   "longitudine": 13.33301,
-   "categoria": "STORIA",
-   "puntata": 1,
-   "file": "9486772_1.ogg",
-   "secondi": 92,
-   "fonte": "https://it.wikipedia.org/?curid=9486772"
-  },
-  {
    "chiave": 9493028,
    "titolo": "Chiesa di San Leonardo (San Giorgio di Nogaro)",
    "latitudine": 45.81632,
@@ -2587,28 +2411,6 @@
    "file": "9858609_1.ogg",
    "secondi": 79,
    "fonte": "https://it.wikipedia.org/?curid=9858609"
-  },
-  {
-   "chiave": 9881898,
-   "titolo": "Merlana",
-   "latitudine": 45.95038,
-   "longitudine": 13.3099,
-   "categoria": "STORIA",
-   "puntata": 1,
-   "file": "9881898_1.ogg",
-   "secondi": 78,
-   "fonte": "https://it.wikipedia.org/?curid=9881898"
-  },
-  {
-   "chiave": 10526157,
-   "titolo": "Chiesa della Beata Vergine Lauretana (Romans d'Isonzo)",
-   "latitudine": 45.900094,
-   "longitudine": 13.412028,
-   "categoria": "STORIA",
-   "puntata": 1,
-   "file": "10526157_1.ogg",
-   "secondi": 92,
-   "fonte": "https://it.wikipedia.org/?curid=10526157"
   },
   {
    "chiave": 10577579,

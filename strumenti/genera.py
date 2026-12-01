@@ -78,6 +78,7 @@ Lunghezza:
 - Se il testo è povero, scrivi un racconto più corto: mai allungare con frasi vuote o generiche.
 
 Come scrivere:
+- Chi ascolta è in auto nei dintorni, anche a qualche chilometro: non è detto che il luogo lo stia attraversando o lo abbia davanti. Parla del luogo in terza persona. Non scrivere mai frasi come "state attraversando", "state per entrare", "siete arrivati", "vi trovate", "benvenuti", "davanti a voi", "qui".
 - Per l'orecchio: frasi brevi e scorrevoli, tono caldo e naturale, un filo di racconto dall'inizio alla fine.
 - Comincia nominando il luogo, con un'apertura che incuriosisca.
 - Niente elenchi, parentesi, sigle, simboli o formattazione. Scrivi i numeri come si pronunciano con naturalezza.
@@ -100,6 +101,7 @@ Lunghezza:
 - Se il materiale è poco, scrivi un testo più corto: mai allungare con frasi vuote o generiche.
 
 Come scrivere:
+- Chi ascolta è in auto nei dintorni, anche a qualche chilometro: non è detto che il luogo lo stia attraversando o lo abbia davanti. Parla del luogo in terza persona. Non scrivere mai frasi come "state attraversando", "state per entrare", "siete arrivati", "vi trovate", "benvenuti", "davanti a voi", "qui".
 - Per l'orecchio: frasi brevi e scorrevoli, tono caldo e naturale, un filo di racconto dall'inizio alla fine.
 - Comincia con un aggancio di poche parole che faccia capire che il racconto continua, poi entra subito nel vivo.
 - Niente elenchi, parentesi, sigle, simboli o formattazione. Scrivi i numeri come si pronunciano con naturalezza.
@@ -126,6 +128,7 @@ Lunghezza:
 - Tra 150 e 260 parole quando il materiale lo permette; più corto se il materiale è poco. Mai allungare con frasi vuote o generiche.
 
 Come scrivere:
+- Chi ascolta è in auto nei dintorni, anche a qualche chilometro: non è detto che il luogo lo stia attraversando o lo abbia davanti. Parla del luogo in terza persona. Non scrivere mai frasi come "state attraversando", "state per entrare", "siete arrivati", "vi trovate", "benvenuti", "davanti a voi", "qui".
 - Per l'orecchio: frasi brevi e scorrevoli, tono caldo e naturale.
 - Comincia con poche parole che facciano capire che è un racconto nuovo su un luogo già noto, poi entra subito nel vivo.
 - Niente elenchi, parentesi, sigle, simboli o formattazione. Scrivi i numeri come si pronunciano con naturalezza.
@@ -149,6 +152,7 @@ Lunghezza:
 - Se il testo è povero, scrivi un suggerimento più corto: mai allungare con frasi vuote o generiche.
 
 Come scrivere:
+- Chi ascolta è in auto nei dintorni, anche a qualche chilometro: non è detto che il luogo lo stia attraversando o lo abbia davanti. Parla del luogo in terza persona. Non scrivere mai frasi come "state attraversando", "state per entrare", "siete arrivati", "vi trovate", "benvenuti", "davanti a voi", "qui".
 - Per l'orecchio: frasi brevi, tono caldo e invitante, come un amico del posto che dà un consiglio.
 - Comincia nominando la passeggiata.
 - Niente elenchi, parentesi, sigle, simboli o formattazione. Scrivi i numeri come si pronunciano con naturalezza.
