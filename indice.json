@@ -2172,6 +2172,18 @@
    "modello": "gemini-3.8-flash-lite-tts"
   },
   {
+   "chiave": 7592577,
+   "titolo": "Chiesa di Santa Maria Assunta (Santa Maria la Longa)",
+   "latitudine": 45.934655,
+   "longitudine": 13.295183,
+   "categoria": "STORIA",
+   "puntata": 2,
+   "file": "7592577_2.ogg",
+   "secondi": 87,
+   "fonte": "https://it.wikipedia.org/?curid=7592577",
+   "modello": "gemini-3.8-flash-lite-tts"
+  },
+  {
    "chiave": 7597168,
    "titolo": "Chiesa di San Michele Arcangelo (Mereto di Capitolo)",
    "latitudine": 45.922273,
