@@ -44,6 +44,8 @@ jobs:
           # Udine è stata tolta il primo dicembre: prima si completa questa zona.
           PRIMA_QUI: "45.823,13.335;45.905,13.310"
           RAGGIO_KM: "10"
+          # La strada della dimostrazione di venerdì 4 dicembre: da Cervignano ad Aquileia.
+          PERCORSO: "45.823,13.335;45.812,13.337;45.800,13.341;45.788,13.352;45.770,13.368;45.7665,13.3712"
           # Per ora solo la zona (il resto della regione dopo), con tutte e tre le puntate.
           SOLO_ZONA: "1"
           PUNTATE: "1,2,3"
