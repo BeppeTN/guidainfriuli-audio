@@ -28,6 +28,18 @@
    "modello": "gemini-3.8-flash-lite-tts"
   },
   {
+   "chiave": 35399,
+   "titolo": "Bicinicco",
+   "latitudine": 45.933333,
+   "longitudine": 13.25,
+   "categoria": "STORIA",
+   "puntata": 1,
+   "file": "35399_1.ogg",
+   "secondi": 85,
+   "fonte": "https://it.wikipedia.org/?curid=35399",
+   "modello": "gemini-3.8-flash-lite-tts"
+  },
+  {
    "chiave": 35408,
    "titolo": "Buttrio",
    "latitudine": 46.016667,
@@ -140,6 +152,18 @@
    "fonte": "https://it.wikipedia.org/?curid=35626"
   },
   {
+   "chiave": 36062,
+   "titolo": "Medea (Italia)",
+   "latitudine": 45.916667,
+   "longitudine": 13.416667,
+   "categoria": "STORIA",
+   "puntata": 1,
+   "file": "36062_1.ogg",
+   "secondi": 96,
+   "fonte": "https://it.wikipedia.org/?curid=36062",
+   "modello": "gemini-3.8-flash-lite-tts"
+  },
+  {
    "chiave": 36074,
    "titolo": "Romans d'Isonzo",
    "latitudine": 45.883333,
@@ -149,6 +173,30 @@
    "file": "36074_1.ogg",
    "secondi": 92,
    "fonte": "https://it.wikipedia.org/?curid=36074"
+  },
+  {
+   "chiave": 36090,
+   "titolo": "Turriaco",
+   "latitudine": 45.821463,
+   "longitudine": 13.444422,
+   "categoria": "STORIA",
+   "puntata": 1,
+   "file": "36090_1.ogg",
+   "secondi": 93,
+   "fonte": "https://it.wikipedia.org/?curid=36090",
+   "modello": "gemini-3.8-flash-lite-tts"
+  },
+  {
+   "chiave": 36091,
+   "titolo": "Villesse",
+   "latitudine": 45.866667,
+   "longitudine": 13.433333,
+   "categoria": "STORIA",
+   "puntata": 1,
+   "file": "36091_1.ogg",
+   "secondi": 96,
+   "fonte": "https://it.wikipedia.org/?curid=36091",
+   "modello": "gemini-3.8-flash-lite-tts"
   },
   {
    "chiave": 36932,
@@ -387,6 +435,30 @@
    "modello": "gemini-3.8-flash-lite-tts"
   },
   {
+   "chiave": 402195,
+   "titolo": "Morsano di Strada",
+   "latitudine": 45.905556,
+   "longitudine": 13.213889,
+   "categoria": "STORIA",
+   "puntata": 1,
+   "file": "402195_1.ogg",
+   "secondi": 94,
+   "fonte": "https://it.wikipedia.org/?curid=402195",
+   "modello": "gemini-3.8-flash-lite-tts"
+  },
+  {
+   "chiave": 448140,
+   "titolo": "Malisana",
+   "latitudine": 45.816667,
+   "longitudine": 13.283333,
+   "categoria": "STORIA",
+   "puntata": 1,
+   "file": "448140_1.ogg",
+   "secondi": 93,
+   "fonte": "https://it.wikipedia.org/?curid=448140",
+   "modello": "gemini-3.8-flash-lite-tts"
+  },
+  {
    "chiave": 564657,
    "titolo": "Diga del Vajont",
    "latitudine": 46.267319,
@@ -443,6 +515,18 @@
    "fonte": "https://it.wikipedia.org/?curid=793150"
   },
   {
+   "chiave": 839059,
+   "titolo": "Strassoldo",
+   "latitudine": 45.86013,
+   "longitudine": 13.32234,
+   "categoria": "STORIA",
+   "puntata": 1,
+   "file": "839059_1.ogg",
+   "secondi": 102,
+   "fonte": "https://it.wikipedia.org/?curid=839059",
+   "modello": "gemini-3.8-flash-lite-tts"
+  },
+  {
    "chiave": 845368,
    "titolo": "Judrio",
    "latitudine": 45.8739,
@@ -452,6 +536,18 @@
    "file": "845368_1.ogg",
    "secondi": 84,
    "fonte": "https://it.wikipedia.org/?curid=845368"
+  },
+  {
+   "chiave": 859015,
+   "titolo": "Clauiano",
+   "latitudine": 45.93087,
+   "longitudine": 13.334,
+   "categoria": "STORIA",
+   "puntata": 1,
+   "file": "859015_1.ogg",
+   "secondi": 89,
+   "fonte": "https://it.wikipedia.org/?curid=859015",
+   "modello": "gemini-3.8-flash-lite-tts"
   },
   {
    "chiave": 963421,
@@ -588,6 +684,18 @@
    "fonte": "https://it.wikipedia.org/?curid=1753275"
   },
   {
+   "chiave": 1830834,
+   "titolo": "Natissa",
+   "latitudine": 45.736964,
+   "longitudine": 13.345407,
+   "categoria": "STORIA",
+   "puntata": 1,
+   "file": "1830834_1.ogg",
+   "secondi": 82,
+   "fonte": "https://it.wikipedia.org/?curid=1830834",
+   "modello": "gemini-3.8-flash-lite-tts"
+  },
+  {
    "chiave": 1873863,
    "titolo": "Bressa",
    "latitudine": 46.036389,
@@ -631,6 +739,18 @@
    "file": "2055473_1_b.ogg",
    "secondi": 87,
    "fonte": "https://it.wikipedia.org/?curid=2055473",
+   "modello": "gemini-3.8-flash-lite-tts"
+  },
+  {
+   "chiave": 2059816,
+   "titolo": "Chiesa del Santissimo Redentore (Palmanova)",
+   "latitudine": 45.906248,
+   "longitudine": 13.309666,
+   "categoria": "STORIA",
+   "puntata": 1,
+   "file": "2059816_1.ogg",
+   "secondi": 93,
+   "fonte": "https://it.wikipedia.org/?curid=2059816",
    "modello": "gemini-3.8-flash-lite-tts"
   },
   {
@@ -699,6 +819,18 @@
    "file": "2499758_1.ogg",
    "secondi": 90,
    "fonte": "https://it.wikipedia.org/?curid=2499758"
+  },
+  {
+   "chiave": 2536333,
+   "titolo": "Trivignano Udinese",
+   "latitudine": 45.95,
+   "longitudine": 13.333333,
+   "categoria": "STORIA",
+   "puntata": 1,
+   "file": "2536333_1.ogg",
+   "secondi": 84,
+   "fonte": "https://it.wikipedia.org/?curid=2536333",
+   "modello": "gemini-3.8-flash-lite-tts"
   },
   {
    "chiave": 2555880,
@@ -833,6 +965,18 @@
    "fonte": "https://it.wikipedia.org/?curid=2649200"
   },
   {
+   "chiave": 2664728,
+   "titolo": "Castello di Saciletto",
+   "latitudine": 45.84702,
+   "longitudine": 13.36602,
+   "categoria": "STORIA",
+   "puntata": 1,
+   "file": "2664728_1.ogg",
+   "secondi": 88,
+   "fonte": "https://it.wikipedia.org/?curid=2664728",
+   "modello": "gemini-3.8-flash-lite-tts"
+  },
+  {
    "chiave": 2834190,
    "titolo": "Castions di Strada",
    "latitudine": 45.9,
@@ -887,6 +1031,30 @@
    "file": "3556365_1.ogg",
    "secondi": 80,
    "fonte": "https://it.wikipedia.org/?curid=3556365"
+  },
+  {
+   "chiave": 3559592,
+   "titolo": "Aquileia (città antica)",
+   "latitudine": 45.773291,
+   "longitudine": 13.366509,
+   "categoria": "STORIA",
+   "puntata": 1,
+   "file": "3559592_1.ogg",
+   "secondi": 95,
+   "fonte": "https://it.wikipedia.org/?curid=3559592",
+   "modello": "gemini-3.8-flash-lite-tts"
+  },
+  {
+   "chiave": 3615654,
+   "titolo": "Foro romano di Aquileia",
+   "latitudine": 45.77352,
+   "longitudine": 13.36631,
+   "categoria": "STORIA",
+   "puntata": 1,
+   "file": "3615654_1.ogg",
+   "secondi": 92,
+   "fonte": "https://it.wikipedia.org/?curid=3615654",
+   "modello": "gemini-3.8-flash-lite-tts"
   },
   {
    "chiave": 3636643,
@@ -1022,6 +1190,18 @@
    "fonte": "https://it.wikipedia.org/?curid=4422029"
   },
   {
+   "chiave": 4446555,
+   "titolo": "Crauglio",
+   "latitudine": 45.881111,
+   "longitudine": 13.382222,
+   "categoria": "STORIA",
+   "puntata": 1,
+   "file": "4446555_1.ogg",
+   "secondi": 96,
+   "fonte": "https://it.wikipedia.org/?curid=4446555",
+   "modello": "gemini-3.8-flash-lite-tts"
+  },
+  {
    "chiave": 4513273,
    "titolo": "Chiesa di Sant'Antonio Abate (Udine)",
    "latitudine": 46.06413,
@@ -1066,6 +1246,18 @@
    "fonte": "https://it.wikipedia.org/?curid=4542461"
   },
   {
+   "chiave": 4672393,
+   "titolo": "Villa Iachia",
+   "latitudine": 45.836174,
+   "longitudine": 13.400786,
+   "categoria": "STORIA",
+   "puntata": 1,
+   "file": "4672393_1.ogg",
+   "secondi": 92,
+   "fonte": "https://it.wikipedia.org/?curid=4672393",
+   "modello": "gemini-3.8-flash-lite-tts"
+  },
+  {
    "chiave": 4763412,
    "titolo": "Biblioteca del liceo classico Jacopo Stellini",
    "latitudine": 46.066667,
@@ -1097,6 +1289,18 @@
    "file": "5002758_1.ogg",
    "secondi": 81,
    "fonte": "https://it.wikipedia.org/?curid=5002758"
+  },
+  {
+   "chiave": 5108294,
+   "titolo": "Nogaredo al Torre",
+   "latitudine": 45.91389,
+   "longitudine": 13.37778,
+   "categoria": "STORIA",
+   "puntata": 1,
+   "file": "5108294_1.ogg",
+   "secondi": 68,
+   "fonte": "https://it.wikipedia.org/?curid=5108294",
+   "modello": "gemini-3.8-flash-lite-tts"
   },
   {
    "chiave": 5235702,
@@ -1264,6 +1468,18 @@
    "fonte": "https://it.wikipedia.org/?curid=6643034"
   },
   {
+   "chiave": 6699725,
+   "titolo": "Fiumicello Villa Vicentina",
+   "latitudine": 45.783333,
+   "longitudine": 13.416667,
+   "categoria": "STORIA",
+   "puntata": 1,
+   "file": "6699725_1.ogg",
+   "secondi": 87,
+   "fonte": "https://it.wikipedia.org/?curid=6699725",
+   "modello": "gemini-3.8-flash-lite-tts"
+  },
+  {
    "chiave": 6795103,
    "titolo": "Cimitero militare britannico di Udine",
    "latitudine": 46.11636,
@@ -1318,6 +1534,18 @@
    "file": "7526752_1.ogg",
    "secondi": 82,
    "fonte": "https://it.wikipedia.org/?curid=7526752",
+   "modello": "gemini-3.8-flash-lite-tts"
+  },
+  {
+   "chiave": 7552176,
+   "titolo": "Sottoselva",
+   "latitudine": 45.91134,
+   "longitudine": 13.32416,
+   "categoria": "STORIA",
+   "puntata": 1,
+   "file": "7552176_1.ogg",
+   "secondi": 69,
+   "fonte": "https://it.wikipedia.org/?curid=7552176",
    "modello": "gemini-3.8-flash-lite-tts"
   },
   {
@@ -1472,6 +1700,18 @@
    "file": "7645155_1.ogg",
    "secondi": 77,
    "fonte": "https://it.wikipedia.org/?curid=7645155"
+  },
+  {
+   "chiave": 7645697,
+   "titolo": "Ialmicco",
+   "latitudine": 45.91333,
+   "longitudine": 13.34611,
+   "categoria": "STORIA",
+   "puntata": 1,
+   "file": "7645697_1.ogg",
+   "secondi": 67,
+   "fonte": "https://it.wikipedia.org/?curid=7645697",
+   "modello": "gemini-3.8-flash-lite-tts"
   },
   {
    "chiave": 7645725,
@@ -1635,6 +1875,18 @@
    "modello": "gemini-3.8-flash-lite-tts"
   },
   {
+   "chiave": 7694048,
+   "titolo": "Lavariano",
+   "latitudine": 45.95604,
+   "longitudine": 13.22825,
+   "categoria": "STORIA",
+   "puntata": 1,
+   "file": "7694048_1.ogg",
+   "secondi": 81,
+   "fonte": "https://it.wikipedia.org/?curid=7694048",
+   "modello": "gemini-3.8-flash-lite-tts"
+  },
+  {
    "chiave": 7696336,
    "titolo": "Chiesa di San Nicolò Vescovo (Strassoldo)",
    "latitudine": 45.860913,
@@ -1644,6 +1896,18 @@
    "file": "7696336_1_b.ogg",
    "secondi": 88,
    "fonte": "https://it.wikipedia.org/?curid=7696336",
+   "modello": "gemini-3.8-flash-lite-tts"
+  },
+  {
+   "chiave": 7696394,
+   "titolo": "Chiesa di San Marco Evangelista (Cuccana)",
+   "latitudine": 45.935286,
+   "longitudine": 13.230923,
+   "categoria": "STORIA",
+   "puntata": 1,
+   "file": "7696394_1.ogg",
+   "secondi": 83,
+   "fonte": "https://it.wikipedia.org/?curid=7696394",
    "modello": "gemini-3.8-flash-lite-tts"
   },
   {
@@ -1763,6 +2027,18 @@
    "file": "7765734_1_b.ogg",
    "secondi": 89,
    "fonte": "https://it.wikipedia.org/?curid=7765734",
+   "modello": "gemini-3.8-flash-lite-tts"
+  },
+  {
+   "chiave": 7784976,
+   "titolo": "Joannis",
+   "latitudine": 45.875916,
+   "longitudine": 13.34402,
+   "categoria": "STORIA",
+   "puntata": 1,
+   "file": "7784976_1.ogg",
+   "secondi": 88,
+   "fonte": "https://it.wikipedia.org/?curid=7784976",
    "modello": "gemini-3.8-flash-lite-tts"
   },
   {
@@ -2057,6 +2333,18 @@
    "fonte": "https://it.wikipedia.org/?curid=8814366"
   },
   {
+   "chiave": 8887664,
+   "titolo": "Piazza Grande (Palmanova)",
+   "latitudine": 45.9054,
+   "longitudine": 13.30998,
+   "categoria": "STORIA",
+   "puntata": 1,
+   "file": "8887664_1.ogg",
+   "secondi": 84,
+   "fonte": "https://it.wikipedia.org/?curid=8887664",
+   "modello": "gemini-3.8-flash-lite-tts"
+  },
+  {
    "chiave": 8893697,
    "titolo": "Monumento a Garibaldi (Udine)",
    "latitudine": 46.059824,
@@ -2165,6 +2453,18 @@
    "file": "9237919_1.ogg",
    "secondi": 95,
    "fonte": "https://it.wikipedia.org/?curid=9237919"
+  },
+  {
+   "chiave": 9253031,
+   "titolo": "Chiesa di Sant'Andrea Apostolo (San Canzian d'Isonzo)",
+   "latitudine": 45.810411,
+   "longitudine": 13.443792,
+   "categoria": "STORIA",
+   "puntata": 1,
+   "file": "9253031_1.ogg",
+   "secondi": 96,
+   "fonte": "https://it.wikipedia.org/?curid=9253031",
+   "modello": "gemini-3.8-flash-lite-tts"
   },
   {
    "chiave": 9254313,
@@ -2321,6 +2621,18 @@
    "file": "9807566_1.ogg",
    "secondi": 89,
    "fonte": "https://it.wikipedia.org/?curid=9807566"
+  },
+  {
+   "chiave": 9881898,
+   "titolo": "Merlana",
+   "latitudine": 45.95038,
+   "longitudine": 13.3099,
+   "categoria": "STORIA",
+   "puntata": 1,
+   "file": "9881898_1.ogg",
+   "secondi": 78,
+   "fonte": "https://it.wikipedia.org/?curid=9881898",
+   "modello": "gemini-3.8-flash-lite-tts"
   },
   {
    "chiave": 10526157,
