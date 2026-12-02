@@ -3579,6 +3579,18 @@
    "modello": "gemini-3.8-flash-lite-tts"
   },
   {
+   "chiave": 9493028,
+   "titolo": "Chiesa di San Leonardo (San Giorgio di Nogaro)",
+   "latitudine": 45.81632,
+   "longitudine": 13.218676,
+   "categoria": "STORIA",
+   "puntata": 2,
+   "file": "9493028_2.ogg",
+   "secondi": 90,
+   "fonte": "https://it.wikipedia.org/?curid=9493028",
+   "modello": "gemini-3.8-flash-lite-tts"
+  },
+  {
    "chiave": 9493355,
    "titolo": "Villa Gradenigo Sabbatini",
    "latitudine": 45.988002,
