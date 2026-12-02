@@ -2196,6 +2196,18 @@
    "modello": "gemini-3.8-flash-lite-tts"
   },
   {
+   "chiave": 7597168,
+   "titolo": "Chiesa di San Michele Arcangelo (Mereto di Capitolo)",
+   "latitudine": 45.922273,
+   "longitudine": 13.29523,
+   "categoria": "STORIA",
+   "puntata": 2,
+   "file": "7597168_2.ogg",
+   "secondi": 91,
+   "fonte": "https://it.wikipedia.org/?curid=7597168",
+   "modello": "gemini-3.8-flash-lite-tts"
+  },
+  {
    "chiave": 7611086,
    "titolo": "Chiesa di San Giorgio Martire (Bagnaria Arsa)",
    "latitudine": 45.8835,
@@ -2288,6 +2300,18 @@
    "puntata": 1,
    "file": "7639428_1.ogg",
    "secondi": 81,
+   "fonte": "https://it.wikipedia.org/?curid=7639428",
+   "modello": "gemini-3.8-flash-lite-tts"
+  },
+  {
+   "chiave": 7639428,
+   "titolo": "Chiesa di Sant'Agnese (Aiello del Friuli)",
+   "latitudine": 45.875755,
+   "longitudine": 13.345564,
+   "categoria": "STORIA",
+   "puntata": 2,
+   "file": "7639428_2.ogg",
+   "secondi": 79,
    "fonte": "https://it.wikipedia.org/?curid=7639428",
    "modello": "gemini-3.8-flash-lite-tts"
   },
@@ -2507,6 +2531,18 @@
    "puntata": 1,
    "file": "7690109_1.ogg",
    "secondi": 101,
+   "fonte": "https://it.wikipedia.org/?curid=7690109",
+   "modello": "gemini-3.8-flash-lite-tts"
+  },
+  {
+   "chiave": 7690109,
+   "titolo": "Chiesa di San Vincenzo (Porpetto)",
+   "latitudine": 45.860541,
+   "longitudine": 13.219831,
+   "categoria": "STORIA",
+   "puntata": 2,
+   "file": "7690109_2.ogg",
+   "secondi": 85,
    "fonte": "https://it.wikipedia.org/?curid=7690109",
    "modello": "gemini-3.8-flash-lite-tts"
   },
@@ -2845,6 +2881,18 @@
    "modello": "gemini-3.8-flash-lite-tts"
   },
   {
+   "chiave": 7872876,
+   "titolo": "Chiesa di Santa Maria Assunta (Torviscosa)",
+   "latitudine": 45.823189,
+   "longitudine": 13.276952,
+   "categoria": "STORIA",
+   "puntata": 2,
+   "file": "7872876_2.ogg",
+   "secondi": 79,
+   "fonte": "https://it.wikipedia.org/?curid=7872876",
+   "modello": "gemini-3.8-flash-lite-tts"
+  },
+  {
    "chiave": 7990329,
    "titolo": "Chiesa della Beata Vergine del Carmine (Ribis)",
    "latitudine": 46.139721,
@@ -2936,6 +2984,18 @@
    "modello": "gemini-3.8-flash-lite-tts"
   },
   {
+   "chiave": 8297863,
+   "titolo": "Villa Dora",
+   "latitudine": 45.831806,
+   "longitudine": 13.212583,
+   "categoria": "STORIA",
+   "puntata": 2,
+   "file": "8297863_2.ogg",
+   "secondi": 103,
+   "fonte": "https://it.wikipedia.org/?curid=8297863",
+   "modello": "gemini-3.8-flash-lite-tts"
+  },
+  {
    "chiave": 8373915,
    "titolo": "Parco botanico Friuli-Cormor",
    "latitudine": 46.083611,
@@ -3017,6 +3077,18 @@
    "modello": "gemini-3.8-flash-lite-tts"
   },
   {
+   "chiave": 8636127,
+   "titolo": "Chiesa di San Teodoro (Trivignano Udinese)",
+   "latitudine": 45.945874,
+   "longitudine": 13.339698,
+   "categoria": "STORIA",
+   "puntata": 2,
+   "file": "8636127_2.ogg",
+   "secondi": 104,
+   "fonte": "https://it.wikipedia.org/?curid=8636127",
+   "modello": "gemini-3.8-flash-lite-tts"
+  },
+  {
    "chiave": 8637909,
    "titolo": "Chiesa di San Giuseppe (Castions di Strada)",
    "latitudine": 45.908231,
@@ -3025,6 +3097,18 @@
    "puntata": 1,
    "file": "8637909_1.ogg",
    "secondi": 90,
+   "fonte": "https://it.wikipedia.org/?curid=8637909",
+   "modello": "gemini-3.8-flash-lite-tts"
+  },
+  {
+   "chiave": 8637909,
+   "titolo": "Chiesa di San Giuseppe (Castions di Strada)",
+   "latitudine": 45.908231,
+   "longitudine": 13.186203,
+   "categoria": "STORIA",
+   "puntata": 2,
+   "file": "8637909_2.ogg",
+   "secondi": 93,
    "fonte": "https://it.wikipedia.org/?curid=8637909",
    "modello": "gemini-3.8-flash-lite-tts"
   },
@@ -3142,6 +3226,18 @@
    "modello": "gemini-3.8-flash-lite-tts"
   },
   {
+   "chiave": 8814366,
+   "titolo": "Villa Pace (Campolongo Tapogliano)",
+   "latitudine": 45.875924,
+   "longitudine": 13.400579,
+   "categoria": "STORIA",
+   "puntata": 2,
+   "file": "8814366_2.ogg",
+   "secondi": 110,
+   "fonte": "https://it.wikipedia.org/?curid=8814366",
+   "modello": "gemini-3.8-flash-lite-tts"
+  },
+  {
    "chiave": 8887664,
    "titolo": "Piazza Grande (Palmanova)",
    "latitudine": 45.9054,
@@ -3173,6 +3269,18 @@
    "puntata": 1,
    "file": "8922569_1_b.ogg",
    "secondi": 86,
+   "fonte": "https://it.wikipedia.org/?curid=8922569",
+   "modello": "gemini-3.8-flash-lite-tts"
+  },
+  {
+   "chiave": 8922569,
+   "titolo": "Villa Settimini",
+   "latitudine": 45.809545,
+   "longitudine": 13.443858,
+   "categoria": "STORIA",
+   "puntata": 2,
+   "file": "8922569_2.ogg",
+   "secondi": 104,
    "fonte": "https://it.wikipedia.org/?curid=8922569",
    "modello": "gemini-3.8-flash-lite-tts"
   },
@@ -3255,6 +3363,18 @@
    "puntata": 1,
    "file": "9020905_1.ogg",
    "secondi": 97,
+   "fonte": "https://it.wikipedia.org/?curid=9020905",
+   "modello": "gemini-3.8-flash-lite-tts"
+  },
+  {
+   "chiave": 9020905,
+   "titolo": "Chiesa di San Giorgio Martire (San Giorgio di Nogaro)",
+   "latitudine": 45.831786,
+   "longitudine": 13.207612,
+   "categoria": "STORIA",
+   "puntata": 2,
+   "file": "9020905_2.ogg",
+   "secondi": 91,
    "fonte": "https://it.wikipedia.org/?curid=9020905",
    "modello": "gemini-3.8-flash-lite-tts"
   },
@@ -3353,6 +3473,18 @@
    "modello": "gemini-3.8-flash-lite-tts"
   },
   {
+   "chiave": 9400085,
+   "titolo": "Chiesa di Santa Maria delle Grazie (Castions di Strada)",
+   "latitudine": 45.90769,
+   "longitudine": 13.19125,
+   "categoria": "STORIA",
+   "puntata": 2,
+   "file": "9400085_2.ogg",
+   "secondi": 93,
+   "fonte": "https://it.wikipedia.org/?curid=9400085",
+   "modello": "gemini-3.8-flash-lite-tts"
+  },
+  {
    "chiave": 9407344,
    "titolo": "Chiesa di San Giuseppe (Tricesimo)",
    "latitudine": 46.150163,
@@ -3407,6 +3539,18 @@
    "puntata": 1,
    "file": "9486772_1.ogg",
    "secondi": 87,
+   "fonte": "https://it.wikipedia.org/?curid=9486772",
+   "modello": "gemini-3.8-flash-lite-tts"
+  },
+  {
+   "chiave": 9486772,
+   "titolo": "Chiesa di San Giorgio Martire (Trivignano Udinese)",
+   "latitudine": 45.92851,
+   "longitudine": 13.33301,
+   "categoria": "STORIA",
+   "puntata": 2,
+   "file": "9486772_2.ogg",
+   "secondi": 95,
    "fonte": "https://it.wikipedia.org/?curid=9486772",
    "modello": "gemini-3.8-flash-lite-tts"
   },
@@ -3488,6 +3632,18 @@
    "puntata": 1,
    "file": "9803786_1_b.ogg",
    "secondi": 78,
+   "fonte": "https://it.wikipedia.org/?curid=9803786",
+   "modello": "gemini-3.8-flash-lite-tts"
+  },
+  {
+   "chiave": 9803786,
+   "titolo": "Chiesa di San Canciano Martire (Gonars)",
+   "latitudine": 45.89704,
+   "longitudine": 13.23269,
+   "categoria": "STORIA",
+   "puntata": 2,
+   "file": "9803786_2.ogg",
+   "secondi": 101,
    "fonte": "https://it.wikipedia.org/?curid=9803786",
    "modello": "gemini-3.8-flash-lite-tts"
   },
