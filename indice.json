@@ -5129,6 +5129,45 @@
    "modello": "gemini-3.8-flash-lite-tts"
   },
   {
+   "chiave": 1000009000075,
+   "titolo": "Colline carniche da Raveo",
+   "latitudine": 46.447083,
+   "longitudine": 12.862077,
+   "categoria": "ESCURSIONE",
+   "puntata": 1,
+   "file": "1000009000075_9bf3c5fa_1.ogg",
+   "secondi": 57,
+   "impronta": "_9bf3c5fa",
+   "fonte": "turismofvg.it/it/active/tra-i-borghi-delle-colline-carniche",
+   "modello": "gemini-3.8-flash-lite-tts"
+  },
+  {
+   "chiave": 1000009000076,
+   "titolo": "Bosco Flobia al Passo del Pura",
+   "latitudine": 46.425746,
+   "longitudine": 12.741588,
+   "categoria": "ESCURSIONE",
+   "puntata": 1,
+   "file": "1000009000076_21fdc91_1.ogg",
+   "secondi": 57,
+   "impronta": "_21fdc91",
+   "fonte": "turismofvg.it/it/outdoor/sentiero-didattico-del-bosco-flobia-al-passo-del-pura",
+   "modello": "gemini-3.8-flash-lite-tts"
+  },
+  {
+   "chiave": 1000009000080,
+   "titolo": "Laghi di Fusine",
+   "latitudine": 46.48848,
+   "longitudine": 13.6728,
+   "categoria": "ESCURSIONE",
+   "puntata": 1,
+   "file": "1000009000080_ae54191c_1.ogg",
+   "secondi": 57,
+   "impronta": "_ae54191c",
+   "fonte": "turismofvg.it/it/active/anello-dei-laghi-di-fusine",
+   "modello": "gemini-3.8-flash-lite-tts"
+  },
+  {
    "chiave": 1000009000081,
    "titolo": "Lago del Predil",
    "latitudine": 46.42623,
@@ -5142,6 +5181,19 @@
    "modello": "gemini-3.8-flash-lite-tts"
   },
   {
+   "chiave": 1000009000082,
+   "titolo": "Monte Lussari dal Sentiero del Pellegrino",
+   "latitudine": 46.50519,
+   "longitudine": 13.539658,
+   "categoria": "ESCURSIONE",
+   "puntata": 1,
+   "file": "1000009000082_b5375a44_1.ogg",
+   "secondi": 59,
+   "impronta": "_b5375a44",
+   "fonte": "turismofvg.it/it/active/monte-lussari-lungo-il-sentiero-del-pellegrino",
+   "modello": "gemini-3.8-flash-lite-tts"
+  },
+  {
    "chiave": 1000009000083,
    "titolo": "Val Saisera",
    "latitudine": 46.4896153,
@@ -5152,6 +5204,32 @@
    "secondi": 66,
    "impronta": "_ab0755ac",
    "fonte": "turismofvg.it/montagna365/itinerari-trekking/sentiero-degli-alberi-di-risonanza",
+   "modello": "gemini-3.8-flash-lite-tts"
+  },
+  {
+   "chiave": 1000009000084,
+   "titolo": "Val Bartolo",
+   "latitudine": 46.510668,
+   "longitudine": 13.547917,
+   "categoria": "ESCURSIONE",
+   "puntata": 1,
+   "file": "1000009000084_24f4b01_1.ogg",
+   "secondi": 56,
+   "impronta": "_24f4b01",
+   "fonte": "turismofvg.it/it/active/val-bartolo",
+   "modello": "gemini-3.8-flash-lite-tts"
+  },
+  {
+   "chiave": 1000009000085,
+   "titolo": "Orrido dello Slizza",
+   "latitudine": 46.5054287,
+   "longitudine": 13.5720146,
+   "categoria": "ESCURSIONE",
+   "puntata": 1,
+   "file": "1000009000085_d12ad941_1.ogg",
+   "secondi": 54,
+   "impronta": "_d12ad941",
+   "fonte": "montagnadiviaggi.it/2025/12/orrido-dello-slizza-tarvisio-come-arrivare-sentiero.html; siviaggia.it",
    "modello": "gemini-3.8-flash-lite-tts"
   },
   {
