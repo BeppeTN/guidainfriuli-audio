@@ -5142,6 +5142,19 @@
    "modello": "gemini-3.8-flash-lite-tts"
   },
   {
+   "chiave": 1000009000083,
+   "titolo": "Val Saisera",
+   "latitudine": 46.4896153,
+   "longitudine": 13.4915792,
+   "categoria": "ESCURSIONE",
+   "puntata": 1,
+   "file": "1000009000083_ab0755ac_1.ogg",
+   "secondi": 66,
+   "impronta": "_ab0755ac",
+   "fonte": "turismofvg.it/montagna365/itinerari-trekking/sentiero-degli-alberi-di-risonanza",
+   "modello": "gemini-3.8-flash-lite-tts"
+  },
+  {
    "chiave": 1000009000086,
    "titolo": "Fontanone di Goriuda",
    "latitudine": 46.395278,
@@ -5165,6 +5178,19 @@
    "secondi": 53,
    "impronta": "_cfdef776",
    "fonte": "turismofvg.it/it/active/ta-lipa-pot-percorso-breve",
+   "modello": "gemini-3.8-flash-lite-tts"
+  },
+  {
+   "chiave": 1000009000088,
+   "titolo": "Lago di Barcis",
+   "latitudine": 46.189437,
+   "longitudine": 12.57774,
+   "categoria": "ESCURSIONE",
+   "puntata": 1,
+   "file": "1000009000088_91096f87_1.ogg",
+   "secondi": 63,
+   "impronta": "_91096f87",
+   "fonte": "turismofvg.it/it/active/anello-del-lago-di-barcis",
    "modello": "gemini-3.8-flash-lite-tts"
   },
   {
