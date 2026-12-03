@@ -64,7 +64,9 @@ STILE_VOCE = ("Warm, natural Italian storyteller for a travel audio guide. "
 SECONDI_TRA_VOCI = int(os.environ.get("SECONDI_TRA_VOCI", "21"))  # la quota gratuita concede circa tre letture al minuto
 
 # Le parole che le voci leggono male, con la grafia che le fa pronunciare bene.
-PRONUNCE = [("Marina Julia", "Marina Iulia")]
+PRONUNCE = [("Marina Julia", "Marina Iulia"),
+            # Senza l'accento la voce a volte salta la "i" e dice "Aquilea".
+            ("Aquileia", "Aquilèia")]
 
 ISTRUZIONI = {}
 ISTRUZIONI[1] = """Sei la voce narrante di un'audioguida per chi viaggia in auto in Friuli Venezia Giulia: un compagno di viaggio colto e simpatico, che fa passare il tempo raccontando.
