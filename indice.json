@@ -2292,6 +2292,18 @@
    "modello": "gemini-3.8-flash-lite-tts"
   },
   {
+   "chiave": 7637178,
+   "titolo": "Chiesa di Santa Maria (Villa Vicentina)",
+   "latitudine": 45.816807,
+   "longitudine": 13.394533,
+   "categoria": "STORIA",
+   "puntata": 2,
+   "file": "7637178_2.ogg",
+   "secondi": 102,
+   "fonte": "https://it.wikipedia.org/?curid=7637178",
+   "modello": "gemini-3.8-flash-lite-tts"
+  },
+  {
    "chiave": 7639428,
    "titolo": "Chiesa di Sant'Agnese (Aiello del Friuli)",
    "latitudine": 45.875755,
@@ -3344,6 +3356,18 @@
    "modello": "gemini-3.8-flash-lite-tts"
   },
   {
+   "chiave": 9017770,
+   "titolo": "Chiesa di Sant'Andrea Apostolo (Bagnaria Arsa)",
+   "latitudine": 45.887162,
+   "longitudine": 13.299543,
+   "categoria": "STORIA",
+   "puntata": 2,
+   "file": "9017770_2.ogg",
+   "secondi": 103,
+   "fonte": "https://it.wikipedia.org/?curid=9017770",
+   "modello": "gemini-3.8-flash-lite-tts"
+  },
+  {
    "chiave": 9019877,
    "titolo": "Chiesa di Santa Maria Assunta (Martignacco)",
    "latitudine": 46.096141,
@@ -3508,6 +3532,18 @@
    "modello": "gemini-3.8-flash-lite-tts"
   },
   {
+   "chiave": 9482269,
+   "titolo": "Chiesa di Santa Maria Maddalena (Palmanova)",
+   "latitudine": 45.91289,
+   "longitudine": 13.34565,
+   "categoria": "STORIA",
+   "puntata": 2,
+   "file": "9482269_2.ogg",
+   "secondi": 103,
+   "fonte": "https://it.wikipedia.org/?curid=9482269",
+   "modello": "gemini-3.8-flash-lite-tts"
+  },
+  {
    "chiave": 9483059,
    "titolo": "Chiesa di San Michele Arcangelo (Pozzuolo del Friuli)",
    "latitudine": 46.01616,
@@ -3621,6 +3657,18 @@
    "puntata": 1,
    "file": "9505462_1_b.ogg",
    "secondi": 94,
+   "fonte": "https://it.wikipedia.org/?curid=9505462",
+   "modello": "gemini-3.8-flash-lite-tts"
+  },
+  {
+   "chiave": 9505462,
+   "titolo": "Chiesa di San Leonardo (San Giovanni al Natisone)",
+   "latitudine": 45.93945,
+   "longitudine": 13.39562,
+   "categoria": "STORIA",
+   "puntata": 2,
+   "file": "9505462_2.ogg",
+   "secondi": 88,
    "fonte": "https://it.wikipedia.org/?curid=9505462",
    "modello": "gemini-3.8-flash-lite-tts"
   },
