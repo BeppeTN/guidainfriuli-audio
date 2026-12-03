@@ -10,8 +10,8 @@
    "longitudine": 13.366667,
    "categoria": "STORIA",
    "puntata": 1,
-   "file": "27482_1_b.ogg",
-   "secondi": 87,
+   "file": "27482_1_b_b.ogg",
+   "secondi": 85,
    "fonte": "https://it.wikipedia.org/?curid=27482",
    "modello": "gemini-3.8-flash-lite-tts"
   },
@@ -22,8 +22,8 @@
    "longitudine": 13.366667,
    "categoria": "STORIA",
    "puntata": 2,
-   "file": "27482_2.ogg",
-   "secondi": 110,
+   "file": "27482_2_b.ogg",
+   "secondi": 109,
    "fonte": "https://it.wikipedia.org/?curid=27482",
    "modello": "gemini-3.8-flash-lite-tts"
   },
@@ -104,8 +104,8 @@
    "longitudine": 13.335,
    "categoria": "STORIA",
    "puntata": 1,
-   "file": "35433_1.ogg",
-   "secondi": 92,
+   "file": "35433_1_b.ogg",
+   "secondi": 89,
    "fonte": "https://it.wikipedia.org/?curid=35433",
    "modello": "gemini-3.8-flash-lite-tts"
   },
