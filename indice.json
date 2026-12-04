@@ -500,9 +500,10 @@
    "longitudine": 13.216667,
    "categoria": "STORIA",
    "puntata": 1,
-   "file": "36972_1.ogg",
-   "secondi": 85,
-   "fonte": "https://it.wikipedia.org/?curid=36972"
+   "file": "36972_1_b.ogg",
+   "secondi": 89,
+   "fonte": "https://it.wikipedia.org/?curid=36972",
+   "modello": "gemini-3.8-flash-lite-tts"
   },
   {
    "chiave": 36997,
@@ -571,9 +572,10 @@
    "longitudine": 12.328889,
    "categoria": "STORIA",
    "puntata": 1,
-   "file": "48711_1.ogg",
-   "secondi": 92,
-   "fonte": "https://it.wikipedia.org/?curid=48711"
+   "file": "48711_1_b.ogg",
+   "secondi": 95,
+   "fonte": "https://it.wikipedia.org/?curid=48711",
+   "modello": "gemini-3.8-flash-lite-tts"
   },
   {
    "chiave": 66849,
@@ -4165,6 +4167,30 @@
    "file": "10738166_1.ogg",
    "secondi": 82,
    "fonte": "https://it.wikipedia.org/?curid=10738166"
+  },
+  {
+   "chiave": 800000001,
+   "titolo": "Chiesa Madre di San Michele Arcangelo",
+   "latitudine": 45.8213,
+   "longitudine": 13.3394,
+   "categoria": "STORIA",
+   "puntata": 1,
+   "file": "800000001_1.ogg",
+   "secondi": 89,
+   "fonte": "https://www.prolococervignanofvg.it/chiesa-di-san-michele-arcangelo/",
+   "modello": "gemini-3.8-flash-lite-tts"
+  },
+  {
+   "chiave": 800000001,
+   "titolo": "Chiesa Madre di San Michele Arcangelo",
+   "latitudine": 45.8213,
+   "longitudine": 13.3394,
+   "categoria": "STORIA",
+   "puntata": 2,
+   "file": "800000001_2.ogg",
+   "secondi": 108,
+   "fonte": "https://www.prolococervignanofvg.it/chiesa-di-san-michele-arcangelo/",
+   "modello": "gemini-3.8-flash-lite-tts"
   },
   {
    "chiave": 1000009000001,
