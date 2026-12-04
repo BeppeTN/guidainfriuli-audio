@@ -5155,6 +5155,45 @@
    "modello": "gemini-3.8-flash-lite-tts"
   },
   {
+   "chiave": 1000009000077,
+   "titolo": "Lago di Sauris",
+   "latitudine": 46.448796,
+   "longitudine": 12.736178,
+   "categoria": "ESCURSIONE",
+   "puntata": 1,
+   "file": "1000009000077_2bddfbeb_1.ogg",
+   "secondi": 55,
+   "impronta": "_2bddfbeb",
+   "fonte": "turismofvg.it/it/outdoor/lago-panoramico-la-maina-pamelouche-mulini-1d",
+   "modello": "gemini-3.8-flash-lite-tts"
+  },
+  {
+   "chiave": 1000009000078,
+   "titolo": "Lago Volaia",
+   "latitudine": 46.591932,
+   "longitudine": 12.868,
+   "categoria": "ESCURSIONE",
+   "puntata": 1,
+   "file": "1000009000078_23e5a534_1.ogg",
+   "secondi": 59,
+   "impronta": "_23e5a534",
+   "fonte": "turismofvg.it/it/outdoor/lago-volaia",
+   "modello": "gemini-3.8-flash-lite-tts"
+  },
+  {
+   "chiave": 1000009000079,
+   "titolo": "Lungo il Tagliamento a Forni di Sopra",
+   "latitudine": 46.424077,
+   "longitudine": 12.578473,
+   "categoria": "ESCURSIONE",
+   "puntata": 1,
+   "file": "1000009000079_c1dacad6_1.ogg",
+   "secondi": 58,
+   "impronta": "_c1dacad6",
+   "fonte": "turismofvg.it/it/active/anello-lungo-il-fiume-tagliamento",
+   "modello": "gemini-3.8-flash-lite-tts"
+  },
+  {
    "chiave": 1000009000080,
    "titolo": "Laghi di Fusine",
    "latitudine": 46.48848,
@@ -5360,6 +5399,19 @@
    "secondi": 57,
    "impronta": "_595dc424",
    "fonte": "turismofvg.it/it/active/anello-alla-scoperta-del-guado-del-cunath-e-forra-dell-artugna",
+   "modello": "gemini-3.8-flash-lite-tts"
+  },
+  {
+   "chiave": 1000009000096,
+   "titolo": "Diga del Vajont e Casso",
+   "latitudine": 46.268,
+   "longitudine": 12.332,
+   "categoria": "ESCURSIONE",
+   "puntata": 1,
+   "file": "1000009000096_cd95364b_1.ogg",
+   "secondi": 48,
+   "impronta": "_cd95364b",
+   "fonte": "parcodolomitifriulane.it (scheda Sentiero Moliesa)",
    "modello": "gemini-3.8-flash-lite-tts"
   },
   {
