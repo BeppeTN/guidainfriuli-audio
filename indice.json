@@ -584,9 +584,10 @@
    "longitudine": 13.299,
    "categoria": "STORIA",
    "puntata": 1,
-   "file": "66849_1.ogg",
-   "secondi": 104,
-   "fonte": "https://it.wikipedia.org/?curid=66849"
+   "file": "66849_1_b.ogg",
+   "secondi": 99,
+   "fonte": "https://it.wikipedia.org/?curid=66849",
+   "modello": "gemini-3.8-flash-lite-tts"
   },
   {
    "chiave": 73417,
@@ -724,9 +725,10 @@
    "longitudine": 13.6193,
    "categoria": "STORIA",
    "puntata": 1,
-   "file": "303445_1.ogg",
-   "secondi": 90,
-   "fonte": "https://it.wikipedia.org/?curid=303445"
+   "file": "303445_1_b.ogg",
+   "secondi": 95,
+   "fonte": "https://it.wikipedia.org/?curid=303445",
+   "modello": "gemini-3.8-flash-lite-tts"
   },
   {
    "chiave": 339068,
@@ -735,9 +737,10 @@
    "longitudine": 13.489722,
    "categoria": "STORIA",
    "puntata": 1,
-   "file": "339068_1.ogg",
-   "secondi": 91,
-   "fonte": "https://it.wikipedia.org/?curid=339068"
+   "file": "339068_1_b.ogg",
+   "secondi": 88,
+   "fonte": "https://it.wikipedia.org/?curid=339068",
+   "modello": "gemini-3.8-flash-lite-tts"
   },
   {
    "chiave": 365499,
@@ -842,9 +845,10 @@
    "longitudine": 12.329261,
    "categoria": "STORIA",
    "puntata": 1,
-   "file": "564657_1.ogg",
-   "secondi": 109,
-   "fonte": "https://it.wikipedia.org/?curid=564657"
+   "file": "564657_1_b.ogg",
+   "secondi": 113,
+   "fonte": "https://it.wikipedia.org/?curid=564657",
+   "modello": "gemini-3.8-flash-lite-tts"
   },
   {
    "chiave": 589711,
@@ -1112,9 +1116,10 @@
    "longitudine": 13.23568,
    "categoria": "STORIA",
    "puntata": 1,
-   "file": "1323334_1.ogg",
-   "secondi": 90,
-   "fonte": "https://it.wikipedia.org/?curid=1323334"
+   "file": "1323334_1_b.ogg",
+   "secondi": 85,
+   "fonte": "https://it.wikipedia.org/?curid=1323334",
+   "modello": "gemini-3.8-flash-lite-tts"
   },
   {
    "chiave": 1351510,
@@ -1178,9 +1183,10 @@
    "longitudine": 12.6563,
    "categoria": "STORIA",
    "puntata": 1,
-   "file": "1753275_1.ogg",
-   "secondi": 97,
-   "fonte": "https://it.wikipedia.org/?curid=1753275"
+   "file": "1753275_1_b.ogg",
+   "secondi": 89,
+   "fonte": "https://it.wikipedia.org/?curid=1753275",
+   "modello": "gemini-3.8-flash-lite-tts"
   },
   {
    "chiave": 1830834,
@@ -1236,9 +1242,10 @@
    "longitudine": 13.14214,
    "categoria": "STORIA",
    "puntata": 1,
-   "file": "1891950_1.ogg",
-   "secondi": 98,
-   "fonte": "https://it.wikipedia.org/?curid=1891950"
+   "file": "1891950_1_b.ogg",
+   "secondi": 95,
+   "fonte": "https://it.wikipedia.org/?curid=1891950",
+   "modello": "gemini-3.8-flash-lite-tts"
   },
   {
    "chiave": 2055473,
@@ -1329,9 +1336,10 @@
    "longitudine": 13.2,
    "categoria": "STORIA",
    "puntata": 1,
-   "file": "2206783_1.ogg",
-   "secondi": 97,
-   "fonte": "https://it.wikipedia.org/?curid=2206783"
+   "file": "2206783_1_b.ogg",
+   "secondi": 101,
+   "fonte": "https://it.wikipedia.org/?curid=2206783",
+   "modello": "gemini-3.8-flash-lite-tts"
   },
   {
    "chiave": 2304145,
@@ -1340,9 +1348,10 @@
    "longitudine": 13.183333,
    "categoria": "STORIA",
    "puntata": 1,
-   "file": "2304145_1.ogg",
-   "secondi": 81,
-   "fonte": "https://it.wikipedia.org/?curid=2304145"
+   "file": "2304145_1_b.ogg",
+   "secondi": 78,
+   "fonte": "https://it.wikipedia.org/?curid=2304145",
+   "modello": "gemini-3.8-flash-lite-tts"
   },
   {
    "chiave": 2435029,
@@ -1375,9 +1384,10 @@
    "longitudine": 13.770278,
    "categoria": "STORIA",
    "puntata": 1,
-   "file": "2499758_1.ogg",
-   "secondi": 90,
-   "fonte": "https://it.wikipedia.org/?curid=2499758"
+   "file": "2499758_1_b.ogg",
+   "secondi": 85,
+   "fonte": "https://it.wikipedia.org/?curid=2499758",
+   "modello": "gemini-3.8-flash-lite-tts"
   },
   {
    "chiave": 2536333,
@@ -1434,9 +1444,10 @@
    "longitudine": 13.187778,
    "categoria": "STORIA",
    "puntata": 1,
-   "file": "2560519_1.ogg",
-   "secondi": 79,
-   "fonte": "https://it.wikipedia.org/?curid=2560519"
+   "file": "2560519_1_b.ogg",
+   "secondi": 78,
+   "fonte": "https://it.wikipedia.org/?curid=2560519",
+   "modello": "gemini-3.8-flash-lite-tts"
   },
   {
    "chiave": 2562385,
@@ -1445,9 +1456,10 @@
    "longitudine": 13.23998,
    "categoria": "STORIA",
    "puntata": 1,
-   "file": "2562385_1.ogg",
-   "secondi": 86,
-   "fonte": "https://it.wikipedia.org/?curid=2562385"
+   "file": "2562385_1_b.ogg",
+   "secondi": 89,
+   "fonte": "https://it.wikipedia.org/?curid=2562385",
+   "modello": "gemini-3.8-flash-lite-tts"
   },
   {
    "chiave": 2562394,
@@ -1456,9 +1468,10 @@
    "longitudine": 13.240056,
    "categoria": "STORIA",
    "puntata": 1,
-   "file": "2562394_1.ogg",
-   "secondi": 89,
-   "fonte": "https://it.wikipedia.org/?curid=2562394"
+   "file": "2562394_1_b.ogg",
+   "secondi": 83,
+   "fonte": "https://it.wikipedia.org/?curid=2562394",
+   "modello": "gemini-3.8-flash-lite-tts"
   },
   {
    "chiave": 2562429,
@@ -1500,9 +1513,10 @@
    "longitudine": 13.229183,
    "categoria": "STORIA",
    "puntata": 1,
-   "file": "2567194_1.ogg",
-   "secondi": 84,
-   "fonte": "https://it.wikipedia.org/?curid=2567194"
+   "file": "2567194_1_b.ogg",
+   "secondi": 85,
+   "fonte": "https://it.wikipedia.org/?curid=2567194",
+   "modello": "gemini-3.8-flash-lite-tts"
   },
   {
    "chiave": 2574519,
@@ -1522,9 +1536,10 @@
    "longitudine": 13.236072,
    "categoria": "STORIA",
    "puntata": 1,
-   "file": "2575970_1.ogg",
-   "secondi": 82,
-   "fonte": "https://it.wikipedia.org/?curid=2575970"
+   "file": "2575970_1_b.ogg",
+   "secondi": 85,
+   "fonte": "https://it.wikipedia.org/?curid=2575970",
+   "modello": "gemini-3.8-flash-lite-tts"
   },
   {
    "chiave": 2621525,
@@ -1533,9 +1548,10 @@
    "longitudine": 13.233333,
    "categoria": "STORIA",
    "puntata": 1,
-   "file": "2621525_1.ogg",
-   "secondi": 93,
-   "fonte": "https://it.wikipedia.org/?curid=2621525"
+   "file": "2621525_1_b.ogg",
+   "secondi": 96,
+   "fonte": "https://it.wikipedia.org/?curid=2621525",
+   "modello": "gemini-3.8-flash-lite-tts"
   },
   {
    "chiave": 2631061,
@@ -1650,9 +1666,10 @@
    "longitudine": 13.804167,
    "categoria": "STORIA",
    "puntata": 1,
-   "file": "2840276_1.ogg",
-   "secondi": 87,
-   "fonte": "https://it.wikipedia.org/?curid=2840276"
+   "file": "2840276_1_b.ogg",
+   "secondi": 85,
+   "fonte": "https://it.wikipedia.org/?curid=2840276",
+   "modello": "gemini-3.8-flash-lite-tts"
   },
   {
    "chiave": 3191010,
@@ -1685,9 +1702,10 @@
    "longitudine": 13.276944,
    "categoria": "STORIA",
    "puntata": 1,
-   "file": "3406409_1.ogg",
-   "secondi": 62,
-   "fonte": "https://it.wikipedia.org/?curid=3406409"
+   "file": "3406409_1_b.ogg",
+   "secondi": 60,
+   "fonte": "https://it.wikipedia.org/?curid=3406409",
+   "modello": "gemini-3.8-flash-lite-tts"
   },
   {
    "chiave": 3556365,
@@ -1696,9 +1714,10 @@
    "longitudine": 13.179167,
    "categoria": "STORIA",
    "puntata": 1,
-   "file": "3556365_1.ogg",
-   "secondi": 80,
-   "fonte": "https://it.wikipedia.org/?curid=3556365"
+   "file": "3556365_1_b.ogg",
+   "secondi": 84,
+   "fonte": "https://it.wikipedia.org/?curid=3556365",
+   "modello": "gemini-3.8-flash-lite-tts"
   },
   {
    "chiave": 3559592,
@@ -1767,9 +1786,10 @@
    "longitudine": 13.233333,
    "categoria": "STORIA",
    "puntata": 1,
-   "file": "3636643_1.ogg",
-   "secondi": 83,
-   "fonte": "https://it.wikipedia.org/?curid=3636643"
+   "file": "3636643_1_b.ogg",
+   "secondi": 82,
+   "fonte": "https://it.wikipedia.org/?curid=3636643",
+   "modello": "gemini-3.8-flash-lite-tts"
   },
   {
    "chiave": 3857345,
@@ -1883,9 +1903,10 @@
    "longitudine": 13.332178,
    "categoria": "STORIA",
    "puntata": 1,
-   "file": "4185068_1.ogg",
-   "secondi": 88,
-   "fonte": "https://it.wikipedia.org/?curid=4185068"
+   "file": "4185068_1_b.ogg",
+   "secondi": 89,
+   "fonte": "https://it.wikipedia.org/?curid=4185068",
+   "modello": "gemini-3.8-flash-lite-tts"
   },
   {
    "chiave": 4188184,
@@ -1894,9 +1915,10 @@
    "longitudine": 13.232811,
    "categoria": "STORIA",
    "puntata": 1,
-   "file": "4188184_1.ogg",
-   "secondi": 87,
-   "fonte": "https://it.wikipedia.org/?curid=4188184"
+   "file": "4188184_1_b.ogg",
+   "secondi": 88,
+   "fonte": "https://it.wikipedia.org/?curid=4188184",
+   "modello": "gemini-3.8-flash-lite-tts"
   },
   {
    "chiave": 4189675,
@@ -1905,9 +1927,10 @@
    "longitudine": 13.2372,
    "categoria": "STORIA",
    "puntata": 1,
-   "file": "4189675_1.ogg",
-   "secondi": 83,
-   "fonte": "https://it.wikipedia.org/?curid=4189675"
+   "file": "4189675_1_b.ogg",
+   "secondi": 87,
+   "fonte": "https://it.wikipedia.org/?curid=4189675",
+   "modello": "gemini-3.8-flash-lite-tts"
   },
   {
    "chiave": 4209673,
@@ -1985,9 +2008,10 @@
    "longitudine": 13.23988,
    "categoria": "STORIA",
    "puntata": 1,
-   "file": "4513273_1.ogg",
-   "secondi": 96,
-   "fonte": "https://it.wikipedia.org/?curid=4513273"
+   "file": "4513273_1_b.ogg",
+   "secondi": 92,
+   "fonte": "https://it.wikipedia.org/?curid=4513273",
+   "modello": "gemini-3.8-flash-lite-tts"
   },
   {
    "chiave": 4518421,
@@ -2065,9 +2089,10 @@
    "longitudine": 13.239722,
    "categoria": "STORIA",
    "puntata": 1,
-   "file": "4763412_1.ogg",
+   "file": "4763412_1_b.ogg",
    "secondi": 84,
-   "fonte": "https://it.wikipedia.org/?curid=4763412"
+   "fonte": "https://it.wikipedia.org/?curid=4763412",
+   "modello": "gemini-3.8-flash-lite-tts"
   },
   {
    "chiave": 4942123,
@@ -2076,9 +2101,10 @@
    "longitudine": 13.276972,
    "categoria": "STORIA",
    "puntata": 1,
-   "file": "4942123_1.ogg",
-   "secondi": 90,
-   "fonte": "https://it.wikipedia.org/?curid=4942123"
+   "file": "4942123_1_b.ogg",
+   "secondi": 85,
+   "fonte": "https://it.wikipedia.org/?curid=4942123",
+   "modello": "gemini-3.8-flash-lite-tts"
   },
   {
    "chiave": 5002758,
@@ -2087,9 +2113,10 @@
    "longitudine": 13.234415,
    "categoria": "STORIA",
    "puntata": 1,
-   "file": "5002758_1.ogg",
-   "secondi": 81,
-   "fonte": "https://it.wikipedia.org/?curid=5002758"
+   "file": "5002758_1_b.ogg",
+   "secondi": 88,
+   "fonte": "https://it.wikipedia.org/?curid=5002758",
+   "modello": "gemini-3.8-flash-lite-tts"
   },
   {
    "chiave": 5108294,
@@ -2110,9 +2137,10 @@
    "longitudine": 13.241778,
    "categoria": "STORIA",
    "puntata": 1,
-   "file": "5235702_1.ogg",
-   "secondi": 92,
-   "fonte": "https://it.wikipedia.org/?curid=5235702"
+   "file": "5235702_1_b.ogg",
+   "secondi": 89,
+   "fonte": "https://it.wikipedia.org/?curid=5235702",
+   "modello": "gemini-3.8-flash-lite-tts"
   },
   {
    "chiave": 5258084,
@@ -2121,9 +2149,10 @@
    "longitudine": 13.35402,
    "categoria": "STORIA",
    "puntata": 1,
-   "file": "5258084_1.ogg",
+   "file": "5258084_1_b.ogg",
    "secondi": 92,
-   "fonte": "https://it.wikipedia.org/?curid=5258084"
+   "fonte": "https://it.wikipedia.org/?curid=5258084",
+   "modello": "gemini-3.8-flash-lite-tts"
   },
   {
    "chiave": 5269207,
@@ -2132,9 +2161,10 @@
    "longitudine": 13.316611,
    "categoria": "STORIA",
    "puntata": 1,
-   "file": "5269207_1.ogg",
-   "secondi": 81,
-   "fonte": "https://it.wikipedia.org/?curid=5269207"
+   "file": "5269207_1_b.ogg",
+   "secondi": 83,
+   "fonte": "https://it.wikipedia.org/?curid=5269207",
+   "modello": "gemini-3.8-flash-lite-tts"
   },
   {
    "chiave": 5284543,
@@ -2154,9 +2184,10 @@
    "longitudine": 13.268178,
    "categoria": "STORIA",
    "puntata": 1,
-   "file": "5339390_1.ogg",
-   "secondi": 79,
-   "fonte": "https://it.wikipedia.org/?curid=5339390"
+   "file": "5339390_1_b.ogg",
+   "secondi": 83,
+   "fonte": "https://it.wikipedia.org/?curid=5339390",
+   "modello": "gemini-3.8-flash-lite-tts"
   },
   {
    "chiave": 5485087,
@@ -2165,9 +2196,10 @@
    "longitudine": 13.235492,
    "categoria": "STORIA",
    "puntata": 1,
-   "file": "5485087_1.ogg",
-   "secondi": 82,
-   "fonte": "https://it.wikipedia.org/?curid=5485087"
+   "file": "5485087_1_b.ogg",
+   "secondi": 83,
+   "fonte": "https://it.wikipedia.org/?curid=5485087",
+   "modello": "gemini-3.8-flash-lite-tts"
   },
   {
    "chiave": 5492014,
@@ -2176,9 +2208,10 @@
    "longitudine": 13.305167,
    "categoria": "STORIA",
    "puntata": 1,
-   "file": "5492014_1.ogg",
-   "secondi": 80,
-   "fonte": "https://it.wikipedia.org/?curid=5492014"
+   "file": "5492014_1_b.ogg",
+   "secondi": 77,
+   "fonte": "https://it.wikipedia.org/?curid=5492014",
+   "modello": "gemini-3.8-flash-lite-tts"
   },
   {
    "chiave": 5579436,
@@ -2244,9 +2277,10 @@
    "longitudine": 13.173889,
    "categoria": "STORIA",
    "puntata": 1,
-   "file": "6285978_1.ogg",
-   "secondi": 94,
-   "fonte": "https://it.wikipedia.org/?curid=6285978"
+   "file": "6285978_1_b.ogg",
+   "secondi": 87,
+   "fonte": "https://it.wikipedia.org/?curid=6285978",
+   "modello": "gemini-3.8-flash-lite-tts"
   },
   {
    "chiave": 6508458,
@@ -2255,9 +2289,10 @@
    "longitudine": 13.186306,
    "categoria": "STORIA",
    "puntata": 1,
-   "file": "6508458_1.ogg",
-   "secondi": 92,
-   "fonte": "https://it.wikipedia.org/?curid=6508458"
+   "file": "6508458_1_b.ogg",
+   "secondi": 87,
+   "fonte": "https://it.wikipedia.org/?curid=6508458",
+   "modello": "gemini-3.8-flash-lite-tts"
   },
   {
    "chiave": 6639019,
@@ -2266,9 +2301,10 @@
    "longitudine": 13.302781,
    "categoria": "STORIA",
    "puntata": 1,
-   "file": "6639019_1.ogg",
-   "secondi": 82,
-   "fonte": "https://it.wikipedia.org/?curid=6639019"
+   "file": "6639019_1_b.ogg",
+   "secondi": 78,
+   "fonte": "https://it.wikipedia.org/?curid=6639019",
+   "modello": "gemini-3.8-flash-lite-tts"
   },
   {
    "chiave": 6643034,
@@ -2277,9 +2313,10 @@
    "longitudine": 13.302298,
    "categoria": "STORIA",
    "puntata": 1,
-   "file": "6643034_1.ogg",
-   "secondi": 89,
-   "fonte": "https://it.wikipedia.org/?curid=6643034"
+   "file": "6643034_1_b.ogg",
+   "secondi": 87,
+   "fonte": "https://it.wikipedia.org/?curid=6643034",
+   "modello": "gemini-3.8-flash-lite-tts"
   },
   {
    "chiave": 6699725,
@@ -2312,9 +2349,10 @@
    "longitudine": 13.22536,
    "categoria": "STORIA",
    "puntata": 1,
-   "file": "6795103_1.ogg",
-   "secondi": 93,
-   "fonte": "https://it.wikipedia.org/?curid=6795103"
+   "file": "6795103_1_b.ogg",
+   "secondi": 88,
+   "fonte": "https://it.wikipedia.org/?curid=6795103",
+   "modello": "gemini-3.8-flash-lite-tts"
   },
   {
    "chiave": 7000563,
@@ -2323,9 +2361,10 @@
    "longitudine": 13.313444,
    "categoria": "STORIA",
    "puntata": 1,
-   "file": "7000563_1.ogg",
-   "secondi": 91,
-   "fonte": "https://it.wikipedia.org/?curid=7000563"
+   "file": "7000563_1_b.ogg",
+   "secondi": 87,
+   "fonte": "https://it.wikipedia.org/?curid=7000563",
+   "modello": "gemini-3.8-flash-lite-tts"
   },
   {
    "chiave": 7029188,
@@ -2358,9 +2397,10 @@
    "longitudine": 13.232333,
    "categoria": "STORIA",
    "puntata": 1,
-   "file": "7045253_1.ogg",
+   "file": "7045253_1_b.ogg",
    "secondi": 93,
-   "fonte": "https://it.wikipedia.org/?curid=7045253"
+   "fonte": "https://it.wikipedia.org/?curid=7045253",
+   "modello": "gemini-3.8-flash-lite-tts"
   },
   {
    "chiave": 7526752,
@@ -2405,9 +2445,10 @@
    "longitudine": 13.298056,
    "categoria": "STORIA",
    "puntata": 1,
-   "file": "7573487_1.ogg",
-   "secondi": 85,
-   "fonte": "https://it.wikipedia.org/?curid=7573487"
+   "file": "7573487_1_b.ogg",
+   "secondi": 82,
+   "fonte": "https://it.wikipedia.org/?curid=7573487",
+   "modello": "gemini-3.8-flash-lite-tts"
   },
   {
    "chiave": 7583790,
@@ -2632,9 +2673,10 @@
    "longitudine": 13.194782,
    "categoria": "STORIA",
    "puntata": 1,
-   "file": "7644934_1.ogg",
-   "secondi": 87,
-   "fonte": "https://it.wikipedia.org/?curid=7644934"
+   "file": "7644934_1_b.ogg",
+   "secondi": 89,
+   "fonte": "https://it.wikipedia.org/?curid=7644934",
+   "modello": "gemini-3.8-flash-lite-tts"
   },
   {
    "chiave": 7645155,
@@ -2643,9 +2685,10 @@
    "longitudine": 13.194191,
    "categoria": "STORIA",
    "puntata": 1,
-   "file": "7645155_1.ogg",
+   "file": "7645155_1_b.ogg",
    "secondi": 77,
-   "fonte": "https://it.wikipedia.org/?curid=7645155"
+   "fonte": "https://it.wikipedia.org/?curid=7645155",
+   "modello": "gemini-3.8-flash-lite-tts"
   },
   {
    "chiave": 7645697,
@@ -2713,9 +2756,10 @@
    "longitudine": 13.202625,
    "categoria": "STORIA",
    "puntata": 1,
-   "file": "7655517_1.ogg",
-   "secondi": 85,
-   "fonte": "https://it.wikipedia.org/?curid=7655517"
+   "file": "7655517_1_b.ogg",
+   "secondi": 79,
+   "fonte": "https://it.wikipedia.org/?curid=7655517",
+   "modello": "gemini-3.8-flash-lite-tts"
   },
   {
    "chiave": 7657375,
@@ -2724,9 +2768,10 @@
    "longitudine": 13.235119,
    "categoria": "STORIA",
    "puntata": 1,
-   "file": "7657375_1.ogg",
-   "secondi": 81,
-   "fonte": "https://it.wikipedia.org/?curid=7657375"
+   "file": "7657375_1_b.ogg",
+   "secondi": 78,
+   "fonte": "https://it.wikipedia.org/?curid=7657375",
+   "modello": "gemini-3.8-flash-lite-tts"
   },
   {
    "chiave": 7660334,
@@ -2735,9 +2780,10 @@
    "longitudine": 13.179731,
    "categoria": "STORIA",
    "puntata": 1,
-   "file": "7660334_1.ogg",
-   "secondi": 91,
-   "fonte": "https://it.wikipedia.org/?curid=7660334"
+   "file": "7660334_1_b.ogg",
+   "secondi": 84,
+   "fonte": "https://it.wikipedia.org/?curid=7660334",
+   "modello": "gemini-3.8-flash-lite-tts"
   },
   {
    "chiave": 7663378,
@@ -2746,9 +2792,10 @@
    "longitudine": 13.152139,
    "categoria": "STORIA",
    "puntata": 1,
-   "file": "7663378_1.ogg",
-   "secondi": 89,
-   "fonte": "https://it.wikipedia.org/?curid=7663378"
+   "file": "7663378_1_b.ogg",
+   "secondi": 86,
+   "fonte": "https://it.wikipedia.org/?curid=7663378",
+   "modello": "gemini-3.8-flash-lite-tts"
   },
   {
    "chiave": 7672878,
@@ -2769,9 +2816,10 @@
    "longitudine": 13.232111,
    "categoria": "STORIA",
    "puntata": 1,
-   "file": "7672886_1.ogg",
-   "secondi": 94,
-   "fonte": "https://it.wikipedia.org/?curid=7672886"
+   "file": "7672886_1_b.ogg",
+   "secondi": 89,
+   "fonte": "https://it.wikipedia.org/?curid=7672886",
+   "modello": "gemini-3.8-flash-lite-tts"
   },
   {
    "chiave": 7680693,
@@ -3139,9 +3187,10 @@
    "longitudine": 13.302833,
    "categoria": "STORIA",
    "puntata": 1,
-   "file": "7806694_1.ogg",
-   "secondi": 91,
-   "fonte": "https://it.wikipedia.org/?curid=7806694"
+   "file": "7806694_1_b.ogg",
+   "secondi": 82,
+   "fonte": "https://it.wikipedia.org/?curid=7806694",
+   "modello": "gemini-3.8-flash-lite-tts"
   },
   {
    "chiave": 7826529,
@@ -3234,9 +3283,10 @@
    "longitudine": 13.241219,
    "categoria": "STORIA",
    "puntata": 1,
-   "file": "7990329_1.ogg",
-   "secondi": 80,
-   "fonte": "https://it.wikipedia.org/?curid=7990329"
+   "file": "7990329_1_b.ogg",
+   "secondi": 79,
+   "fonte": "https://it.wikipedia.org/?curid=7990329",
+   "modello": "gemini-3.8-flash-lite-tts"
   },
   {
    "chiave": 8055893,
@@ -3245,9 +3295,10 @@
    "longitudine": 13.243306,
    "categoria": "STORIA",
    "puntata": 1,
-   "file": "8055893_1.ogg",
-   "secondi": 88,
-   "fonte": "https://it.wikipedia.org/?curid=8055893"
+   "file": "8055893_1_b.ogg",
+   "secondi": 92,
+   "fonte": "https://it.wikipedia.org/?curid=8055893",
+   "modello": "gemini-3.8-flash-lite-tts"
   },
   {
    "chiave": 8063327,
@@ -3267,9 +3318,10 @@
    "longitudine": 13.235849,
    "categoria": "STORIA",
    "puntata": 1,
-   "file": "8222953_1.ogg",
-   "secondi": 88,
-   "fonte": "https://it.wikipedia.org/?curid=8222953"
+   "file": "8222953_1_b.ogg",
+   "secondi": 89,
+   "fonte": "https://it.wikipedia.org/?curid=8222953",
+   "modello": "gemini-3.8-flash-lite-tts"
   },
   {
    "chiave": 8271069,
@@ -3290,9 +3342,10 @@
    "longitudine": 13.233333,
    "categoria": "STORIA",
    "puntata": 1,
-   "file": "8279968_1.ogg",
-   "secondi": 90,
-   "fonte": "https://it.wikipedia.org/?curid=8279968"
+   "file": "8279968_1_b.ogg",
+   "secondi": 91,
+   "fonte": "https://it.wikipedia.org/?curid=8279968",
+   "modello": "gemini-3.8-flash-lite-tts"
   },
   {
    "chiave": 8284864,
@@ -3372,9 +3425,10 @@
    "longitudine": 13.29968,
    "categoria": "STORIA",
    "puntata": 1,
-   "file": "8528452_1.ogg",
-   "secondi": 90,
-   "fonte": "https://it.wikipedia.org/?curid=8528452"
+   "file": "8528452_1_b.ogg",
+   "secondi": 88,
+   "fonte": "https://it.wikipedia.org/?curid=8528452",
+   "modello": "gemini-3.8-flash-lite-tts"
   },
   {
    "chiave": 8625267,
@@ -3454,9 +3508,10 @@
    "longitudine": 13.158331,
    "categoria": "STORIA",
    "puntata": 1,
-   "file": "8640253_1.ogg",
+   "file": "8640253_1_b.ogg",
    "secondi": 86,
-   "fonte": "https://it.wikipedia.org/?curid=8640253"
+   "fonte": "https://it.wikipedia.org/?curid=8640253",
+   "modello": "gemini-3.8-flash-lite-tts"
   },
   {
    "chiave": 8640423,
@@ -3465,9 +3520,10 @@
    "longitudine": 13.208367,
    "categoria": "STORIA",
    "puntata": 1,
-   "file": "8640423_1.ogg",
-   "secondi": 83,
-   "fonte": "https://it.wikipedia.org/?curid=8640423"
+   "file": "8640423_1_b.ogg",
+   "secondi": 80,
+   "fonte": "https://it.wikipedia.org/?curid=8640423",
+   "modello": "gemini-3.8-flash-lite-tts"
   },
   {
    "chiave": 8640935,
@@ -3476,9 +3532,10 @@
    "longitudine": 13.2353,
    "categoria": "STORIA",
    "puntata": 1,
-   "file": "8640935_1.ogg",
-   "secondi": 89,
-   "fonte": "https://it.wikipedia.org/?curid=8640935"
+   "file": "8640935_1_b.ogg",
+   "secondi": 88,
+   "fonte": "https://it.wikipedia.org/?curid=8640935",
+   "modello": "gemini-3.8-flash-lite-tts"
   },
   {
    "chiave": 8641914,
@@ -3487,9 +3544,10 @@
    "longitudine": 13.208474,
    "categoria": "STORIA",
    "puntata": 1,
-   "file": "8641914_1.ogg",
-   "secondi": 95,
-   "fonte": "https://it.wikipedia.org/?curid=8641914"
+   "file": "8641914_1_b.ogg",
+   "secondi": 85,
+   "fonte": "https://it.wikipedia.org/?curid=8641914",
+   "modello": "gemini-3.8-flash-lite-tts"
   },
   {
    "chiave": 8643000,
@@ -3498,9 +3556,10 @@
    "longitudine": 13.2121,
    "categoria": "STORIA",
    "puntata": 1,
-   "file": "8643000_1.ogg",
-   "secondi": 91,
-   "fonte": "https://it.wikipedia.org/?curid=8643000"
+   "file": "8643000_1_b.ogg",
+   "secondi": 87,
+   "fonte": "https://it.wikipedia.org/?curid=8643000",
+   "modello": "gemini-3.8-flash-lite-tts"
   },
   {
    "chiave": 8644991,
@@ -3509,9 +3568,10 @@
    "longitudine": 13.235275,
    "categoria": "STORIA",
    "puntata": 1,
-   "file": "8644991_1.ogg",
-   "secondi": 92,
-   "fonte": "https://it.wikipedia.org/?curid=8644991"
+   "file": "8644991_1_b.ogg",
+   "secondi": 84,
+   "fonte": "https://it.wikipedia.org/?curid=8644991",
+   "modello": "gemini-3.8-flash-lite-tts"
   },
   {
    "chiave": 8677404,
@@ -3544,9 +3604,10 @@
    "longitudine": 13.32292,
    "categoria": "STORIA",
    "puntata": 1,
-   "file": "8693024_1.ogg",
-   "secondi": 96,
-   "fonte": "https://it.wikipedia.org/?curid=8693024"
+   "file": "8693024_1_b.ogg",
+   "secondi": 90,
+   "fonte": "https://it.wikipedia.org/?curid=8693024",
+   "modello": "gemini-3.8-flash-lite-tts"
   },
   {
    "chiave": 8814366,
@@ -3591,9 +3652,10 @@
    "longitudine": 13.233608,
    "categoria": "STORIA",
    "puntata": 1,
-   "file": "8893697_1.ogg",
-   "secondi": 90,
-   "fonte": "https://it.wikipedia.org/?curid=8893697"
+   "file": "8893697_1_b.ogg",
+   "secondi": 86,
+   "fonte": "https://it.wikipedia.org/?curid=8893697",
+   "modello": "gemini-3.8-flash-lite-tts"
   },
   {
    "chiave": 8922569,
@@ -3638,9 +3700,10 @@
    "longitudine": 13.303608,
    "categoria": "STORIA",
    "puntata": 1,
-   "file": "8992232_1.ogg",
-   "secondi": 94,
-   "fonte": "https://it.wikipedia.org/?curid=8992232"
+   "file": "8992232_1_b.ogg",
+   "secondi": 95,
+   "fonte": "https://it.wikipedia.org/?curid=8992232",
+   "modello": "gemini-3.8-flash-lite-tts"
   },
   {
    "chiave": 9009552,
@@ -3697,9 +3760,10 @@
    "longitudine": 13.133928,
    "categoria": "STORIA",
    "puntata": 1,
-   "file": "9019877_1.ogg",
-   "secondi": 90,
-   "fonte": "https://it.wikipedia.org/?curid=9019877"
+   "file": "9019877_1_b.ogg",
+   "secondi": 88,
+   "fonte": "https://it.wikipedia.org/?curid=9019877",
+   "modello": "gemini-3.8-flash-lite-tts"
   },
   {
    "chiave": 9020905,
@@ -3756,9 +3820,10 @@
    "longitudine": 13.232746,
    "categoria": "STORIA",
    "puntata": 1,
-   "file": "9074472_1.ogg",
-   "secondi": 92,
-   "fonte": "https://it.wikipedia.org/?curid=9074472"
+   "file": "9074472_1_b.ogg",
+   "secondi": 91,
+   "fonte": "https://it.wikipedia.org/?curid=9074472",
+   "modello": "gemini-3.8-flash-lite-tts"
   },
   {
    "chiave": 9237919,
@@ -3767,9 +3832,10 @@
    "longitudine": 13.332709,
    "categoria": "STORIA",
    "puntata": 1,
-   "file": "9237919_1.ogg",
-   "secondi": 95,
-   "fonte": "https://it.wikipedia.org/?curid=9237919"
+   "file": "9237919_1_b.ogg",
+   "secondi": 88,
+   "fonte": "https://it.wikipedia.org/?curid=9237919",
+   "modello": "gemini-3.8-flash-lite-tts"
   },
   {
    "chiave": 9253031,
