@@ -252,7 +252,15 @@ def wikipedia(parametri):
     return json.loads(chiedi(indirizzo, attesa=30))
 
 
+def luoghi_aggiunti():
+    """I luoghi scelti a mano (coda/aggiunti.json): posti che Wikipedia non ha, con il loro testo."""
+    return leggi_json("coda/aggiunti.json", {}).get("luoghi", [])
+
+
 def testo_della_voce(id_pagina):
+    for aggiunto in luoghi_aggiunti():
+        if aggiunto["chiave"] == id_pagina:
+            return aggiunto["testo"]
     risposta = wikipedia("action=query&prop=extracts&explaintext=1&pageids=%d" % id_pagina)
     pagine = risposta.get("query", {}).get("pages", [])
     return (pagine[0].get("extract", "") if pagine else "").strip()
@@ -645,7 +653,7 @@ def lavori(coda, indice, senza):
                     "chiave": luogo["chiave"], "titolo": luogo["titolo"], "latitudine": luogo["latitudine"],
                     "longitudine": luogo["longitudine"], "categoria": "STORIA", "puntata": puntata,
                     "file": nome, "secondi": secondi,
-                    "fonte": "https://it.wikipedia.org/?curid=%d" % luogo["chiave"],
+                    "fonte": luogo.get("fonte") or "https://it.wikipedia.org/?curid=%d" % luogo["chiave"],
                 })
                 presenti.add((luogo["chiave"], puntata))
             yield {"nome": "%s, puntata %d" % (luogo["titolo"], puntata),
@@ -692,6 +700,9 @@ def main():
     if not coda:
         print("Costruisco l'elenco dei luoghi della regione...")
         coda = costruisci_coda()
+    # I luoghi scelti a mano passano davanti: sono pochi e sono stati chiesti apposta.
+    gia_in_coda = {l["chiave"] for l in coda}
+    coda = [l for l in luoghi_aggiunti() if l["chiave"] not in gia_in_coda] + coda
     indice = leggi_json("indice.json", {"versione": 1, "cartella": "audio/",
                                         "formato": "Opus in contenitore Ogg, mono", "racconti": []})
     senza = leggi_json("coda/senza.json", {})

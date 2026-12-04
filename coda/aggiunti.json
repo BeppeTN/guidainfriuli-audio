@@ -1,0 +1,14 @@
+{
+ "luoghi": [
+  {
+   "chiave": 800000001,
+   "titolo": "Chiesa Madre di San Michele Arcangelo",
+   "latitudine": 45.8213,
+   "longitudine": 13.3394,
+   "visite": 1000,
+   "testo": "La Chiesa Madre di San Michele Arcangelo è la chiesa storica di Cervignano del Friuli. Sorge dove si trovava il complesso medievale dell'abbazia, a cui la chiesa antica era legata. Di quel complesso oggi si vedono soltanto la torre campanaria e il mosaico di piazza Marconi. La chiesa antica fu rifatta in modo radicale nel 1613: un suo architrave è collocato sopra la porta d'ingresso. Nel 1780 si decise di demolirla e di costruirne una nuova, su progetto di Lorenzo Martinuzzi; le fondamenta furono poste nella piazza accanto alla chiesa antica. Il nuovo edificio invertì l'orientamento: pianta rettangolare, una sola navata, facciata rivolta verso via Mercato. Questo cambio segna lo spostamento del centro del paese verso piazza Unità. I lavori andarono a rilento e la consacrazione arrivò nel 1833. Nel 1847 il pittore veneziano Sebastiano Santi decorò il soffitto del presbiterio con l'Assunzione di Maria, i quattro Evangelisti, il Redentore, San Giovanni Battista e San Michele Arcangelo. Nel 1857 il milanese Stefano Argenti costruì il nuovo altare maggiore. La chiesa fu chiusa nel 1966, poi restaurata e restituita alla città in un 29 settembre, giorno di San Michele. Gli scavi nella cosiddetta cripta hanno riportato alla luce resti di epoca romana. Alla base del campanile, con ingresso da piazza Marconi, c'è l'Antiquarium San Michele Arcangelo: un piccolo museo di due stanze con documenti e reperti del territorio, inaugurato nell'aprile 2017. Per l'inaugurazione fu presentata per la prima volta una tazza con residui di vino trovata a Terzo di Aquileia, in località Cà Baredi: risalirebbe a oltre tremila anni fa.",
+   "fonte": "https://www.prolococervignanofvg.it/chiesa-di-san-michele-arcangelo/",
+   "punto_stimato": true
+  }
+ ]
+}
